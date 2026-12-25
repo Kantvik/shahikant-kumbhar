@@ -1,0 +1,301 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum PaperCode {
+  DA
+  EC
+}
+
+enum QuestionType {
+  MCQ
+  MSQ
+  NAT
+}
+
+enum AttemptStatus {
+  IN_PROGRESS
+  SUBMITTED
+  AUTO_SUBMITTED
+}
+
+enum PaletteStatus {
+  NOT_VISITED
+  NOT_ANSWERED
+  ANSWERED
+  MARKED_FOR_REVIEW
+  ANSWERED_AND_MARKED_FOR_REVIEW
+}
+
+model AdminUser {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String
+  passwordHash String   @map("password_hash")
+  role         String   @default("ADMIN")
+  isActive     Boolean  @default(true) @map("is_active")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  @@map("admin_users")
+}
+
+model GatePaper {
+  id                 String      @id @default(cuid())
+  code               PaperCode   @unique
+  name               String
+  shortName          String      @map("short_name")
+  description        String
+  defaultDurationMin Int         @default(180) @map("default_duration_min")
+  totalQuestions     Int         @default(65) @map("total_questions")
+  totalMarks         Float       @default(100) @map("total_marks")
+  gaQuestions        Int         @default(10) @map("ga_questions")
+  gaMarks            Float       @default(15) @map("ga_marks")
+  techQuestions      Int         @default(55) @map("tech_questions")
+  techMarks          Float       @default(85) @map("tech_marks")
+  createdAt          DateTime    @default(now()) @map("created_at")
+  updatedAt          DateTime    @updatedAt @map("updated_at")
+
+  subjects  Subject[]
+  mockTests MockTest[]
+  questions Question[]
+
+  @@map("gate_papers")
+}
+
+model Subject {
+  id          String     @id @default(cuid())
+  paperId     String     @map("paper_id")
+  name        String
+  code        String
+  isGA        Boolean    @default(false) @map("is_ga")
+  displayOrder Int       @default(0) @map("display_order")
+  createdAt   DateTime   @default(now()) @map("created_at")
+
+  paper     GatePaper  @relation(fields: [paperId], references: [id], onDelete: Cascade)
+  topics    Topic[]
+  questions Question[]
+
+  @@unique([paperId, code])
+  @@map("subjects")
+}
+
+model Topic {
+  id        String     @id @default(cuid())
+  subjectId String     @map("subject_id")
+  name      String
+  createdAt DateTime   @default(now()) @map("created_at")
+
+  subject   Subject    @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  questions Question[]
+
+  @@unique([subjectId, name])
+  @@map("topics")
+}
+
+model Question {
+  id               String           @id @default(cuid())
+  paperId          String           @map("paper_id")
+  subjectId        String           @map("subject_id")
+  topicId          String?          @map("topic_id")
+  questionType     QuestionType     @map("question_type")
+  marks            Float
+  negativeMarks    Float            @default(0) @map("negative_marks")
+  partialMarking   Boolean          @default(false) @map("partial_marking")
+  statement        String
+  // Protected answer fields — NEVER sent to students before submission
+  correctOptionIds String[]         @default([]) @map("correct_option_ids")
+  natAnswer        Float?           @map("nat_answer")
+  natRangeMin      Float?           @map("nat_range_min")
+  natRangeMax      Float?           @map("nat_range_max")
+  natTolerance     Float?           @map("nat_tolerance")
+  natPrecision     Int              @default(2) @map("nat_precision")
+  explanation      String
+  solutionSteps    String[]         @default([]) @map("solution_steps")
+  difficulty       String           @default("MEDIUM")
+  createdAt        DateTime         @default(now()) @map("created_at")
+  updatedAt        DateTime         @updatedAt @map("updated_at")
+
+  paper         GatePaper         @relation(fields: [paperId], references: [id], onDelete: Cascade)
+  subject       Subject           @relation(fields: [subjectId], references: [id], onDelete: Restrict)
+  topic         Topic?            @relation(fields: [topicId], references: [id], onDelete: SetNull)
+  options       QuestionOption[]
+  images        QuestionImage[]
+  testQuestions TestQuestion[]
+  responses     StudentResponse[]
+
+  @@map("questions")
+}
+
+model QuestionOption {
+  id           String   @id @default(cuid())
+  questionId   String   @map("question_id")
+  label        String   // "A", "B", "C", "D"
+  content      String
+  isCorrect    Boolean  @default(false) @map("is_correct")
+  displayOrder Int      @default(0) @map("display_order")
+
+  question Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@unique([questionId, label])
+  @@map("question_options")
+}
+
+model QuestionImage {
+  id         String   @id @default(cuid())
+  questionId String   @map("question_id")
+  url        String?
+  svgMarkup  String?  @map("svg_markup")
+  caption    String?
+  altText    String   @default("Question diagram") @map("alt_text")
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  question Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@map("question_images")
+}
+
+model MockTest {
+  id              String         @id @default(cuid())
+  paperId         String         @map("paper_id")
+  title           String
+  code            String         @unique
+  examYear        Int            @default(2026) @map("exam_year")
+  description     String
+  durationMinutes Int            @default(180) @map("duration_minutes")
+  totalQuestions  Int            @default(65) @map("total_questions")
+  totalMarks      Float          @default(100) @map("total_marks")
+  gaQuestions     Int            @default(10) @map("ga_questions")
+  gaMarks         Float          @default(15) @map("ga_marks")
+  techQuestions   Int            @default(55) @map("tech_questions")
+  techMarks       Float          @default(85) @map("tech_marks")
+  isPublished     Boolean        @default(false) @map("is_published")
+  createdAt       DateTime       @default(now()) @map("created_at")
+  updatedAt       DateTime       @updatedAt @map("updated_at")
+
+  paper     GatePaper      @relation(fields: [paperId], references: [id], onDelete: Cascade)
+  questions TestQuestion[]
+  attempts  TestAttempt[]
+  settings  TestSetting?
+
+  @@map("mock_tests")
+}
+
+model TestQuestion {
+  id             String   @id @default(cuid())
+  testId         String   @map("test_id")
+  questionId     String   @map("question_id")
+  questionNumber Int      @map("question_number")
+  sectionName    String   @map("section_name") // "General Aptitude" or "Technical Section"
+
+  test     MockTest @relation(fields: [testId], references: [id], onDelete: Cascade)
+  question Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@unique([testId, questionNumber])
+  @@unique([testId, questionId])
+  @@map("test_questions")
+}
+
+model TestAttempt {
+  id               String            @id @default(cuid())
+  anonymousId      String            @map("anonymous_id")
+  testId           String            @map("test_id")
+  status           AttemptStatus     @default(IN_PROGRESS)
+  startedAt        DateTime          @default(now()) @map("started_at")
+  expiresAt        DateTime          @map("expires_at")
+  submittedAt      DateTime?         @map("submitted_at")
+  timeConsumedSec  Int               @default(0) @map("time_consumed_sec")
+  currentQuestion  Int               @default(1) @map("current_question")
+  lastSyncedAt     DateTime          @default(now()) @map("last_synced_at")
+
+  test      MockTest          @relation(fields: [testId], references: [id], onDelete: Cascade)
+  responses StudentResponse[]
+  result    TestResult?
+  reports   ReportMetadata[]
+
+  @@index([anonymousId])
+  @@index([testId])
+  @@map("test_attempts")
+}
+
+model StudentResponse {
+  id              String        @id @default(cuid())
+  attemptId       String        @map("attempt_id")
+  questionId      String        @map("question_id")
+  questionNumber  Int           @map("question_number")
+  selectedOptions String[]      @default([]) @map("selected_options") // labels: ["A"] or ["A", "C"]
+  natResponse     String?       @map("nat_response")
+  paletteStatus   PaletteStatus @default(NOT_VISITED) @map("palette_status")
+  timeSpentSec    Int           @default(0) @map("time_spent_sec")
+  visitCount      Int           @default(0) @map("visit_count")
+  updatedAt       DateTime      @updatedAt @map("updated_at")
+
+  attempt  TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  question Question    @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@unique([attemptId, questionId])
+  @@map("student_responses")
+}
+
+model TestResult {
+  id                String   @id @default(cuid())
+  attemptId         String   @unique @map("attempt_id")
+  totalMarks        Float    @map("total_marks")
+  marksObtained     Float    @map("marks_obtained")
+  negativeMarks     Float    @map("negative_marks")
+  correctCount      Int      @map("correct_count")
+  incorrectCount    Int      @map("incorrect_count")
+  unattemptedCount  Int      @map("unattempted_count")
+  attemptedCount    Int      @map("attempted_count")
+  attemptPercentage Float    @map("attempt_percentage")
+  accuracy          Float
+  percentage        Float
+  gaMarksObtained   Float    @map("ga_marks_obtained")
+  gaMaxMarks        Float    @map("ga_max_marks")
+  techMarksObtained Float    @map("tech_marks_obtained")
+  techMaxMarks      Float    @map("tech_max_marks")
+  subjectBreakdown  Json     @map("subject_breakdown")
+  questionBreakdown Json     @map("question_breakdown")
+  timeAnalysis      Json     @map("time_analysis")
+  evaluatedAt       DateTime @default(now()) @map("evaluated_at")
+
+  attempt TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+
+  @@map("test_results")
+}
+
+model ReportMetadata {
+  id          String   @id @default(cuid())
+  attemptId   String   @map("attempt_id")
+  reportType  String   @map("report_type") // COMPLETE, QUESTION_PAPER, ANSWER_KEY, SOLUTIONS
+  fileName    String   @map("file_name")
+  generatedAt DateTime @default(now()) @map("generated_at")
+
+  attempt TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+
+  @@map("report_metadata")
+}
+
+model TestSetting {
+  id                       String   @id @default(cuid())
+  testId                   String   @unique @map("test_id")
+  mcq1Negative             Float    @default(0.3333333333) @map("mcq_1_negative")
+  mcq2Negative             Float    @default(0.6666666667) @map("mcq_2_negative")
+  msqNegative              Float    @default(0) @map("msq_negative")
+  msqPartialMarking        Boolean  @default(false) @map("msq_partial_marking")
+  natNegative              Float    @default(0) @map("nat_negative")
+  allowScientificCalc      Boolean  @default(true) @map("allow_scientific_calc")
+  showDetailedSolutions    Boolean  @default(true) @map("show_detailed_solutions")
+  enforceFullLengthRules   Boolean  @default(true) @map("enforce_full_length_rules")
+  warningIntervalsMin      Int[]    @default([30, 15, 5, 1]) @map("warning_intervals_min")
+  updatedAt                DateTime @updatedAt @map("updated_at")
+
+  test MockTest @relation(fields: [testId], references: [id], onDelete: Cascade)
+
+  @@map("test_settings")
+}

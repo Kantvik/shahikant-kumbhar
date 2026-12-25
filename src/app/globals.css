@@ -1,0 +1,90 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+:root {
+  /* Primary Examination Colors */
+  --gate-navy: #17365d;
+  --gate-blue: #1f4e79;
+  --gate-header: #17365d;
+  --gate-light-blue: #eaf2f8;
+  --gate-white: #ffffff;
+  --gate-bg: #f3f4f6;
+  --gate-border: #d1d5db;
+  --gate-text: #222222;
+  --gate-text-secondary: #666666;
+
+  /* Question Palette Colors */
+  --palette-not-visited: #d9d9d9;
+  --palette-not-answered: #e74c3c;
+  --palette-answered: #28a745;
+  --palette-review: #8e44ad;
+  --palette-answered-review: #5b2c83;
+
+  /* Action Button Colors */
+  --btn-save: #28a745;
+  --btn-review: #8e44ad;
+  --btn-clear: #f39c12;
+  --btn-prev: #5d6d7e;
+  --btn-submit: #d93025;
+  --btn-calc: #1f4e79;
+
+  /* Result Colors */
+  --res-correct: #28a745;
+  --res-incorrect: #e74c3c;
+  --res-unattempted: #95a5a6;
+  --res-review: #8e44ad;
+}
+
+html,
+body {
+  background-color: var(--gate-bg);
+  color: var(--gate-text);
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Official CBT scrollbar */
+.cbt-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.cbt-scroll::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.cbt-scroll::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+  border-radius: 2px;
+}
+
+.cbt-scroll::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* KaTeX typography harmony */
+.katex {
+  font-size: 1.03em;
+}
+
+.katex-display {
+  margin: 0.75rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+/* Print styles for report printing */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
