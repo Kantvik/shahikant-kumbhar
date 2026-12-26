@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
-import { Calculator, Maximize2, Minimize2, Minus, X } from "lucide-react";
+import { Minus, X } from "lucide-react";
 
 interface ScientificCalculatorProps {
   open: boolean;
@@ -26,10 +26,10 @@ function safeEvalExpression(expr: string, angleMode: "DEG" | "RAD"): number {
     .replace(/−/g, "-")
     .replace(/π/g, `(${Math.PI})`)
     .replace(/\be\b/g, `(${Math.E})`)
+    .replace(/mod/g, "%")
     .replace(/\^/g, "**");
 
-  // Only allow safe mathematical identifiers, digits, operators, parens, spaces, dots
-  if (/[^0-9a-zA-Z_+\-*/().,\s]/.test(sanitized)) {
+  if (/[^0-9a-zA-Z_+\-*/().,%\s]/.test(sanitized)) {
     throw new Error("Invalid characters");
   }
 
@@ -40,10 +40,21 @@ function safeEvalExpression(expr: string, angleMode: "DEG" | "RAD"): number {
     "asin",
     "acos",
     "atan",
+    "sinh",
+    "cosh",
+    "tanh",
+    "asinh",
+    "acosh",
+    "atanh",
+    "log2",
     "log",
     "ln",
+    "logy",
     "exp",
+    "pow10",
     "sqrt",
+    "cbrt",
+    "nthrt",
     "fact",
     "abs",
     `"use strict"; return (${sanitized});`
@@ -56,10 +67,21 @@ function safeEvalExpression(expr: string, angleMode: "DEG" | "RAD"): number {
     (x: number) => fromRad(Math.asin(x)),
     (x: number) => fromRad(Math.acos(x)),
     (x: number) => fromRad(Math.atan(x)),
+    (x: number) => Math.sinh(x),
+    (x: number) => Math.cosh(x),
+    (x: number) => Math.tanh(x),
+    (x: number) => Math.asinh(x),
+    (x: number) => Math.acosh(x),
+    (x: number) => Math.atanh(x),
+    (x: number) => Math.log2(x),
     (x: number) => Math.log10(x),
     (x: number) => Math.log(x),
+    (x: number, base: number) => Math.log(x) / Math.log(base),
     (x: number) => Math.exp(x),
+    (x: number) => Math.pow(10, x),
     (x: number) => Math.sqrt(x),
+    (x: number) => Math.cbrt(x),
+    (x: number, y: number) => Math.pow(x, 1 / y),
     (x: number) => factorial(x),
     (x: number) => Math.abs(x)
   );
@@ -70,14 +92,19 @@ function safeEvalExpression(expr: string, angleMode: "DEG" | "RAD"): number {
   return Math.abs(val) < 1e-12 ? 0 : Number(val.toPrecision(12));
 }
 
+/**
+ * Official TCS iON GATE Virtual Scientific Calculator layout
+ * matching the exact button arrangement, Deg/Rad radio buttons,
+ * hyperbolic/log/root functions, memory keys, and color scheme.
+ */
 export function ScientificCalculator({ open, onClose }: ScientificCalculatorProps) {
   const [expression, setExpression] = useState("");
   const [display, setDisplay] = useState("0");
   const [angleMode, setAngleMode] = useState<"DEG" | "RAD">("DEG");
   const [memory, setMemory] = useState(0);
   const [minimized, setMinimized] = useState(false);
-  const [maximized, setMaximized] = useState(false);
-  const [pos, setPos] = useState({ x: 36, y: 88 });
+  const [showHelp, setShowHelp] = useState(false);
+  const [pos, setPos] = useState({ x: 36, y: 76 });
   const dragRef = useRef<{ dragging: boolean; offsetX: number; offsetY: number }>({
     dragging: false,
     offsetX: 0,
@@ -101,29 +128,6 @@ export function ScientificCalculator({ open, onClose }: ScientificCalculatorProp
       window.removeEventListener("mouseup", onUp);
     };
   }, []);
-
-  useEffect(() => {
-    if (!open || minimized) return;
-    const onKeyDown = (e: KeyboardEvent) => {
-      const target = e.target as HTMLElement | null;
-      if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA")) return;
-
-      if (/^[0-9.()+\-*/^%]$/.test(e.key)) {
-        e.preventDefault();
-        appendToken(e.key);
-      } else if (e.key === "Enter" || e.key === "=") {
-        e.preventDefault();
-        evaluate();
-      } else if (e.key === "Backspace") {
-        e.preventDefault();
-        handleBackspace();
-      } else if (e.key === "Escape") {
-        onClose();
-      }
-    };
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  });
 
   if (!open) return null;
 
@@ -152,8 +156,7 @@ export function ScientificCalculator({ open, onClose }: ScientificCalculatorProp
     try {
       const source = expression.trim() || display;
       const val = safeEvalExpression(source, angleMode);
-      const wrapped = `${fnName}(${val})`;
-      const result = safeEvalExpression(wrapped, angleMode);
+      const result = safeEvalExpression(`${fnName}(${val})`, angleMode);
       setExpression(String(result));
       setDisplay(String(result));
     } catch {
@@ -161,12 +164,13 @@ export function ScientificCalculator({ open, onClose }: ScientificCalculatorProp
     }
   }
 
-  function applyTransform(kind: "sq" | "inv" | "neg" | "pct") {
+  function applyTransform(kind: "sq" | "cube" | "inv" | "neg" | "pct") {
     try {
       const source = expression.trim() || display;
       const val = safeEvalExpression(source, angleMode);
       let out = val;
       if (kind === "sq") out = val * val;
+      if (kind === "cube") out = val * val * val;
       if (kind === "inv") {
         if (val === 0) throw new Error("Div0");
         out = 1 / val;
@@ -192,7 +196,7 @@ export function ScientificCalculator({ open, onClose }: ScientificCalculatorProp
     }
   }
 
-  function handleMemory(op: "MC" | "MR" | "M+" | "M-") {
+  function handleMemory(op: "MC" | "MR" | "MS" | "M+" | "M-") {
     if (op === "MC") {
       setMemory(0);
       return;
@@ -203,14 +207,15 @@ export function ScientificCalculator({ open, onClose }: ScientificCalculatorProp
     }
     try {
       const current = safeEvalExpression(expression.trim() || display, angleMode);
-      setMemory((m) => (op === "M+" ? m + current : m - current));
+      if (op === "MS") setMemory(current);
+      if (op === "M+") setMemory((m) => m + current);
+      if (op === "M-") setMemory((m) => m - current);
     } catch {
       setDisplay("Error");
     }
   }
 
   const startDrag = (e: React.MouseEvent) => {
-    if (maximized) return;
     dragRef.current = {
       dragging: true,
       offsetX: e.clientX - pos.x,
@@ -218,174 +223,179 @@ export function ScientificCalculator({ open, onClose }: ScientificCalculatorProp
     };
   };
 
-  const containerStyle: React.CSSProperties = maximized
-    ? { left: "50%", top: "50%", transform: "translate(-50%, -50%)", width: "min(560px, 96vw)" }
-    : { left: pos.x, top: pos.y, width: "min(370px, 94vw)" };
-
   const btnBase =
-    "h-9 rounded-[2px] border border-[#D1D5DB] text-xs font-semibold transition-colors active:translate-y-[1px] select-none";
+    "h-8 rounded-[3px] border border-[#b5b5b5] text-[12px] font-medium transition-colors active:translate-y-[1px] select-none shadow-[inset_0_1px_0_rgba(255,255,255,0.65)]";
+  const btnFn = `${btnBase} bg-[#eaeaea] text-[#222] hover:bg-[#dcdcdc]`;
+  const btnNum = `${btnBase} bg-[#f5f5f5] text-[#111] font-bold hover:bg-[#e6e6e6]`;
+  const btnRed = `${btnBase} bg-[#e0483e] border-[#c2362d] text-white font-bold hover:bg-[#cc3b31]`;
 
   return (
     <div
-      style={containerStyle}
-      className="fixed z-50 overflow-hidden rounded-[3px] border-2 border-[#17365D] bg-[#F3F4F6] shadow-2xl no-print"
+      style={{ left: pos.x, top: pos.y, width: "min(610px, 96vw)" }}
+      className="fixed z-50 overflow-hidden rounded-[4px] border border-[#3a80e6] bg-[#d9d9d9] shadow-2xl no-print"
       role="dialog"
       aria-label="Scientific Calculator"
     >
-      {/* Title Bar */}
+      {/* Official Blue Title Bar */}
       <div
         onMouseDown={startDrag}
-        className="flex cursor-move items-center justify-between bg-[#1F4E79] px-3 py-2 text-white select-none"
+        className="flex cursor-move items-center justify-between bg-[#4a90f5] px-3 py-1.5 text-white select-none"
       >
-        <div className="flex items-center gap-2 text-xs font-semibold tracking-wide">
-          <Calculator className="h-4 w-4" />
+        <div className="flex items-center gap-2 text-sm font-semibold">
           <span>Scientific Calculator</span>
-          <span className="rounded bg-white/15 px-1.5 py-0.5 text-[10px]">
-            {angleMode}
-          </span>
           {memory !== 0 && (
-            <span className="rounded bg-[#28A745] px-1.5 py-0.5 text-[10px]">M</span>
+            <span className="rounded bg-[#22c55e] px-1.5 py-0.5 text-[10px] font-bold">M</span>
           )}
         </div>
-        <div className="flex items-center gap-1" onMouseDown={(e) => e.stopPropagation()}>
+        <div className="flex items-center gap-2" onMouseDown={(e) => e.stopPropagation()}>
           <button
             type="button"
-            onClick={() => setMinimized((v) => !v)}
-            className="rounded p-1 hover:bg-white/20"
-            title="Minimize"
+            onClick={() => setShowHelp((v) => !v)}
+            className="rounded-[2px] border border-white/40 bg-[#6ba5f7] px-2.5 py-0.5 text-xs font-semibold hover:bg-[#82b4f9]"
           >
-            <Minus className="h-3.5 w-3.5" />
+            Help
           </button>
           <button
             type="button"
-            onClick={() => {
-              setMinimized(false);
-              setMaximized((v) => !v);
-            }}
-            className="rounded p-1 hover:bg-white/20"
-            title="Maximize / Restore"
+            onClick={() => setMinimized((v) => !v)}
+            className="rounded p-0.5 hover:bg-white/20"
+            title="Minimize"
           >
-            {maximized ? (
-              <Minimize2 className="h-3.5 w-3.5" />
-            ) : (
-              <Maximize2 className="h-3.5 w-3.5" />
-            )}
+            <Minus className="h-4 w-4" />
           </button>
           <button
             type="button"
             onClick={onClose}
-            className="rounded p-1 hover:bg-[#D93025]"
+            className="rounded p-0.5 hover:bg-[#d93025]"
             title="Close"
           >
-            <X className="h-3.5 w-3.5" />
+            <X className="h-4 w-4" />
           </button>
         </div>
       </div>
 
       {!minimized && (
         <div className="p-2.5">
-          {/* Display */}
-          <div className="mb-2 rounded-[2px] border border-[#9CA3AF] bg-white px-3 py-2 text-right">
-            <div className="min-h-[16px] truncate font-mono text-[11px] text-[#666666]">
-              {expression || " "}
+          {showHelp && (
+            <div className="mb-2 rounded border border-[#9cb7df] bg-[#eaf2f8] px-3 py-2 text-[11px] text-[#17365D]">
+              <strong>Quick Help:</strong> Click buttons or enter expressions directly. For <code>logᵧx</code> and <code>ʸ√x</code>, enter <code>logy(x,base)</code> or <code>nthrt(x,y)</code>. Mode switch toggles Deg / Rad for trig functions.
             </div>
-            <div className="truncate font-mono text-xl font-bold text-[#17365D]">
-              {display}
-            </div>
+          )}
+
+          {/* Dual Display Boxes */}
+          <div className="mb-1.5 flex h-7 items-center justify-end overflow-hidden rounded-[2px] border border-[#a8a8a8] bg-white px-2.5 font-mono text-xs text-[#444]">
+            {expression || ""}
+          </div>
+          <div className="mb-2 flex h-9 items-center justify-end overflow-hidden rounded-[2px] border border-[#a8a8a8] bg-white px-2.5 font-mono text-lg font-bold text-[#111]">
+            {display}
           </div>
 
-          {/* Mode + Memory Row */}
-          <div className="mb-1.5 grid grid-cols-6 gap-1">
-            <button
-              type="button"
-              onClick={() => setAngleMode((m) => (m === "DEG" ? "RAD" : "DEG"))}
-              className={`${btnBase} col-span-2 bg-[#EAF2F8] text-[#17365D] hover:bg-[#dbeafe]`}
-            >
-              Mode: {angleMode}
+          {/* Row 1: mod | Deg/Rad | MC MR MS M+ M- */}
+          <div className="mb-1 grid grid-cols-10 gap-1">
+            <button type="button" onClick={() => appendToken("mod")} className={`${btnFn} col-span-1`}>
+              mod
             </button>
-            {(["MC", "MR", "M+", "M-"] as const).map((m) => (
-              <button
-                key={m}
-                type="button"
-                onClick={() => handleMemory(m)}
-                className={`${btnBase} bg-[#E5E7EB] text-[#222222] hover:bg-[#D1D5DB]`}
-              >
+            <div className="col-span-4 flex items-center justify-start gap-3 px-2 text-xs font-medium text-[#222]">
+              <label className="flex cursor-pointer items-center gap-1">
+                <input
+                  type="radio"
+                  name="calc-angle-mode"
+                  checked={angleMode === "DEG"}
+                  onChange={() => setAngleMode("DEG")}
+                  className="accent-[#1f4e79]"
+                />
+                Deg
+              </label>
+              <label className="flex cursor-pointer items-center gap-1">
+                <input
+                  type="radio"
+                  name="calc-angle-mode"
+                  checked={angleMode === "RAD"}
+                  onChange={() => setAngleMode("RAD")}
+                  className="accent-[#1f4e79]"
+                />
+                Rad
+              </label>
+            </div>
+            {(["MC", "MR", "MS", "M+", "M-"] as const).map((m) => (
+              <button key={m} type="button" onClick={() => handleMemory(m)} className={btnFn}>
                 {m}
               </button>
             ))}
           </div>
 
-          {/* Scientific Grid */}
-          <div className="mb-1.5 grid grid-cols-5 gap-1">
-            <button type="button" onClick={() => applyUnary("sin")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>sin</button>
-            <button type="button" onClick={() => applyUnary("cos")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>cos</button>
-            <button type="button" onClick={() => applyUnary("tan")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>tan</button>
-            <button type="button" onClick={() => appendToken("(")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>(</button>
-            <button type="button" onClick={() => appendToken(")")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>)</button>
+          {/* Main 10-column official TCS iON button matrix */}
+          <div className="grid grid-cols-10 gap-1">
+            {/* Row 2 */}
+            <button type="button" onClick={() => applyUnary("sinh")} className={btnFn}>sinh</button>
+            <button type="button" onClick={() => applyUnary("cosh")} className={btnFn}>cosh</button>
+            <button type="button" onClick={() => applyUnary("tanh")} className={btnFn}>tanh</button>
+            <button type="button" onClick={() => appendToken("e+")} className={btnFn}>Exp</button>
+            <button type="button" onClick={() => appendToken("(")} className={btnFn}>(</button>
+            <button type="button" onClick={() => appendToken(")")} className={btnFn}>)</button>
+            <button type="button" onClick={handleBackspace} className={`${btnRed} col-span-2`}>←</button>
+            <button type="button" onClick={clearAll} className={btnRed}>C</button>
+            <button type="button" onClick={() => applyUnary("sqrt")} className={btnFn}>sqrt</button>
 
-            <button type="button" onClick={() => applyUnary("asin")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>sin⁻¹</button>
-            <button type="button" onClick={() => applyUnary("acos")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>cos⁻¹</button>
-            <button type="button" onClick={() => applyUnary("atan")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>tan⁻¹</button>
-            <button type="button" onClick={() => appendToken("^")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>xʸ</button>
-            <button type="button" onClick={() => applyUnary("fact")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>n!</button>
+            {/* Row 3 */}
+            <button type="button" onClick={() => applyUnary("asinh")} className={btnFn}>sinh⁻¹</button>
+            <button type="button" onClick={() => applyUnary("acosh")} className={btnFn}>cosh⁻¹</button>
+            <button type="button" onClick={() => applyUnary("atanh")} className={btnFn}>tanh⁻¹</button>
+            <button type="button" onClick={() => applyUnary("log2")} className={btnFn}>log₂x</button>
+            <button type="button" onClick={() => applyUnary("ln")} className={btnFn}>ln</button>
+            <button type="button" onClick={() => applyUnary("log")} className={btnFn}>log</button>
+            <button type="button" onClick={() => appendToken("7")} className={btnNum}>7</button>
+            <button type="button" onClick={() => appendToken("8")} className={btnNum}>8</button>
+            <button type="button" onClick={() => appendToken("9")} className={btnNum}>9</button>
+            <button type="button" onClick={() => appendToken("/")} className={btnFn}>/</button>
 
-            <button type="button" onClick={() => applyUnary("log")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>log</button>
-            <button type="button" onClick={() => applyUnary("ln")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>ln</button>
-            <button type="button" onClick={() => applyUnary("exp")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>eˣ</button>
-            <button type="button" onClick={() => applyTransform("sq")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>x²</button>
-            <button type="button" onClick={() => applyUnary("sqrt")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>√x</button>
+            {/* Row 4 */}
+            <button type="button" onClick={() => appendToken("π")} className={btnFn}>π</button>
+            <button type="button" onClick={() => appendToken("e")} className={btnFn}>e</button>
+            <button type="button" onClick={() => applyUnary("fact")} className={btnFn}>n!</button>
+            <button type="button" onClick={() => appendToken("logy(")} className={btnFn}>logᵧx</button>
+            <button type="button" onClick={() => applyUnary("exp")} className={btnFn}>eˣ</button>
+            <button type="button" onClick={() => applyUnary("pow10")} className={btnFn}>10ˣ</button>
+            <button type="button" onClick={() => appendToken("4")} className={btnNum}>4</button>
+            <button type="button" onClick={() => appendToken("5")} className={btnNum}>5</button>
+            <button type="button" onClick={() => appendToken("6")} className={btnNum}>6</button>
+            <button type="button" onClick={() => appendToken("*")} className={btnFn}>*</button>
 
-            <button type="button" onClick={() => appendToken("π")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>π</button>
-            <button type="button" onClick={() => applyTransform("inv")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>1/x</button>
-            <button type="button" onClick={() => applyTransform("pct")} className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}>%</button>
-            <button type="button" onClick={handleBackspace} className={`${btnBase} bg-[#FEF3C7] text-[#92400E] hover:bg-[#FDE68A]`}>⌫</button>
-            <button type="button" onClick={clearAll} className={`${btnBase} bg-[#FEE2E2] text-[#991B1B] hover:bg-[#FECACA]`}>C</button>
-          </div>
+            {/* Row 5 */}
+            <button type="button" onClick={() => applyUnary("sin")} className={btnFn}>sin</button>
+            <button type="button" onClick={() => applyUnary("cos")} className={btnFn}>cos</button>
+            <button type="button" onClick={() => applyUnary("tan")} className={btnFn}>tan</button>
+            <button type="button" onClick={() => appendToken("^")} className={btnFn}>xʸ</button>
+            <button type="button" onClick={() => applyTransform("cube")} className={btnFn}>x³</button>
+            <button type="button" onClick={() => applyTransform("sq")} className={btnFn}>x²</button>
+            <button type="button" onClick={() => appendToken("1")} className={btnNum}>1</button>
+            <button type="button" onClick={() => appendToken("2")} className={btnNum}>2</button>
+            <button type="button" onClick={() => appendToken("3")} className={btnNum}>3</button>
+            <button type="button" onClick={() => appendToken("-")} className={btnFn}>-</button>
 
-          {/* Numeric Pad */}
-          <div className="grid grid-cols-4 gap-1">
-            {["7", "8", "9", "÷", "4", "5", "6", "×", "1", "2", "3", "−", "0", ".", "±", "+"].map(
-              (key) => {
-                if (key === "±") {
-                  return (
-                    <button
-                      key={key}
-                      type="button"
-                      onClick={() => applyTransform("neg")}
-                      className={`${btnBase} bg-white hover:bg-[#EAF2F8]`}
-                    >
-                      ±
-                    </button>
-                  );
-                }
-                const isOp = ["÷", "×", "−", "+"].includes(key);
-                return (
-                  <button
-                    key={key}
-                    type="button"
-                    onClick={() => appendToken(key)}
-                    className={`${btnBase} ${
-                      isOp
-                        ? "bg-[#EAF2F8] text-[#17365D] hover:bg-[#dbeafe]"
-                        : "bg-white text-[#222222] hover:bg-gray-50"
-                    }`}
-                  >
-                    {key}
-                  </button>
-                );
-              }
-            )}
+            {/* Row 6 */}
+            <button type="button" onClick={() => applyUnary("asin")} className={btnFn}>sin⁻¹</button>
+            <button type="button" onClick={() => applyUnary("acos")} className={btnFn}>cos⁻¹</button>
+            <button type="button" onClick={() => applyUnary("atan")} className={btnFn}>tan⁻¹</button>
+            <button type="button" onClick={() => appendToken("nthrt(")} className={btnFn}>ʸ√x</button>
+            <button type="button" onClick={() => applyUnary("cbrt")} className={btnFn}>³√</button>
+            <button type="button" onClick={() => applyUnary("abs")} className={btnFn}>|x|</button>
+            <button type="button" onClick={() => appendToken("0")} className={`${btnNum} col-span-2`}>0</button>
+            <button type="button" onClick={() => appendToken(".")} className={btnNum}>.</button>
+            <button type="button" onClick={() => appendToken("+")} className={btnFn}>+</button>
+
+            {/* Row 7: utility + tall green = */}
+            <button type="button" onClick={() => applyTransform("inv")} className={`${btnFn} col-span-2`}>1/x</button>
+            <button type="button" onClick={() => applyTransform("pct")} className={`${btnFn} col-span-2`}>%</button>
+            <button type="button" onClick={() => applyTransform("neg")} className={`${btnRed} col-span-2`}>+/-</button>
             <button
               type="button"
               onClick={evaluate}
-              className={`${btnBase} col-span-4 mt-0.5 bg-[#28A745] text-sm font-bold text-white hover:bg-[#218838]`}
+              className="col-span-4 h-8 rounded-[3px] border border-[#1d9a5b] bg-[#2bb673] text-base font-bold text-white shadow hover:bg-[#229a5f] active:translate-y-[1px]"
             >
               =
             </button>
           </div>
-          <p className="mt-1.5 text-[10px] leading-snug text-[#666666]">
-            Offline virtual calculator (state persists while switching questions). Keyboard input supported. Note: official GATE exam calculator omits keyboard shortcuts; provided here for desktop convenience.
-          </p>
         </div>
       )}
     </div>

@@ -6,8 +6,11 @@ import { hashPassword, verifyPassword } from "./auth";
 import { computeTestResult } from "./marking";
 import { buildDaFullLengthQuestions } from "./seed-da";
 import { buildEcFullLengthQuestions } from "./seed-ec";
+import { buildGaExtraQuestions } from "./pool-ga-extra";
+import { buildUniqueDaDayQuestions } from "./pool-da-extra";
+import { buildUniqueEcDayQuestions } from "./pool-ec-extra";
 import { ALL_SUBJECTS, type SubjectDef } from "./seed-subjects";
-import { buildDailyShuffledQuestions, getTenDaySchedule } from "./ten-day-schedule";
+import { getTenDaySchedule, seededShuffle } from "./ten-day-schedule";
 import { validateFullLengthTest } from "./validation";
 import type {
   AdminValidationReport,
@@ -42,7 +45,7 @@ interface StoreShape {
   results: TestResultDTO[];
 }
 
-const STORE_VERSION = 2; // bumped for 10-day schedule papers
+const STORE_VERSION = 3; // bumped for unique non-repeating 10-day question banks
 const IS_SERVERLESS = Boolean(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME);
 const DATA_DIR = IS_SERVERLESS ? path.join(os.tmpdir(), "gate-cbt-data") : path.join(process.cwd(), ".data");
 const STORE_FILE = path.join(DATA_DIR, "gate-cbt-store.json");
@@ -112,16 +115,60 @@ function buildSeedStore(): StoreShape {
 
   const daBase = buildDaFullLengthQuestions("da-base");
   const ecBase = buildEcFullLengthQuestions("ec-base");
+  const daGaExtra = buildGaExtraQuestions("DA");
+  const ecGaExtra = buildGaExtraQuestions("EC");
 
   const schedule = getTenDaySchedule("2026-12-25");
   const allQuestions: StoredQuestion[] = [];
   const allTests: StoredMockTest[] = [];
 
+  const rekey = (qs: StoredQuestion[], prefix: string): StoredQuestion[] =>
+    qs.map((q, idx) => {
+      const id = `${prefix}-q${String(idx + 1).padStart(2, "0")}`;
+      return {
+        ...q,
+        id,
+        options: q.options.map((o) => ({ ...o, id: `${id}-${o.label}` })),
+        images: q.images.map((im, i) => ({ ...im, id: `${id}-img-${i + 1}` })),
+      };
+    });
+
+  const pickGaSlice = (
+    baseGa: StoredQuestion[],
+    extra: { oneMark: StoredQuestion[]; twoMark: StoredQuestion[] },
+    dayNumber: number,
+    seed: number
+  ): StoredQuestion[] => {
+    const pool1 = [...baseGa.slice(0, 5), ...extra.oneMark];
+    const pool2 = [...baseGa.slice(5, 10), ...extra.twoMark];
+    const start1 = ((dayNumber - 1) * 3) % pool1.length;
+    const start2 = ((dayNumber - 1) * 3) % pool2.length;
+    const picked1: StoredQuestion[] = [];
+    const picked2: StoredQuestion[] = [];
+    for (let i = 0; i < 5; i++) {
+      picked1.push(pool1[(start1 + i) % pool1.length]);
+      picked2.push(pool2[(start2 + i) % pool2.length]);
+    }
+    return [...seededShuffle(picked1, seed + 1), ...seededShuffle(picked2, seed + 2)];
+  };
+
   for (const day of schedule) {
     const dayStr = String(day.dayNumber).padStart(2, "0");
 
-    // GATE DA Daily Full-Length Paper
-    const daQs = buildDailyShuffledQuestions(daBase, "DA", day.dayNumber, day.seed + 101);
+    // GATE DA Daily Full-Length Paper (Day 01 = flagship handcrafted; Days 02–10 = unique textbook/PYQ sets)
+    const daQsRaw =
+      day.dayNumber === 1
+        ? daBase
+        : (() => {
+            const unique = buildUniqueDaDayQuestions(day.dayNumber);
+            const ga = pickGaSlice(daBase.slice(0, 10), daGaExtra, day.dayNumber, day.seed + 11);
+            return [
+              ...ga,
+              ...seededShuffle(unique.oneMark, day.seed + 13),
+              ...seededShuffle(unique.twoMark, day.seed + 17),
+            ];
+          })();
+    const daQs = rekey(daQsRaw, `da-day${dayStr}`);
     allQuestions.push(...daQs);
     allTests.push(
       makeTest({
@@ -131,13 +178,28 @@ function buildSeedStore(): StoreShape {
         title: `Day ${dayStr} (${day.dateLabel}) — GATE DA Full-Length Mock Test`,
         code: `DA-D${dayStr}-${day.dateIso.replace(/-/g, "")}`,
         examYear: 2026,
-        description: `Scheduled full-length 3-hour GATE DA examination for ${day.dateLabel}. Strict fullscreen mode enabled (3-warning auto-submit).`,
+        description:
+          day.dayNumber === 1
+            ? `Flagship full-length 3-hour GATE DA paper with BST & A* diagrams (${day.dateLabel}). Strict fullscreen proctoring enabled.`
+            : `Unique Set #${dayStr} — Moderate-difficulty GATE DA + overlapping CS/MA/ST textbook & PYQ-style questions (${day.dateLabel}). Strict fullscreen proctoring enabled.`,
         questions: daQs,
       })
     );
 
-    // GATE EC Daily Full-Length Paper
-    const ecQs = buildDailyShuffledQuestions(ecBase, "EC", day.dayNumber, day.seed + 202);
+    // GATE EC Daily Full-Length Paper (Day 01 = flagship handcrafted; Days 02–10 = unique textbook/PYQ sets)
+    const ecQsRaw =
+      day.dayNumber === 1
+        ? ecBase
+        : (() => {
+            const unique = buildUniqueEcDayQuestions(day.dayNumber);
+            const ga = pickGaSlice(ecBase.slice(0, 10), ecGaExtra, day.dayNumber, day.seed + 21);
+            return [
+              ...ga,
+              ...seededShuffle(unique.oneMark, day.seed + 23),
+              ...seededShuffle(unique.twoMark, day.seed + 27),
+            ];
+          })();
+    const ecQs = rekey(ecQsRaw, `ec-day${dayStr}`);
     allQuestions.push(...ecQs);
     allTests.push(
       makeTest({
@@ -147,7 +209,10 @@ function buildSeedStore(): StoreShape {
         title: `Day ${dayStr} (${day.dateLabel}) — GATE EC Full-Length Mock Test`,
         code: `EC-D${dayStr}-${day.dateIso.replace(/-/g, "")}`,
         examYear: 2026,
-        description: `Scheduled full-length 3-hour GATE EC examination for ${day.dateLabel}. Strict fullscreen mode enabled (3-warning auto-submit).`,
+        description:
+          day.dayNumber === 1
+            ? `Flagship full-length 3-hour GATE EC paper with NMOS, RLC & control diagrams (${day.dateLabel}). Strict fullscreen proctoring enabled.`
+            : `Unique Set #${dayStr} — Moderate-difficulty GATE EC + overlapping EE/IN/MA textbook & PYQ-style questions (${day.dateLabel}). Strict fullscreen proctoring enabled.`,
         questions: ecQs,
       })
     );
