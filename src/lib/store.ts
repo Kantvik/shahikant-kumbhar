@@ -6,6 +6,7 @@ import { hashPassword, verifyPassword } from "./auth";
 import { computeTestResult } from "./marking";
 import { buildDaFullLengthQuestions } from "./seed-da";
 import { buildHardEcPaper } from "./seed-ec-hard-series";
+import { buildEcMock02Questions } from "./seed-ec-mock02-ref";
 import { ALL_SUBJECTS, type SubjectDef } from "./seed-subjects";
 import { validateFullLengthTest } from "./validation";
 import type {
@@ -41,7 +42,7 @@ interface StoreShape {
   results: TestResultDTO[];
 }
 
-const STORE_VERSION = 4; // bumped for 5 Difficult EC papers + 1 DA paper starting 2026-12-27
+const STORE_VERSION = 5; // bumped for 10 EC papers (Day 1 = Mock Test 02, Days 2-10 = Difficult series) + 1 DA paper starting 2026-12-27
 const IS_SERVERLESS = Boolean(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME);
 const DATA_DIR = IS_SERVERLESS ? path.join(os.tmpdir(), "gate-cbt-data") : path.join(process.cwd(), ".data");
 const STORE_FILE = path.join(DATA_DIR, "gate-cbt-store.json");
@@ -129,24 +130,48 @@ function buildSeedStore(): StoreShape {
     };
   };
 
-  // 5 DIFFICULT GATE EC Full-Length Papers starting from today (Dec 27–31, 2026)
-  for (let i = 1; i <= 5; i++) {
+  // 10 GATE EC Full-Length Papers: Day 1 = Mock Test 02 (extracted from PDF), Days 2-10 = Difficult series
+  for (let i = 1; i <= 10; i++) {
     const dayStr = String(i).padStart(2, "0");
     const { dateIso, dateLabel } = formatDay(i - 1);
-    const ecQs = buildHardEcPaper(i);
+
+    let ecQs: StoredQuestion[];
+    let difficultyLabel: string;
+    let description: string;
+
+    if (i === 1) {
+      // Day 1: Exact GATE_2027_EC_Mock_Test_02 questions seeded from PDF
+      ecQs = buildEcMock02Questions(`gate-ec-day-${dayStr}`);
+      difficultyLabel = "Day 1 (Mock Test 02 — Difficult)";
+      description = `Exact GATE_2027_EC_Mock_Test_02 (Difficult • 65 Qs / 100 Marks • GA Q1-Q10 + Tech Q11-Q65 • Q11-Q35 1M + Q36-Q65 2M • Strict fullscreen mode enabled)`;
+    } else {
+      // Days 2-10: Difficult to progressively harder series
+      ecQs = buildHardEcPaper(i);
+      const difficultyMap: Record<number, string> = {
+        2: "Difficult to Very Difficult",
+        3: "Very Difficult",
+        4: "Very Difficult — Interdisciplinary",
+        5: "Advanced",
+        6: "Advanced and Tricky",
+        7: "Very Advanced",
+        8: "Extremely Challenging",
+        9: "GATE Advanced Challenge",
+        10: "Ultimate Challenge",
+      };
+      difficultyLabel = difficultyMap[i] || "Difficult";
+      description = `${difficultyLabel} Full-Length EC Paper #${dayStr} (${dateLabel}) — GATE 2027 level matching Mock Test 01 (38 MCQ | 5 MSQ | 22 NAT • SVG diagrams). Strict fullscreen mode enabled.`;
+    }
+
     allQuestions.push(...ecQs);
     allTests.push(
       makeTest({
         id: `gate-ec-day-${dayStr}`,
         paperCode: "EC",
         paperName: "Electronics and Communication Engineering",
-        title: `EC Mock ${dayStr} (${dateLabel}) — Difficult Level [GATE 2027 Pattern]`,
-        code: `EC-2027-HARD-${dayStr}-${dateIso}`,
+        title: `EC Mock ${dayStr} (${dateLabel}) — ${difficultyLabel} [GATE 2027 Pattern]`,
+        code: `EC-2027-${dayStr}-${dateIso}`,
         examYear: 2027,
-        description:
-          i === 1
-            ? `Exact GATE_2027_EC_Mock_Test_01 (Difficult • 38 MCQ | 5 MSQ | 22 NAT • 10 SVG diagrams • PYQ 2007–2026 + EE/IN/CS/PH/MA overlap). Strict fullscreen mode enabled.`
-            : `Difficult Full-Length EC Paper #${dayStr} (${dateLabel}) — Multi-concept GATE 2027 level matching Mock Test 01 (38 MCQ | 5 MSQ | 22 NAT • SVG diagrams). Strict fullscreen mode enabled.`,
+        description,
         questions: ecQs,
       })
     );

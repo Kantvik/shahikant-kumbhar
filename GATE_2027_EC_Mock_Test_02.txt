@@ -1,0 +1,1881 @@
+===== PAGE 1 =====
+GATE 2027 PREPARATION SERIES • ELECTRONICS & COMMUNICATION
+ENGINEERING (EC)
+TARGET: 100 / 100 IN GATE ECE
+GATE 2027 ECE
+Advanced Mock Test 02
+PYQ-Analysed Full-Length Examination Paper • 2007–2026 Pattern Aligned
+With Complete Answer Key, Detailed Step-by-Step Solutions & Diagrams
+Difficulty Level: Difficult to Very Difficult
+Examination Parameter Specification
+Total Questions / Total Marks 65 Questions / 100 Marks
+Examination Duration 3 Hours (180 Minutes)
+Question Type Breakdown (This
+Test) MCQ: 33  |  MSQ: 4  |  NAT: 28
+Sections General Aptitude (15 Marks) • Engineering Maths & Core ECE (85
+Marks)
+Syllabus Reference Official GATE 2027 EC Syllabus (Organizing Institute: IIT Madras)
+PYQ Reference Base 21 Uploaded GATE EC Papers (2007 – 2026, incl. 2017 Set 1 & Set 2)
+Note: This standalone paper is Mock Test 02 of the 10-Test Progressive Series (Difficult → Ultimate GATE Challenge).
+Designed for deep conceptual mastery, zero careless errors, and cross-branch readiness (EE / IN / CS / PH / MA).
+===== PAGE 2 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 2 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Table of Contents
+1. PYQ Analysis & Exam-Pattern Insights (2007–2026) Section A
+2. Official GATE 2027 EC Syllabus & Subject Weightage (This Test) Section B
+3. Mock Test 02 — Question Paper (Instructions, Q.1 – Q.65) Section C
+• General Aptitude (GA): Q.1–Q.5 (1M) & Q.6–Q.10 (2M) 15 Marks
+• Core EC & Engineering Mathematics: Q.11–Q.35 (1M) & Q.36–Q.65 (2M) 85 Marks
+4. Separate Answer Key (Q.1 – Q.65) Section D
+5. Detailed Step-by-Step Solutions, Formulas & Shortcuts Section E
+1. PYQ Analysis & Exam-Pattern Insights (2007–2026)
+All 21 uploaded GATE EC question papers (EC2007.pdf through EC2026.pdf, including both sets of 2017) were examined alongside the official
+EC_GATE2027_Syllabus.pdf (IIT Madras). Key structural and conceptual trends driving this mock test:
+Paper Metric / Trend Observation from Uploaded PYQs (2007–2026) How Mock Test 02 Prepares You
+MSQ Surge (2022–2026) MSQ-style ("is/are") questions rose sharply: 0–1 (pre-
+2021) → 8 (2022), 7 (2024), 10 (2025), 7 (2026).
+Includes 4 high-precision MSQs targeting subtle conceptual
+traps (e.g., stability, RoC, quasi-Fermi levels, CMOS).
+Multi-Concept Pairing Recent IIT Roorkee (2025) & IIT Guwahati (2026)
+papers blend Math + Core EC (e.g., eigenvalues & state-
+space; probability & mutual information; calculus &
+EM).
+Integrates cross-subject and interdisciplinary problems (EE,
+IN, CS, PH/MA overlap) marked clearly on each question
+card.
+High-Yield Recurring Topics 2-port Z/ABCD, LTI properties with offsets,
+Nyquist/Root Locus/Routh, Bode/Op-amp filters, CMOS
+& sequential timing, Shannon capacity & BER, Smith
+chart/waveguides/S-parameters.
+Prioritizes these recurring patterns using fresh, harder
+variations rather than verbatim PYQ copies.
+NAT Precision 2025–2026 NATs heavily test exact rounding (integers, 1
+or 2 decimal places) with clean intermediate numbers.
+Includes 28 mathematically verified NATs with explicit
+rounding instructions and units.
+2. Official GATE 2027 EC Syllabus & Marks Distribution (This Test)
+Sec 1 — Engineering Mathematics: Linear Algebra, Calculus, Differential Equations, Vector
+Analysis, Complex Analysis, Probability & Statistics.
+Sec 2 — Networks, Signals & Systems: Node/Mesh, Thevenin/Norton, Sinusoidal Steady State,
+RL/RC/RLC & Laplace, 2-Port, Wye-Delta, LTI systems, Fourier Series/Transform, Sampling, DTFT,
+DFT, z-transform, FIR/IIR.
+Sec 3 — Electronic Devices: Energy bands, Carrier transport (drift, diffusion, Poisson, continuity), P-
+N junction, Zener, BJT, MOS cap, MOSFET & scaling, LED, Photodiode, Solar cell.
+Sec 4 — Analog Circuits: Diode clippers/clampers/rectifiers, BJT/MOSFET biasing & small-signal
+amplifiers, current mirrors, diff-amps, Op-amps, active filters, Schmitt trigger, oscillators, Miller
+compensation, phase margin.
+Sec 5 — Digital Circuits & CO: Number systems, Boolean/K-map, CMOS,
+arithmetic/MUX/decoders, FF/counters/shift registers/FSM, setup/hold/critical path, ADC/DAC,
+ROM/SRAM/DRAM, Computer Organization (instructions, ALU, pipelining).
+Sec 6 — Control Systems: Transfer function, block diagram, SFG, transient/steady-state, Routh-
+Hurwitz, Nyquist, Bode, Root locus, compensators, PID, State variable model.
+Sec 7 — Communications: Random processes (autocorrelation/PSD/white noise), AM/FM/DSB-SC,
+superheterodyne, Entropy/source coding/mutual info/capacity, PCM/DPCM, ASK/PSK/FSK/QAM,
+ISI, MAP/ML, matched filter, Hamming codes, CRC.
+Sec 8 — Electromagnetics: Maxwell's equations, boundary conditions, Poynting vector, plane
+waves, polarization, skin depth, transmission lines, S-parameters, Smith chart, waveguides, optical
+fiber, dipole/monopole antennas, arrays.
+Subject Marks
+GA 15
+Engineering Mathematics 13
+Networks, Signals & Systems 14
+Analog Circuits 10
+Electronic Devices 7
+Digital Circuits 11
+Control Systems 10
+Communications 11
+Electromagnetics 9
+Total 100
+Quick High-Yield Formula Reference (Used Across This Paper): ; ; ; ;
+; ; ; ; ;
+; ;  (Nyquist).
+n  =i
+2 np D/μ =V  =T k  T /qB J  =diff,n qD   
+ndx
+dn C =B log  (1 +2 S/N)
+P  =e,QPSK Q  ( 2E  /N  
+b 0) f  =c,mn
+  
+2
+c (m/a) + (n/b)2 2 Γ  =L
+ 
+Z  +Z  
+L 0
+Z  −Z  
+L 0 SNR  ≈ADC 6.02N + 1.76 dB T  ≥clk t  +cq t  +pd,max t  −su t  
+skew
+t  +cq,min t  ≥cd,min t  +h t  
+skew G(s) =C(sI −A) B +−1 D N =P −Z
+===== PAGE 3 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 3 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+GATE 2027 — MOCK TEST 02 EC | 100 Marks | 180 Min
+Paper: Electronics & Communication
+Engineering (EC) Difficulty: Difficult to Very Difficult
+Total Questions: 65 (GA: 10, EC + Maths: 55) Focus: Fresh Unsolved PYQ-Pattern & Reference-Book Challenge (Zero
+Overlap with Mock 01)
+GENERAL INSTRUCTIONS & MARKING SCHEME
+Duration & Marks: 3 Hours (180 Minutes) | Maximum Marks: 100.
+General Aptitude (GA): Q.1–Q.5 carry 1 mark each; Q.6–Q.10 carry 2 marks each (Total: 15 Marks).
+Engineering Mathematics & Core EC: Q.11–Q.35 carry 1 mark each; Q.36–Q.65 carry 2 marks each (Total: 85 Marks).
+Question Types & Negative Marking: MCQ (1 mark: −1/3 for wrong; 2 marks: −2/3 for wrong). MSQ (multiple options may be
+correct; full marks only if all correct and no wrong options chosen; no negative marking). NAT (numerical value; no negative
+marking).
+Physical Constants (unless stated otherwise): , , ,  at 
+(if specified), , , .
+General Aptitude (GA)
+Q.1 – Q.5 Carry ONE mark Each
+GA — Verbal Aptitude MCQ   |  1 Mark
+Q.1 Although the initial prototype appeared ________, stress testing under extreme thermal cycling quickly exposed
+several ________ flaws in its power-delivery network.
+(A) impeccable, latent
+(B) flawed, conspicuous
+(C) fragile, benign
+(D) archaic, immutable
+GA — Verbal Logic MCQ   |  1 Mark
+Q.2 All filters with linear phase are symmetric FIR filters. No IIR filter is a symmetric FIR filter. Which one of the
+following statements must be FALSE?
+(A) Some IIR filters have linear phase.
+(B) Some symmetric FIR filters are not IIR filters.
+(C) No filter with linear phase is an IIR filter.
+(D) Some non-linear-phase filters are IIR filters.
+GA — Quantitative Aptitude MCQ   |  1 Mark
+Q.3 What is the remainder when  is divided by ?
+(A) 1
+(B) 2
+(C) 3
+(D) 4
+c = 3 × 10  m/s8 q = 1.6 × 10  C−19 k  =B 1.38 × 10  J/K−23 V  =T 25 mV 300 K
+ε  =0 8.854 × 10  F/m−12 μ  =0 4π × 10  H/m−7 h = 6.626 × 10  J ⋅−34 s
+72027 5
+===== PAGE 4 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 4 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+GA — Spatial Aptitude MCQ   |  1 Mark
+Q.4 Two concentric circles have center  and radii  and  ( ). A chord  of the larger circle is tangent to the
+smaller circle and has length . The area of the shaded annular ring between the two circles (in ) is:
+A B
+O
+r R
+AB = 12 cm
+(A)
+(B)
+(C)
+(D)
+GA — Analytical Aptitude MCQ   |  1 Mark
+Q.5 A digital lock accepts a 4-digit PIN using digits . How many distinct PINs have at least one repeated
+digit?
+(A)
+(B)
+(C)
+(D)
+Q.6 – Q.10 Carry TWO marks Each
+GA — Reading & Coherence MCQ   |  2 Marks
+Q.6 Arrange the following sentences into the most coherent sequence:
+P. This limitation motivated the shift from single-carrier modulation to orthogonal frequency-division multiplexing
+(OFDM).
+Q. Wireless channels suffer from multipath propagation, which introduces severe inter-symbol interference at high
+symbol rates.
+R. By splitting a wideband signal into many narrowband orthogonal subcarriers, OFDM lengthens the symbol
+duration.
+S. Equalizing such frequency-selective fading in the time domain becomes prohibitively complex as bandwidth
+grows.
+(A) Q → S → P → R
+(B) Q → P → S → R
+(C) S → Q → P → R
+(D) R → Q → S → P
+O R r R >r AB
+AB = 12 cm cm2
+24π
+36π
+48π
+144π
+{0, 1, … , 9}
+4960
+5040
+4536
+5464
+===== PAGE 5 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 5 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+GA — Quantitative Aptitude MCQ   |  2 Marks
+Q.7 Two water pumps A and B can fill a cleanroom tank in  hours and  hours, respectively. Both start together, but
+after  hours pump A fails and pump B continues alone. How many total hours from the start does it take to fill the
+tank?
+(A)
+(B)
+(C)
+(D)
+GA — Analytical Deduction MCQ   |  2 Marks
+Q.8 In a certain code, SIGNAL is shifted such that vowels move  forward and consonants move  backward in the
+English alphabet. How is NOISE encoded?
+(A) MPJRF
+(B) OPJTF
+(C) MPJTD
+(D) MOJRF
+GA — Data Interpretation MCQ   |  2 Marks
+Q.9 The line chart below shows the throughput efficiency (units/hr) of Fab A and Fab B across quarters Q1 to Q5. In how
+many quarters did Fab A strictly outperform Fab B, and what is the ratio of total 5-quarter output of Fab A to Fab B?
+0
+2
+4
+6
+8
+10
+Efficiency (units/hr)
+4
+6
+5
+8
+9
+6
+5
+7
+6
+7
+Q1 Q2 Q3 Q4 Q5
+Fab A Fab B
+(A) 3 quarters; 
+(B) 3 quarters; 
+(C) 2 quarters; 
+(D) 3 quarters; 
+GA — Quantitative & Probability MCQ   |  2 Marks
+Q.10 Three identical boxes contain coins: Box 1 has 2 gold coins, Box 2 has 1 gold and 1 silver coin, and Box 3 has 2
+silver coins. A box is chosen at random and one coin drawn is found to be gold. What is the probability that the other
+coin in that same box is also gold?
+(A)
+(B)
+(C)
+(D)
+12 18
+4
+10
+11
+12
+14
++1 −1
+32 : 31
+31 : 32
+32 : 31
+16 : 15
+1/2
+2/3
+1/3
+3/4
+===== PAGE 6 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 6 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Engineering Mathematics & Core ECE (EC)
+Q.11 – Q.35 Carry ONE mark Each
+Engineering Mathematics — Linear Algebra — Rank & Nullity Overlap: CS/MA MCQ   |  1 Mark
+Q.11 Let  be a  matrix with . Which one of the following statements is TRUE regarding the
+homogeneous system ?
+(A) It has exactly 2 linearly independent solutions.
+(B) It has only the trivial solution .
+(C) It has exactly 1 linearly independent solution.
+(D) It has no solution.
+Engineering Mathematics — Complex Analysis — Laurent Series Overlap: MA MSQ   |  1 Mark
+Q.12 Consider  expanded in a Laurent series in the annulus . Which of the following statements
+is/are TRUE?
+(A) The residue of  at  is .
+(B) The principal part of the Laurent series has only one non-zero term.
+(C) The series converges absolutely at .
+(D) The coefficient of  in the expansion is .
+Engineering Mathematics — Calculus — Limit NAT   |  1 Mark
+Q.13 The value of the limit
+is ________ (rounded off to three decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Engineering Mathematics — Differential Equations MCQ   |  1 Mark
+Q.14 The partial differential equation  is classified as:
+(A) Parabolic
+(B) Elliptic
+(C) Hyperbolic
+(D) Mixed type
+Engineering Mathematics — Probability — Poisson Overlap: Comm NAT   |  1 Mark
+Q.15 Bit errors occur on an optical fiber link as a Poisson process with mean  errors per frame. The probability that a
+frame contains at least 2 errors is ________ (rounded off to three decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+A 4 × 5 rank(A) = 3
+Ax = 0
+x = 0
+f(z) =  
+z(z−2)
+1 0 < ∣z∣ < 2
+f(z) z = 0 −1/2
+z = 1 +j
+z1 −1/8
+L =   
+x→0
+lim x3
+tanx −x
+u  +xx 2u  +xy u  =yy 0
+λ = 2
+===== PAGE 7 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 7 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Networks, Signals & Systems — Two-Port — Z to Y Overlap: EE MCQ   |  1 Mark
+Q.16 A two-port network has impedance matrix . Its admittance matrix  (in Siemens) is:
+(A)
+(B)
+(C)
+(D)
+Networks, Signals & Systems — Thevenin Impedance (Dependent Source) Overlap: EE NAT   |  1 Mark
+Q.17 For the source-free resistive network with a dependent current source shown below, the Thevenin equivalent
+resistance  (in Ohms) seen looking into terminals –  is ________ (answer in integer).
+4 Ω
++
+vₓ
+−
+6 Ω
+0.5vₓ
+a
+b
+R_th
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Networks, Signals & Systems — Fourier Series Symmetry MSQ   |  1 Mark
+Q.18 A real periodic signal  with period  satisfies  and . Which harmonics/terms
+MUST vanish in its trigonometric Fourier series?
+(A) The DC component ( )
+(B) All even harmonics ( )
+(C) All cosine terms (  for all )
+(D) All odd sine terms ( )
+Networks, Signals & Systems — Laplace Transform — Initial Value NAT   |  1 Mark
+Q.19 A causal signal  has unilateral Laplace transform . The value of  is ________ (answer in
+integer).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Z =   Ω[4
+2
+2
+3] Y
+  
+[ 3/8
+−1/4
+−1/4
+1/2 ]
+  
+[1/4
+1/2
+1/2
+1/3]
+  
+[3/8
+1/4
+1/4
+1/2]
+  [ 1/2
+−1/4
+−1/4
+3/8 ]
+R  
+th a b
+x(t) T x(t) = −x(t −T /2) x(−t) = −x(t)
+a  
+0
+a  ,b  
+2k 2k
+a  
+n n
+b  
+2k+1
+x(t) X(s) =  
+s(s +4s+8)2
+3s +5s+22
+x(0 )+
+===== PAGE 8 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 8 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Analog Circuits — Op-Amp T-Network Feedback Overlap: IN NAT   |  1 Mark
+Q.20 For the ideal op-amp circuit with a resistive T-feedback network shown below, the magnitude of the closed-loop
+voltage gain  is ________ (answer in integer).
+−
++
+Vᵢ
+R₁ = 1 kΩ
+R₂ = 10 kΩ R₃ = 10 kΩ
+R₄ = 1 kΩ
+Vₒ
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Electronic Devices — Semiconductor Equilibrium Overlap: PH NAT   |  1 Mark
+Q.21 An n-type silicon wafer at  has donor concentration  and intrinsic concentration 
+. If the thermal voltage is , the energy separation  (in eV) is ________ (rounded off
+to two decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Electronic Devices — Built-in Potential MCQ   |  1 Mark
+Q.22 In a silicon step p-n junction with  and  at , most of the depletion region
+extends into:
+(A) The n-side ( )
+(B) The p-side ( )
+(C) Equally into both sides ( )
+(D) The n-side ( )
+Electronic Devices — MOSFET Subthreshold / Scaling MCQ   |  1 Mark
+Q.23 Under ideal constant-field (Dennard) scaling by a factor  (all dimensions and supply voltage  divided by
+, doping multiplied by ), the power-delay product (switching energy) per gate scales as:
+(A)
+(B)
+(C)
+(D)  (remains constant)
+∣V  /V  ∣o i
+300 K N  =D 10  cm16 −3 n  =i
+10  cm10 −3 V  =T 26 mV E  −F E  
+i
+N  =A 10  cm17 −3 N  =D 10  cm15 −3 300 K
+x  =n 100x  
+p
+x  =p 100x  
+n
+x  =n x  
+p
+x  =n 10x  
+p
+k > 1 V  
+DD
+k k
+1/k3
+1/k2
+1/k
+1
+===== PAGE 9 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 9 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Digital Circuits — Multiplexer Realization MCQ   |  1 Mark
+Q.24 The 4:1 multiplexer circuit shown below realizes which canonical minterm expansion of  (with  as MSB
+and  as LSB)?
+4:1
+MUX
+C I₀
+C̄ I₁
+0 I₂
+1 I₃
+S₁
+A (MSB)
+S₀
+B
+F(A,B,C)
+(A)
+(B)
+(C)
+(D)
+Digital Circuits — Computer Organization — Cache/Pipeline Overlap: CS NAT   |  1 Mark
+Q.25 A 4-stage pipelined processor executes a program with  branch instructions. Each branch incurs a 2-cycle stall
+penalty, and there are no other hazards. The effective CPI (cycles per instruction) is ________ (rounded off to two
+decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Digital Circuits — Floating-Point IEEE-754 Overlap: CS MCQ   |  1 Mark
+Q.26 In IEEE-754 single-precision (32-bit) floating-point format, the hexadecimal word 0xC1480000 represents the
+decimal number:
+(A)
+(B)
+(C)
+(D)
+Analog Circuits — Oscillators — Barkhausen NAT   |  1 Mark
+Q.27 A Wien-bridge oscillator uses equal resistors  and equal capacitors  in its lead-lag network.
+The oscillation frequency  (in kHz) is ________ (rounded off to two decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Control Systems — Second-Order Transient Overlap: EE/IN NAT   |  1 Mark
+Q.28 A unity feedback second-order system has damping ratio  and undamped natural frequency .
+The peak time  (in seconds) of its unit-step response is ________ (rounded off to two decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+F (A,B,C) A
+C
+m(1, 2, 6, 7)∑
+m(0, 3, 6, 7)∑
+m(1, 2, 4, 7)∑
+m(0, 2, 6, 7)∑
+20%
+−12.5
++12.5
+−6.25
+−13.0
+R = 10 kΩ C = 15.9 nF
+f  
+0
+ζ = 0.6 ω  =n 5 rad/s
+t  
+p
+===== PAGE 10 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 10 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Control Systems — Routh-Hurwitz Criterion Overlap: EE MCQ   |  1 Mark
+Q.29 The characteristic polynomial of a closed-loop system is . The number of roots in the
+open right-half s-plane is:
+(A) 0
+(B) 1
+(C) 2
+(D) 3
+Communications — AM Power Efficiency NAT   |  1 Mark
+Q.30 An AM wave has carrier power  and is modulated simultaneously by two uncorrelated tones with
+modulation indices  and . The total transmitted power  (in Watts) is ________ (rounded off to two
+decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Communications — PCM Quantization MCQ   |  1 Mark
+Q.31 A speech signal bandlimited to  is sampled at the Nyquist rate and uniformly quantized using  levels.
+The minimum transmission bandwidth required for baseband PCM signaling is:
+(A)
+(B)
+(C)
+(D)
+Communications — Superheterodyne Receiver NAT   |  1 Mark
+Q.32 A superheterodyne AM receiver operates with an intermediate frequency  and high-side local oscillator
+injection ( ). When tuned to a station at , the image frequency (in kHz) is ________
+(answer in integer).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Electromagnetics — Optical Fiber — NA Overlap: PH NAT   |  1 Mark
+Q.33 A step-index optical fiber in air ( ) has core refractive index  and cladding refractive index 
+. The numerical aperture (NA) of the fiber is ________ (rounded off to three decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Electromagnetics — Skin Depth Overlap: PH MCQ   |  1 Mark
+Q.34 If the operating frequency of a plane wave in a good conductor is increased by a factor of , the skin depth 
+changes by a factor of:
+(A)
+(B)
+(C)
+(D)
+s +4 2s +3 3s +2 6s + 5 = 0
+P  =c 100 W
+μ  =1 0.3 μ  =2 0.4 P  
+t
+4 kHz L = 256
+32 kHz
+64 kHz
+16 kHz
+8 kHz
+IF = 455 kHz
+f  =LO f  +c IF f  =c 1000 kHz
+n  =0 1 n  =1 1.50 n  =2 1.48
+16 δ
+1/4
+1/16
+4
+1/2
+===== PAGE 11 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 11 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Electromagnetics — Dipole Antenna Directivity MCQ   |  1 Mark
+Q.35 The maximum radiation intensity of an antenna is  and the total radiated power is . The
+directivity  (dimensionless) of the antenna is:
+(A)
+(B)
+(C)
+(D)
+Q.36 – Q.65 Carry TWO marks Each
+Engineering Mathematics — Linear Algebra — Cayley-Hamilton Overlap: CS/EE MCQ   |  2 Marks
+Q.36 For the matrix , using the Cayley-Hamilton theorem,  equals:
+(A)  (zero matrix)
+(B)
+(C)
+(D)
+Engineering Mathematics — Vector Calculus — Divergence Theorem Overlap: EM/PH NAT   |  2 Marks
+Q.37 Using Gauss's divergence theorem, the outward flux  of  through the closed surface
+of the unit cube  is ________ (answer in integer).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Engineering Mathematics — Differential Equations — Variation of Parameters MCQ   |  2 Marks
+Q.38 A particular integral of the ODE  is:
+(A)
+(B)
+(C)
+(D)
+Engineering Mathematics — Complex Analysis — Residue Theorem Overlap: MA NAT   |  2 Marks
+Q.39 The value of the real definite integral
+is ________ (rounded off to two decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+U  =max 4 W/sr P  =rad 8π W
+D
+2
+4
+1.5
+8
+M =   [2
+1
+1
+2] M −4 4M +3 3M 2
+0
+I
+3I
+M
+ ⋅ ∬SF dS =F x +2i^ y  +2j^ z2k^
+[0, 1]3
+y +′′ y = secx
+x sinx + cosx ln ∣ cosx∣
+x cosx + sinx ln ∣ sinx∣
+−x sinx + cosx ln ∣ secx∣
+x sinx − cosx ln ∣ cosx∣
+I =   ∫
+0
+2π
+5 + 3 cosθ
+dθ
+===== PAGE 12 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 12 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Control Systems — Signal Flow Graph (Non-Touching Loops) Overlap: EE/IN MCQ   |  2 Marks
+Q.40 For the signal flow graph shown below (containing two non-touching loops  and ), the
+overall transfer function  is:
+1 G₁ G₂ G₃ 1
+R Y
+−H₁ −H₂
+−H₃
+G₄
+(A)
+(B)
+(C)
+(D)
+Networks, Signals & Systems — Resonance & Quality Factor Overlap: EE NAT   |  2 Marks
+Q.41 A parallel RLC circuit has , , and . The half-power bandwidth  (in rad/s) of the
+circuit is ________ (answer in integer).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Networks, Signals & Systems — Discrete-Time Convolution & DFT NAT   |  2 Marks
+Q.42 Two finite sequences  and  undergo a 4-point circular convolution 
+. The value of  is ________ (answer in integer).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Networks, Signals & Systems — DTFT & Group Delay MCQ   |  2 Marks
+Q.43 A causal linear-phase FIR filter has impulse response  for . Its constant group
+delay (in samples) is:
+(A) 2
+(B) 2.5
+(C) 4
+(D) 5
+L  =1 −G  H  
+1 1 L  =2 −G  H  
+3 2
+Y (s)/R(s)
+ 
+1 +G
+ 
+H
+ 
++G
+ 
+H
+ 
++G
+ 
+G
+ 
+G
+ 
+H
+ 
++G
+ 
+G
+ 
+H
+ 
+H
+ 
+1 1 3 2 1 2 3 3 1 3 1 2
+G  G  G  +G  
+1 2 3 4
+ 
+1 +G  H  +G  H  +G  G  G  H  +G  H  
+1 1 3 2 1 2 3 3 4 3
+G  G  G  +G  
+1 2 3 4
+ 
+1 +G  H  +G  H  +G  G  G  H  
+1 1 3 2 1 2 3 3
+G
+ 
+G
+ 
+G
+ 
++G
+ 
+1 2 3 4
+ 
+1 +G
+ 
+H
+ 
++G
+ 
+H
+ 
++ (G
+ 
+G
+ 
+G
+ 
++G
+ 
+)H
+ 
++G
+ 
+G
+ 
+H
+ 
+H
+ 
+1 1 3 2 1 2 3 4 3 1 3 1 2
+G  G  G  +G  
+1 2 3 4
+R = 1 kΩ L = 10 mH C = 1μF Δω
+x[n] = {1, 2, 1} h[n] = {2, −1, 3} y[n] =
+x[n] ⊛  
+4h[n] y[0]
+h[n] = {1, 3, 5, 3, 1} n = 0, 1, 2, 3, 4
+===== PAGE 13 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 13 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Analog Circuits — Schmitt Trigger Hysteresis Overlap: IN NAT   |  2 Marks
+Q.44 The inverting Schmitt trigger shown below uses an ideal op-amp with saturation levels , , 
+, and . The hysteresis width  (in Volts) is ________ (answer in integer).
+−
++
++12 V
+−12 V
+vᵢ(t)
+R₁ = 10 kΩ
+V_ref = 2 V
+R₂ = 30 kΩ
+vₒ(t)
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Analog Circuits — Miller Effect — Input Capacitance NAT   |  2 Marks
+Q.45 A common-source MOSFET amplifier has , load resistance  (neglecting ), ,
+and . The total equivalent input capacitance  (in fF) using Miller's approximation is ________ (answer
+in integer).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Analog Circuits — Feedback Topologies MSQ   |  2 Marks
+Q.46 In a negative feedback amplifier utilizing Voltage-Series (Series-Shunt) feedback with loop gain ,
+which of the following statements is/are TRUE?
+(A) Input impedance increases by a factor of .
+(B) Output impedance decreases by a factor of .
+(C) Closed-loop gain decreases by a factor of .
+(D) The gain-bandwidth product remains approximately constant.
+Electronic Devices — BJT Ebers-Moll / Early Effect NAT   |  2 Marks
+Q.47 An npn BJT biased in the active region has collector current  at  and Early voltage 
+. The small-signal output resistance  (in ) is ________ (rounded off to one decimal place).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+±12 V R  =1 10 kΩ R  =2
+30 kΩ V  =ref 2 V V  =H V  −UT V  
+LT
+g  =m 5 mS R  =L 4 kΩ r  
+o C  =gs 100 fF
+C  =gd 20 fF C  
+in
+T =Aβ > 0
+(1 +T )
+(1 +T )
+(1 +T )
+I  =C 2 mA V  =CE 5 V V  =A
+100 V r  
+o kΩ
+===== PAGE 14 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 14 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Digital Circuits — LFSR / Sequential State Machine MCQ   |  2 Marks
+Q.48 For the 3-bit linear feedback shift register (LFSR) shown below with , if the initial state is
+, what is the state immediately after the 4th positive clock edge?
+Q₂ Q₁ Q₀
+⊕
+D₂
+Synchronous CLK (D₂ = Q₁ ⊕  Q₀)
+(A)
+(B)
+(C)
+(D)
+Digital Circuits — Static CMOS Power NAT   |  2 Marks
+Q.49 A CMOS logic gate drives a load capacitance  at supply voltage  and clock frequency 
+. If the switching activity factor is  (probability of  transition per cycle), the dynamic switching
+power (in ) is ________ (answer in integer).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Digital Circuits — DAC — R-2R Ladder Overlap: IN NAT   |  2 Marks
+Q.50 A 4-bit R-2R ladder DAC with reference voltage  produces an output magnitude , where 
+is the decimal input ( ). For digital input , the output voltage  (in Volts) is ________
+(rounded off to two decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Digital Circuits — Computer Organization — Addressing Overlap: CS MCQ   |  2 Marks
+Q.51 Which addressing mode is most commonly used to implement position-independent code (PIC) and relative branch
+instructions?
+(A) PC-relative addressing
+(B) Direct (absolute) addressing
+(C) Immediate addressing
+(D) Register-indirect addressing
+D  =2 Q  ⊕1 Q  
+0
+(Q  Q  Q  ) =2 1 0 (1, 0, 0)
+(1, 1, 1)
+(1, 1, 0)
+(1, 0, 1)
+(0, 0, 1)
+C  =L 50 fF V  =DD 1.2 V f =
+2 GHz α = 0.25 0 → 1
+μW
+V  =ref 8 V ∣V  ∣ =o V  ⋅ref 16
+D D
+0 ≤D ≤ 15 b
+ 
+b
+ 
+b
+ 
+b
+ 
+=3 2 1 0 1011 ∣V
+ 
+∣o
+===== PAGE 15 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 15 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Control Systems — Bode Plot Identification Overlap: EE/IN MCQ   |  2 Marks
+Q.52 The asymptotic Bode magnitude plot of a minimum-phase transfer function  is shown below. What is ?
++40
++20
+0
+−20
+Mag (dB)
+0.1 1 10 100 1000
+ω (rad/s, log scale)
+0 dB/dec
+−20 dB/dec
+−40 dB/dec
+(A)
+(B)
+(C)
+(D)
+Control Systems — State Transition Matrix Overlap: EE MCQ   |  2 Marks
+Q.53 For the system matrix , the  element of the state transition matrix  is:
+(A)
+(B)
+(C)
+(D)
+Control Systems — PID Controller Overlap: IN MSQ   |  2 Marks
+Q.54 Adding an integral action ( ) to a proportional controller in a unity feedback loop generally:
+(A) Increases the system Type by 1.
+(B) Eliminates steady-state error for a step input (if closed-loop stable).
+(C) Reduces the phase margin / relative stability.
+(D) Decreases rise time by adding high-frequency phase lead.
+Communications — Autocorrelation & PSD MCQ   |  2 Marks
+Q.55 A wide-sense stationary random process  has autocorrelation function . Its mean-square
+value  and variance  are:
+(A) , 
+(B) , 
+(C) , 
+(D) , 
+G(s) G(s)
+ 
+(1 +s)(1 + 0.1s)
+10
+ 
+(1 +s)(1 + 0.1s)
+100
+ 
+s(1 + 0.1s)
+10
+ 
+(1 +s)
+10(1 + 0.1s)
+A =   [ 0
+−2
+1
+−3] (1, 1) Φ(t) =eAt
+2e −−t e−2t
+e −−t e−2t
+2e −−2t e−t
+e +−t e−2t
+K
+ 
+/si
+X(t) R  (τ) =X 9 + 4e−2∣τ∣
+E[X (t)]2 σ  
+X
+2
+E[X ] =2 13 σ  =X
+2 4
+E[X ] =2 13 σ  =X
+2 9
+E[X ] =2 9 σ  =X
+2 4
+E[X ] =2 4 σ  =X
+2 13
+===== PAGE 16 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 16 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Communications — Mutual Information NAT   |  2 Marks
+Q.56 A binary symmetric channel (BSC) has crossover probability  and equiprobable inputs 
+. The channel capacity  (in bits/channel use) is ________ (rounded off to three decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Communications — QPSK BER MCQ   |  2 Marks
+Q.57 A coherent QPSK system transmits over an AWGN channel at . If the exact same  is used in a
+coherent BPSK system, how do their bit error probabilities compare?
+(A)
+(B)
+(C)
+(D) QPSK requires  higher  than BPSK
+Communications — Nyquist ISI Criterion MCQ   |  2 Marks
+Q.58 A communication channel has an available passband bandwidth of . Using raised-cosine pulse shaping with
+roll-off factor , the maximum ISI-free symbol rate  (in kbaud) is:
+(A)
+(B)
+(C)
+(D)
+Electromagnetics — Quarter-Wave Transformer NAT   |  2 Marks
+Q.59 A lossless  transmission line is matched to a purely resistive load  using a single quarter-wavelength
+( ) section. The required characteristic impedance  (in Ohms) of the matching section is ________ (answer in
+integer).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Electromagnetics — Brewster Angle Overlap: PH NAT   |  2 Marks
+Q.60 A parallel-polarized (TM) plane wave travels in air ( ) and strikes a lossless non-magnetic dielectric slab with
+. The Brewster angle  (in degrees) for zero reflection is ________ (rounded off to two decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Electromagnetics — Waveguide Phase & Group Velocity NAT   |  2 Marks
+Q.61 An air-filled rectangular waveguide has cutoff frequency  for the  mode and operates at 
+. The group velocity  (in ) is ________ (rounded off to two decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+p = 0.25 P (X = 0) =
+P (X = 1) = 0.5 C
+E  /N  =b 0 6 dB E  /N  
+b 0
+P  =b,QPSK P  
+b,BPSK
+P  =b,QPSK 2P  
+b,BPSK
+P  =b,QPSK
+ P  
+2
+1 b,BPSK
+3 dB E  /N  
+b 0
+12 kHz
+α = 0.2 R  
+s
+10
+12
+14.4
+20
+50 Ω Z  =L 200 Ω
+λ/4 Z  
+1
+ε  =r1 1
+ε  =r2 9 θ  
+B
+f  =c 6 GHz TE  
+10 f =
+10 GHz v  
+g ×10  m/s8
+===== PAGE 17 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 17 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Analog Circuits — Zener Regulator with r_z NAT   |  2 Marks
+Q.62 In the Zener regulator shown below, , dynamic resistance , , and . If the
+input voltage changes from  to  ( ), the change in output voltage  (in Volts) is ________
+(rounded off to three decimal places).
+Rₛ = 200 Ω
++
+−Vᵢ V_Z = 6 V
+r_z = 20 Ω R_L = 1 kΩ
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Electronic Devices — Solar Cell Fill Factor Overlap: PH NAT   |  2 Marks
+Q.63 A solar cell has short-circuit current , open-circuit voltage , and maximum power point at
+. The fill factor (FF) is ________ (rounded off to two decimal places).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+Networks, Signals & Systems — Sampling — Reconstruction MCQ   |  2 Marks
+Q.64 A signal  is ideally sampled at  and passed through an ideal lowpass
+filter with cutoff  and unity gain. The reconstructed signal  is:
+(A)
+(B)
+(C)
+(D)
+Networks, Signals & Systems — Three-Phase / AC Power Factor Overlap: EE NAT   |  2 Marks
+Q.65 An industrial load draws  at a lagging power factor of  from a  single-phase supply.
+The reactive power  (in kVAR) supplied to the load is ________ (answer in integer).
+Ans: Numerical Answer Type (NAT) — Enter value in virtual keypad
+V  =Z 6 V r  =z 20 Ω R  =s 200 Ω R  =L 1 kΩ
+10 V 12 V ΔV  =i +2 V ΔV  
+o
+I  =sc 40 mA V  =oc 0.65 V
+V  =m 0.52 V,I  =m 36 mA
+x(t) = cos(200πt) + 2 cos(700πt) f  =s 500 Hz
+f  =c 250 Hz y(t)
+cos(200πt) + 2 cos(300πt)
+cos(200πt)
+3 cos(200πt)
+cos(200πt) + 2 cos(700πt)
+P = 80 kW 0.8 400 V  , 50 Hzrms
+Q
+===== PAGE 18 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 18 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+4. Separate Answer Key — GATE 2027 EC Mock Test 02
+Q.No Type M Subject Answer Q.No Type M Subject Answer
+Q.1 MCQ 1 GA A Q.34 MCQ 1 Electromagnetics A
+Q.2 MCQ 1 GA A Q.35 MCQ 1 Electromagnetics A
+Q.3 MCQ 1 GA C Q.36 MCQ 2 Engineering Mathematics A
+Q.4 MCQ 1 GA B Q.37 NAT 2 Engineering Mathematics 3
+Q.5 MCQ 1 GA A Q.38 MCQ 2 Engineering Mathematics A
+Q.6 MCQ 2 GA A Q.39 NAT 2 Engineering Mathematics 1.57
+Q.7 MCQ 2 GA C Q.40 MCQ 2 Control Systems D
+Q.8 MCQ 2 GA A Q.41 NAT 2 Networks, Signals & Systems 1000
+Q.9 MCQ 2 GA A Q.42 NAT 2 Networks, Signals & Systems 5
+Q.10 MCQ 2 GA B Q.43 MCQ 2 Networks, Signals & Systems A
+Q.11 MCQ 1 Engineering Mathematics A Q.44 NAT 2 Analog Circuits 6
+Q.12 MSQ 1 Engineering Mathematics A, B, C, D Q.45 NAT 2 Analog Circuits 520
+Q.13 NAT 1 Engineering Mathematics 0.333 Q.46 MSQ 2 Analog Circuits A, B, C, D
+Q.14 MCQ 1 Engineering Mathematics A Q.47 NAT 2 Electronic Devices 52.5
+Q.15 NAT 1 Engineering Mathematics 0.594 Q.48 MCQ 2 Digital Circuits A
+Q.16 MCQ 1 Networks, Signals & Systems A Q.49 NAT 2 Digital Circuits 36
+Q.17 NAT 1 Networks, Signals & Systems -10 Q.50 NAT 2 Digital Circuits 5.50
+Q.18 MSQ 1 Networks, Signals & Systems A, B, C Q.51 MCQ 2 Digital Circuits A
+Q.19 NAT 1 Networks, Signals & Systems 3 Q.52 MCQ 2 Control Systems A
+Q.20 NAT 1 Analog Circuits 120 Q.53 MCQ 2 Control Systems A
+Q.21 NAT 1 Electronic Devices 0.36 Q.54 MSQ 2 Control Systems A, B, C
+Q.22 MCQ 1 Electronic Devices A Q.55 MCQ 2 Communications A
+Q.23 MCQ 1 Electronic Devices A Q.56 NAT 2 Communications 0.189
+Q.24 MCQ 1 Digital Circuits A Q.57 MCQ 2 Communications A
+Q.25 NAT 1 Digital Circuits 1.40 Q.58 MCQ 2 Communications A
+Q.26 MCQ 1 Digital Circuits A Q.59 NAT 2 Electromagnetics 100
+Q.27 NAT 1 Analog Circuits 1.00 Q.60 NAT 2 Electromagnetics 71.57
+Q.28 NAT 1 Control Systems 0.79 Q.61 NAT 2 Electromagnetics 2.40
+Q.29 MCQ 1 Control Systems C Q.62 NAT 2 Analog Circuits 0.179
+Q.30 NAT 1 Communications 112.50 Q.63 NAT 2 Electronic Devices 0.72
+Q.31 MCQ 1 Communications A Q.64 MCQ 2 Networks, Signals & Systems A
+Q.32 NAT 1 Communications 1910 Q.65 NAT 2 Networks, Signals & Systems 60
+Q.33 NAT 1 Electromagnetics 0.244
+Legend: For MSQs, all listed options must be selected to earn credit. For NATs, accept small rounding tolerance (±0.02 for 2-decimal answers, ±0.1 for 1-
+decimal answers) unless an exact integer is specified.
+===== PAGE 19 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 19 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+5. Detailed Step-by-Step Solutions — Mock Test 02
+Q.1 [GA: Verbal Aptitude | MCQ | 1M] — Answer: A
+The conjunction 'Although' signals contrast: looking flawless initially ('impeccable') contrasts with hidden defects revealed later ('latent').
+Trap / Shortcut: Look for hidden-vs-apparent pairs when 'Although' is paired with 'quickly exposed'.
+Q.2 [GA: Verbal Logic | MCQ | 1M] — Answer: A
+Let : linear phase, : symmetric FIR, : IIR. Given  and . Therefore  (no IIR filter has linear phase). Thus (A)
+'Some IIR filters have linear phase' MUST be false.
+Trap / Shortcut: Draw three nested/disjoint Venn circles immediately for syllogism questions.
+Q.3 [GA: Quantitative Aptitude | MCQ | 1M] — Answer: C
+By modulo arithmetic: . Powers of  cycle with period : . Since 
+, .
+Trap / Shortcut: Use Fermat's Little Theorem: for prime ,  for .
+Q.4 [GA: Spatial Aptitude | MCQ | 1M] — Answer: B
+The perpendicular from  to the tangent chord  bisects it into two segments of . By Pythagoras: . Area of the
+annulus .
+Trap / Shortcut: You don't need  and  individually — the chord length alone determines !
+Q.5 [GA: Analytical Aptitude | MCQ | 1M] — Answer: A
+Total 4-digit PINs (leading zero allowed) . PINs with all distinct digits . PINs with at least one
+repeat .
+Trap / Shortcut: Always use complement counting: Total − (No repeats).
+Q.6 [GA: Reading & Coherence | MCQ | 2M] — Answer: A
+Q introduces the problem (multipath & ISI). S explains why it's hard to solve directly ('such frequency-selective fading'). P introduces the
+transition ('This limitation motivated... OFDM'). R describes how OFDM works. Sequence: Q → S → P → R.
+Trap / Shortcut: Notice 'such frequency-selective fading' refers back to multipath ISI in Q.
+Q.7 [GA: Quantitative Aptitude | MCQ | 2M] — Answer: C
+Combined rate  tank/hr. Work done in first  hours . Remaining . Time for B alone  hours.
+Total time  hours.
+Trap / Shortcut: Use LCM( ) =  units: A does /hr, B does /hr. First  hr =  units; remaining  units by B =  hr; total =  hr.
+Q.8 [GA: Analytical Deduction | MCQ | 2M] — Answer: A
+Apply rule (vowels , consonants ) to NOISE: N → M, O → P, I → J, S → R, E → F. Result: MPJRF.
+Trap / Shortcut: Always check the last character carefully — GATE distractors often differ by just one letter!
+Q.9 [GA: Data Interpretation | MCQ | 2M] — Answer: A
+Quarter comparison (A vs B): Q1 (4 vs 6: B), Q2 (6 vs 5: A), Q3 (5 vs 7: B), Q4 (8 vs 6: A), Q5 (9 vs 7: A). Fab A wins in 3 quarters.
+Total A . Total B . Ratio .
+Trap / Shortcut: Cross-check the plotted markers AND legend dashed line so you never swap A and B.
+Q.10 [GA: Quantitative & Probability | MCQ | 2M] — Answer: B
+By Bayes' theorem (Bertrand's box paradox): there are 3 equally likely gold coins in total (2 in Box 1, 1 in Box 2). Given we drew a gold
+coin, probability it came from Box 1 is . If from Box 1, the remaining coin is guaranteed gold. Answer = .
+Trap / Shortcut: Count the equally likely *coins* rather than boxes — 2 of the 3 gold coins share their box with another gold coin!
+Q.11 [Engineering Mathematics: Linear Algebra — Rank & Nullity | MCQ | 1M] — Answer: A
+By the Rank-Nullity theorem, . Thus there are exactly 2 linearly independent solutions (free
+variables).
+Trap / Shortcut: Always subtract rank from the number of COLUMNS ( ), not rows ( ).
+L S I L ⊆S I ∩S = ∅ L ∩I = ∅
+7 ≡ 2 (mod 5) 2 (mod 5) 4 2 ≡1 2, 2 ≡2 4, 2 ≡3 3, 2 ≡4 1 2027 = 4(506) +
+3 7 ≡2027 2 =3 8 ≡ 3 (mod 5)
+p = 5 a ≡4 1 (mod 5) gcd(a, 5) = 1
+O AB 6 cm R −2 r =2 6 =2 36
+=π(R −2 r ) =2 36π cm2
+R r R −2 r =2 (AB/2)2
+= 10 =4 10000 = 10 × 9 × 8 × 7 = 5040
+= 10000 − 5040 = 4960
+=  +12
+1
+ =18
+1
+ 
+36
+5 4 = 4 ×  =36
+5
+ 
+9
+5 =  
+9
+4 =  =1/18
+4/9 8
+= 4 + 8 = 12
+12, 18 36 3 2 4 20 16 8 12
++1 −1
+= 4 + 6 + 5 + 8 + 9 = 32 = 6 + 5 + 7 + 6 + 7 = 31 = 32 : 31
+2/3 2/3
+dim(kerA) =n − rank(A) = 5 − 3 = 2
+n m
+===== PAGE 20 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 20 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Q.12 [Engineering Mathematics: Complex Analysis — Laurent Series | MSQ | 1M] — Answer: A, B, C, D
+In : .
+(A) Coeff of  is  — TRUE. (B) Only one negative power term ( ) — TRUE. (C)  — TRUE. (D)
+ term is  — TRUE.
+Trap / Shortcut: Factor out the larger term ( ) from  so  converges in .
+Q.13 [Engineering Mathematics: Calculus — Limit | NAT | 1M] — Answer: 0.333
+Using Taylor series :
+Trap / Shortcut: Taylor expansion beats repeated L'Hôpital's rule by a factor of 5 in speed and accuracy.
+Q.14 [Engineering Mathematics: Differential Equations | MCQ | 1M] — Answer: A
+Here . Discriminant . Therefore the PDE is parabolic.
+Trap / Shortcut: Watch the factor of 2 in :  (  hyperbolic,  parabolic,  elliptic).
+Q.15 [Engineering Mathematics: Probability — Poisson | NAT | 1M] — Answer: 0.594
+.
+Trap / Shortcut: Remember  and  to save calculator time.
+Q.16 [Networks, Signals & Systems: Two-Port — Z to Y | MCQ | 1M] — Answer: A
+. . Thus .
+Trap / Shortcut: For a  matrix, swap the diagonal entries and negate the off-diagonals, then divide by .
+Q.17 [Networks, Signals & Systems: Thevenin Impedance (Dependent Source) | NAT | 1M] — Answer: -10
+Apply a test voltage  across –  with current  entering terminal . KCL at the top node:
+By voltage division, . Substitute into KCL:
+Trap / Shortcut: Negative Thevenin resistance is completely physical when active dependent sources supply net power!
+Q.18 [Networks, Signals & Systems: Fourier Series Symmetry | MSQ | 1M] — Answer: A, B, C
+Half-wave odd symmetry  kills DC ( ) and ALL even harmonics — (A), (B) TRUE. Odd function 
+kills ALL cosine terms ( ) — (C) TRUE. Only odd sine terms ( ) remain, so (D) is FALSE.
+Trap / Shortcut: Odd + Half-wave odd symmetry (e.g., square wave centered at origin) leaves ONLY odd sine terms!
+Q.19 [Networks, Signals & Systems: Laplace Transform — Initial Value | NAT | 1M] — Answer: 3
+By the Initial Value Theorem (valid since degree of numerator  degree of denominator ):
+Trap / Shortcut: IVT fails if  because of an impulse  at  — always check degree first!
+0 < ∣z∣ < 2 f(z) =  +z
+−1/2
+ =z−2
+1/2 −  −2z
+1
+  =4
+1
+1−z/2
+1 −  −2z
+1
+   
+4
+1 ∑n=0
+∞ ( 2
+z )
+n
+z−1 −1/2 z−1 ∣1 +j∣ =  ≈2 1.414 ∈ (0, 2)
+n = 1 −  ⋅4
+1
+ z =2
+1 −  z8
+1
+2 (z − 2) ∣z/2∣ < 1 ∣z∣ < 2
+tanx =x +
+ +3
+x3
+ +15
+2x5
+…
+L =   =
+x→0
+lim x3
+(x +x /3 + … ) −x3
+ ≈3
+1 0.333.
+A = 1,B = 2,C = 1 Δ =B −2 4AC = 4 − 4(1)(1) = 0
+Bu  
+xy Δ =B −2 4AC > 0 = 0 < 0
+P (X ≥ 2) = 1 −P (0) −P (1) = 1 −e −−2 2e =−2 1 − 3e =−2 1 − 3(0.135335) = 0.5940 ≈ 0.594
+e ≈−2 0.1353 e ≈−1 0.3679
+Y =Z−1 det(Z) = 4(3) − 2(2) = 8 Y =   =8
+1 [ 3
+−2
+−2
+4 ]    S[ 3/8
+−1/4
+−1/4
+1/2 ]
+2 × 2 det(Z)
+v  
+t a b i  
+t a
+i  +t 0.5v  =x
+ =4 + 6
+v  
+t
+ .10
+v  
+t
+v  =x
+ v  =10
+4
+t 0.4v  
+t
+i  =t 0.1v  −t 0.5(0.4v  ) =t 0.1v  −t 0.2v  =t −0.1v  ⟹t R  =th
+ =i  
+t
+v  
+t
+−10 Ω.
+x(t) = −x(t −T /2) a  
+0 x(−t) = −x(t)
+a  
+n b  
+2k+1
+2 < 3
+x(0 ) =+
+ 
+sX(s) =
+s→∞
+lim
+  =
+s→∞
+lim s + 4s + 8s3 2
+3s + 5s + 2s3 2
+3.
+deg(num) ≥ deg(den) δ(t) t = 0
+===== PAGE 21 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 21 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Q.20 [Analog Circuits: Op-Amp T-Network Feedback | NAT | 1M] — Answer: 120
+Virtual ground at inverting input: . This current flows through , so the T-junction node voltage is 
+. KCL at node :
+Multiply by : . Thus .
+Trap / Shortcut: T-network shortcut: !
+Q.21 [Electronic Devices: Semiconductor Equilibrium | NAT | 1M] — Answer: 0.36
+Trap / Shortcut: Rule of thumb at : every decade of doping shifts  by  ( ).
+Q.22 [Electronic Devices: Built-in Potential | MCQ | 1M] — Answer: A
+Charge neutrality requires . Thus depletion extends 100× deeper into the lightly doped n-side.
+Trap / Shortcut: Depletion width always favors the *lightly* doped side linearly with doping ratio.
+Q.23 [Electronic Devices: MOSFET Subthreshold / Scaling | MCQ | 1M] — Answer: A
+Gate capacitance . Supply voltage . Dynamic switching energy .
+Trap / Shortcut: Dennard scaling summary: Power , Delay , Power Density , Energy .
+Q.24 [Digital Circuits: Multiplexer Realization | MCQ | 1M] — Answer: A
+:  ( ).
+:  ( ).
+:  none.
+:  ( ).
+Thus .
+Trap / Shortcut: Read each pair of minterms  directly from input .
+Q.25 [Digital Circuits: Computer Organization — Cache/Pipeline | NAT | 1M] — Answer: 1.40
+Ideal CPI . Average stall cycles per instruction . Effective CPI .
+Trap / Shortcut: .
+Q.26 [Digital Circuits: Floating-Point IEEE-754 | MCQ | 1M] — Answer: A
+Binary: `1 | 10000010 | 1001000...`. Sign  (negative). Biased exp . Mantissa 
+. Value .
+Trap / Shortcut: Single-precision bias is  (exponent bits 30..23), sign is bit 31.
+Q.27 [Analog Circuits: Oscillators — Barkhausen | NAT | 1M] — Answer: 1.00
+Trap / Shortcut: For oscillation to sustain, the non-inverting amplifier gain must satisfy  (since  at ).
+Q.28 [Control Systems: Second-Order Transient | NAT | 1M] — Answer: 0.79
+. Peak time:
+Trap / Shortcut: Watch the  Pythagorean triple!
+i  =1
+ =R  
+1
+V  
+i
+ 
+1 kΩ
+V  
+i R  =2 10 kΩ V  =T
+−i  R  =1 2 −10V  
+i T
+ +R  
+2
+V  − 0T
+ +R  
+4
+V  
+T
+ =R  
+3
+V  −V  
+T o
+0 ⟹  +10
+−10V  
+i
+ +1
+−10V  
+i
+ =10
+−10V  −V  
+i o
+0.
+10 −10V
+ 
+−i 100V
+ 
+−i 10V
+ 
+−i V
+ 
+=o 0 ⟹ V
+ 
+=o −120V
+ 
+i ∣V
+ 
+/V
+ 
+∣ =o i 120
+A  =v −  =R  
+1
+R
+ 
++R
+ 
++R
+ 
+R
+ 
+/R
+ 
+2 3 2 3 4 −  =1
+10+10+100 −120
+E  −F E  =i k  T ln  =B ( n  
+i
+N  
+D
+) 0.026 ln(10 ) =6 0.026 × 6 × 2.3026 = 0.3592 ≈ 0.36 eV.
+300 K E  
+F 60 meV 6 × 0.06 = 0.36 eV
+N
+ 
+x
+ 
+=A p N
+ 
+x
+ 
+⟹D n
+ 
+=x  
+p
+x  
+n
+ =N  
+D
+N  
+A
+ =1015
+1017
+100
+C ∝WL/t  →ox C/k V →V /k E =CV →2 (C/k)(V /k) =2 E/k3
+∝ 1/k2 ∝ 1/k = 1 ∝ 1/k3
+AB = 00 F =C ⟹ m  
+1 001
+AB = 01 F = ⟹Cˉ m  
+2 010
+AB = 10 F = 0 ⟹
+AB = 11 F = 1 ⟹ m
+ 
+,m
+ 
+6 7 110, 111
+F = m(1, 2, 6, 7)∑
+(2i, 2i + 1) I  
+i
+= 1 = 0.20 × 2 = 0.40 = 1 + 0.40 = 1.40
+CPI  =eff CPI  +ideal Hazard Frequency × Penalty
+= 1 = 130 ⟹ e = 130 − 127 = 3 = 1.1001  =2 1 + 0.5 +
+0.0625 = 1.5625 = −1.5625 × 2 =3 −12.5
+127
+f  =0
+ =2πRC
+1
+ =2π(10 )(15.9 × 10 )4 −9
+1
+ ≈9.99 × 10−4
+1 1.00 kHz.
+1 +R  /R  ≥f 1 3 β = 1/3 f  
+0
+ω  =d ω   =n 1 −ζ2 5  =1 − 0.36 5(0.8) = 4 rad/s
+t  =p
+ =ω
+ 
+d
+π
+ ≈4
+π 0.7854 ≈ 0.79 s.
+ζ = 0.6 ⟹  =1 −ζ2 0.8
+===== PAGE 22 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 22 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Q.29 [Control Systems: Routh-Hurwitz Criterion | MCQ | 1M] — Answer: C
+Routh array:
+: 
+: 
+:  (replace with ), 
+: 
+: .
+Sign changes in first column:  → 2 sign changes  RHP roots.
+Trap / Shortcut: Check factor check:  has a zero in the  row; replace with  and take .
+Q.30 [Communications: AM Power Efficiency | NAT | 1M] — Answer: 112.50
+Effective modulation index . Total power:
+Trap / Shortcut: 3-4-5 rule: .
+Q.31 [Communications: PCM Quantization | MCQ | 1M] — Answer: A
+Nyquist rate . Bits per sample . Bit rate . Minimum baseband PCM bandwidth 
+.
+Trap / Shortcut: Do not confuse bit rate ( ) with minimum baseband Nyquist bandwidth ( ).
+Q.32 [Communications: Superheterodyne Receiver | NAT | 1M] — Answer: 1910
+Trap / Shortcut: High-side injection gives ; low-side gives .
+Q.33 [Electromagnetics: Optical Fiber — NA | NAT | 1M] — Answer: 0.244
+Trap / Shortcut: Quick difference-of-squares trick: .
+Q.34 [Electromagnetics: Skin Depth | MCQ | 1M] — Answer: A
+For a good conductor, . When , .
+Trap / Shortcut: Skin depth scales inversely with ; surface resistance  scales directly with .
+Q.35 [Electromagnetics: Dipole Antenna Directivity | MCQ | 1M] — Answer: A
+Trap / Shortcut: Always recall isotropic radiation intensity is .
+Q.36 [Engineering Mathematics: Linear Algebra — Cayley-Hamilton | MCQ | 2M] — Answer: A
+Characteristic polynomial: . By Cayley-Hamilton, . Multiplying on
+the left by  gives .
+Trap / Shortcut: Factor out  to spot the characteristic polynomial immediately!
+Q.37 [Engineering Mathematics: Vector Calculus — Divergence Theorem | NAT | 2M] — Answer: 3
+. Integrating over :
+Trap / Shortcut: Average of  on  is , volume is , so each term contributes .
+s4 1, 3, 5
+s3 2, 6, 0
+s2 0 ϵ > 0 5
+s1
+ ≈ϵ
+6ϵ−10 −  <ϵ
+10 0
+s0 5
++, +, +, −, + ⟹ 2
+s +4 2s +3 3s +2 6s + 5 s2 +ϵ ϵ → 0+
+μ  =t
+ =μ  +μ  
+1
+2
+2
+2
+ =0.09 + 0.16 0.5
+P  =t P  1 +  =c ( 2
+μ
+ 
+t
+2
+) 100 1 +  =( 2
+0.25 ) 112.50 W.
+μ  =1 0.3,μ  =2 0.4 ⟹ μ  =t 0.5
+f  =s 2(4) = 8 kHz n = log  256 =2 8 R  =b nf  =s 64 kbps =
+R  /2 =b 32 kHz
+64 kbps R  /2 =b 32 kHz
+f  =image f  +c 2 IF = 1000 + 2(455) = 1910 kHz.
+f
+ 
+=im f
+ 
++c 2 IF f
+ 
+−c 2 IF
+NA =  =n  −n  
+1
+2
+2
+2
+ =1.50 − 1.482 2
+ =2.25 − 2.1904  ≈0.0596 0.2441 ≈ 0.244.
+(1.50 − 1.48)(1.50 + 1.48) = 0.02 × 2.98 = 0.0596
+δ =  ∝
+ πfμσ
+1 f −1/2 f → 16f δ →δ/  =16 δ/4
+ 
+f R
+ 
+=s 1/(σδ) f
+D =
+ 
+=P  
+rad
+4πU  
+max
+ =8π
+4π(4) 2.
+U  =0 P  /(4π)rad
+det(M −λI) = (2 −λ) −2 1 =λ −2 4λ + 3 = 0 M −2 4M + 3I = 0
+M 2 M −4 4M +3 3M =2 0
+M 2
+∇ ⋅ =F 2x + 2y + 2z [0, 1]3
+   (2x +∫
+0
+1
+∫
+0
+1
+∫
+0
+1
+2y + 2z)dxdydz = 2(0.5 + 0.5 + 0.5) = 3.
+x [0, 1] 1/2 1 2(1/2) = 1
+===== PAGE 23 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 23 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Q.38 [Engineering Mathematics: Differential Equations — Variation of Parameters | MCQ | 2M] — Answer: A
+Complementary solutions: , Wronskian . By variation of parameters:
+.
+.
+Thus .
+Trap / Shortcut: Check signs carefully:  and .
+Q.39 [Engineering Mathematics: Complex Analysis — Residue Theorem | NAT | 2M] — Answer: 1.57
+Standard identity:  for . With :
+Trap / Shortcut: Always memorize !
+Q.40 [Control Systems: Signal Flow Graph (Non-Touching Loops) | MCQ | 2M] — Answer: D
+Forward paths:  ( ),  ( ).
+Individual loops: , , , and  (don't miss the loop formed by  and !).
+Non-touching pair: .
+Denominator .
+Trap / Shortcut: Classic GATE trap: a feedforward branch ( ) often creates an extra feedback loop with outer feedback ( )!
+Q.41 [Networks, Signals & Systems: Resonance & Quality Factor | NAT | 2M] — Answer: 1000
+For a parallel RLC circuit:
+Trap / Shortcut: Series RLC has ; parallel RLC has . Don't swap them!
+Q.42 [Networks, Signals & Systems: Discrete-Time Convolution & DFT | NAT | 2M] — Answer: 5
+Linear convolution  (length ):
+, , , , .
+Wrap  into index : .
+Trap / Shortcut: Circular convolution shortcut: compute linear convolution first, then fold indices  back modulo .
+Q.43 [Networks, Signals & Systems: DTFT & Group Delay | MCQ | 2M] — Answer: A
+The filter is symmetric of length  (order ). Constant group delay is  samples.
+Trap / Shortcut: For symmetric/antisymmetric FIR filters of length , group delay is always .
+Q.44 [Analog Circuits: Schmitt Trigger Hysteresis | NAT | 2M] — Answer: 6
+By superposition at the non-inverting terminal:
+; .
+Hysteresis width .
+Trap / Shortcut: Notice  shifts BOTH thresholds equally, so  independent of !
+Q.45 [Analog Circuits: Miller Effect — Input Capacitance | NAT | 2M] — Answer: 520
+Voltage gain . Miller capacitance: . Total input
+capacitance: .
+Trap / Shortcut: Always add  to : , not .
+y  =1 cosx,y  =2 sinx W = cos x +2 sin x =2 1
+u  =1 − sinx secxdx =∫ − tanxdx =∫ ln ∣ cosx∣
+u  =2 cosx secxdx =∫ x
+y  =p u  y  +1 1 u  y  =2 2 x sinx + cosx ln ∣ cosx∣
+u  =1 − y  f/W∫ 2 u  =2 + y  f/W∫ 1
+  =∫0
+2π
+a+b cosθ
+dθ
+ 
+ a −b2 2
+2π a > ∣b∣ a = 5,b = 3
+I =
+ =
+ 25 − 9
+2π
+ =4
+2π
+ ≈2
+π 1.5708 ≈ 1.57.
+  =∫0
+2π
+a+b cosθ
+dθ
+ 
+ a −b2 2
+2π
+P
+ 
+=1 G G
+ 
+G
+ 
+1 2 3 Δ
+ 
+=1 1 P
+ 
+=2 G
+ 
+4 Δ
+ 
+=2 1
+L  =1 −G  H  
+1 1 L  =2 −G  H  
+3 2 L  =3 −G  G  G  H  
+1 2 3 3 L  =4 −G  H  
+4 3 G  
+4 −H  
+3
+L  L  =1 2 +G  G  H  H  
+1 3 1 2
+Δ = 1 − (L +1 L  +2 L  +3 L  ) +4 L  L  =1 2 1 +G  H  +1 1 G  H  +3 2 (G  G  G  +1 2 3 G  )H  +4 3 G  G  H  H  
+1 3 1 2
+G  
+4 −H  
+3
+Δω =
+ =RC
+1
+ =(1000)(10 )−6
+1 1000 rad/s.
+Δω =R/L Δω = 1/(RC)
+y
+ 
+[n]L 3 + 3 − 1 = 5
+y  [0] =L 2 y  [1] =L 4 − 1 = 3 y  [2] =L 2 − 2 + 3 = 3 y  [3] =L −1 + 6 = 5 y  [4] =L 3
+y  [4]L 4 mod 4 = 0 y[0] =y  [0] +L y  [4] =L 2 + 3 = 5
+≥N N
+M = 5 N =M − 1 = 4 τ  =g
+ =2
+M−1
+ =2
+5−1 2
+M (M − 1)/2
+V  =+ V   +ref
+R
+ 
++R
+ 
+1 2
+R  
+2 V   =o
+R
+ 
++R
+ 
+1 2
+R  
+1 2(0.75) +V  (0.25) =o 1.5 + 0.25V  .o
+V  =UT 1.5 + 0.25(12) = +4.5 V V  =LT 1.5 + 0.25(−12) = −1.5 V
+V
+ 
+=H 4.5 − (−1.5) = 6 V
+V  
+ref V  =H 2V   =satR  +R  
+1 2
+R  
+1 2(12)(0.25) = 6 V V  
+ref
+A  =v −g  R  =m L −(5 mS)(4 kΩ) = −20 C  =M C  (1 −gd A  ) =v 20(1 + 20) = 420 fF
+C
+ 
+=in C
+ 
++gs C
+ 
+=M 100 + 420 = 520 fF
+1 ∣A
+ 
+∣v C
+ 
+=M C
+ 
+(1 +gd ∣A
+ 
+∣)v C
+ 
+∣A
+ 
+∣gd v
+===== PAGE 24 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 24 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Q.46 [Analog Circuits: Feedback Topologies | MSQ | 2M] — Answer: A, B, C, D
+Series mixing at input increases  by  — (A) TRUE. Shunt sampling at output decreases  by  — (B) TRUE. Voltage
+gain becomes  — (C) TRUE. Bandwidth expands by , keeping GBW constant — (D) TRUE.
+Trap / Shortcut: Series = increases impedance; Shunt = decreases impedance. Remember that rule for all four feedback topologies!
+Q.47 [Electronic Devices: BJT Ebers-Moll / Early Effect | NAT | 2M] — Answer: 52.5
+More exact formula: .
+Trap / Shortcut: GATE often accepts , but  is the exact derivative of .
+Q.48 [Digital Circuits: LFSR / Sequential State Machine | MCQ | 2M] — Answer: A
+Transition rule: , , .
+Init:  → Clk 1:  → Clk 2:  → Clk 3:  → Clk 4: .
+Trap / Shortcut: This primitive polynomial  produces a maximal-length sequence of period  states!
+Q.49 [Digital Circuits: Static CMOS Power | NAT | 2M] — Answer: 36
+Trap / Shortcut: Check units carefully: !
+Q.50 [Digital Circuits: DAC — R-2R Ladder | NAT | 2M] — Answer: 5.50
+. Therefore .
+Trap / Shortcut: 1 LSB ; so .
+Q.51 [Digital Circuits: Computer Organization — Addressing | MCQ | 2M] — Answer: A
+PC-relative addressing adds a signed offset to the current Program Counter (PC). Moving the entire program in memory preserves all
+internal branch/data offsets automatically.
+Trap / Shortcut: Immediate = constants; Direct = fixed globals; PC-relative = relocatable code & branches.
+Q.52 [Control Systems: Bode Plot Identification | MCQ | 2M] — Answer: A
+At low frequency ( ), slope  (Type 0) and magnitude .
+At , slope changes by  pole .
+At , slope changes again by  (to )  pole .
+Thus .
+Trap / Shortcut: Read DC gain from the  low-frequency plateau: .
+Q.53 [Control Systems: State Transition Matrix | MCQ | 2M] — Answer: A
+, .
+.
+Inverse Laplace gives .
+Trap / Shortcut: Sanity check at : , so ! That instantly eliminates (B) and (D).
+Q.54 [Control Systems: PID Controller | MSQ | 2M] — Answer: A, B, C
+The  pole adds an open-loop integrator (Type , (A) TRUE), driving step steady-state error to  ((B) TRUE), and injects  phase
+lag which reduces phase margin ((C) TRUE). Phase lead is a *derivative* (PD) effect, so (D) is FALSE.
+Trap / Shortcut: PI improves steady-state accuracy (at the cost of stability margin); PD improves transient stability.
+Q.55 [Communications: Autocorrelation & PSD | MCQ | 2M] — Answer: A
+Total average power . DC power . Variance (AC power) 
+.
+Trap / Shortcut: Split  into constant (DC ) + decaying (AC ).
+Q.56 [Communications: Mutual Information | NAT | 2M] — Answer: 0.189
+For a BSC, .
+Trap / Shortcut: At ,  so capacity drops to  (completely noisy channel).
+Z  
+in (1 +T ) Z  
+out (1 +T )
+A/(1 +T ) (1 +T )
+r  =o
+ =I  
+C
+V  +V  
+A CE
+ =2 mA
+100+5 52.5 kΩ
+V  /I  =A C 50 kΩ (V  +A V  )/I  =CE C 52.5 kΩ I  =C I  e (1 +S V  /VBE T V  /V  )CE A
+Q  =2
++ Q  ⊕1 Q  
+0 Q  =1
++ Q  
+2 Q  =0
++ Q  
+1
+(1, 0, 0) (0, 1, 0) (1, 0, 1) (1, 1, 0) (1, 1, 1)
+x +3 x + 1 2 −3 1 = 7
+P  =dyn αC  V  f =L DD
+2 0.25 × (50 × 10 ) ×−15 (1.2) ×2 (2 × 10 ) =9 3.6 × 10  W =−5 36μW.
+fF × GHz = 10 ×−15 10 =9 10 =−6 μW
+D = (1011)
+ 
+=2 8 + 2 + 1 = 11 ∣V
+ 
+∣ =o 8 ×
+ 
+=16
+11 5.50 V
+=V  /2 =ref N 8/16 = 0.5 V 11 × 0.5 = 5.50 V
+ω < 1 = 0 dB/dec = +20 dB ⟹ K = 10 =20/20 10
+ω = 1 rad/s −20 dB/dec ⟹ (1 +s)−1
+ω = 10 rad/s −20 dB/dec −40 dB/dec ⟹ (1 + 0.1s)−1
+G(s) =
+ 
+(1+s)(1+0.1s)
+10
+0 dB/dec +20 dB = 10
+sI −A =   [s
+2
+−1
+s + 3] det =s +2 3s + 2 = (s + 1)(s + 2)
+(sI −A)
+ 
+=11
+−1
+ 
+=(s+1)(s+2)
+s+3
+ 
+−s+1
+2
+ 
+s+2
+1
+Φ  (t) =11 2e −−t e−2t
+t = 0 Φ(0) =I Φ  (0) =11 2 − 1 = 1
+1/s +1 0 −90∘
+E[X (t)] =2 R  (0) =X 9 + 4 = 13 (E[X]) =2 lim  R  (τ) =τ→∞ X 9 σ  =X
+2 E[X ] −2
+(E[X]) =2 13 − 9 = 4
+R  (τ)X =μ2 =σ2
+C = 1 −H  (p) =2 1 − [−0.25 log  0.25 −2 0.75 log  0.75] =2 1 − [0.5 + 0.3113] = 1 − 0.8113 = 0.1887 ≈ 0.189
+p = 0.5 H  (0.5) =2 1 0
+===== PAGE 25 =====
+GATE 2027 EC Mock Test - 02 Electronics and Communication Engineering (EC)
+Page 25 of 25GATE 2027 EC Mock Test Series | Target: 100/100 | Difficult to Very Difficult
+Q.57 [Communications: QPSK BER | MCQ | 2M] — Answer: A
+Because QPSK consists of two orthogonal BPSK channels (I and Q) with Gray coding, its bit error rate is identically 
+, while using half the bandwidth!
+Trap / Shortcut: Same BER, double spectral efficiency — the exact reason QPSK is ubiquitous in wireless links.
+Q.58 [Communications: Nyquist ISI Criterion | MCQ | 2M] — Answer: A
+Passband BW .
+Trap / Shortcut: Roll-off  acts as excess bandwidth fraction: .
+Q.59 [Electromagnetics: Quarter-Wave Transformer | NAT | 2M] — Answer: 100
+Trap / Shortcut: Quarter-wave transformer works directly only for real loads; for complex loads, move to a  point first.
+Q.60 [Electromagnetics: Brewster Angle | NAT | 2M] — Answer: 71.57
+For non-magnetic media:
+Trap / Shortcut: Zero reflection at Brewster angle exists ONLY for parallel (TM) polarization in non-magnetic dielectrics.
+Q.61 [Electromagnetics: Waveguide Phase & Group Velocity | NAT | 2M] — Answer: 2.40
+Trap / Shortcut: Always check : here  and .
+Q.62 [Analog Circuits: Zener Regulator with r_z | NAT | 2M] — Answer: 0.179
+For small-signal line regulation, replace the Zener with . Equivalent load resistance: .
+Voltage divider:
+Trap / Shortcut: For line regulation , short the DC battery  and keep .
+Q.63 [Electronic Devices: Solar Cell Fill Factor | NAT | 2M] — Answer: 0.72
+Trap / Shortcut: Notice  and , so  mentally!
+Q.64 [Networks, Signals & Systems: Sampling — Reconstruction | MCQ | 2M] — Answer: A
+Frequencies are  and . With , the Nyquist limit is . Component  passes untouched.
+Component  aliases to  (since ). Output: 
+.
+Trap / Shortcut: Cosine is even, so negative aliased frequencies flip sign with NO phase change.
+Q.65 [Networks, Signals & Systems: Three-Phase / AC Power Factor | NAT | 2M] — Answer: 60
+Apparent power . Reactive power .
+Trap / Shortcut: Recognize the 60-80-100 power triangle whenever !
+P  =b
+Q(  ) =2E  /N  
+b 0 P  
+b,BPSK
+B =R  (1 +s α) ⟹ R  =s
+ =1+0.2
+12 10 kbaud
+α B =R  (1 +s α)
+Z
+ 
+=1
+ =Z
+ 
+Z
+ 
+0 L
+ =50 × 200
+ 
+=10000 100 Ω.
+V  /V  
+max min
+tanθ  =B
+ = 
+ε  
+r1
+ε  
+r2
+ =9 3 ⟹ θ  =B arctan(3) ≈ 71.565 ≈∘ 71.57 .∘
+v  =g c  =1 − (f  /f)c 2 3 × 10  =8 1 − 0.36 3 × 10 (0.8) =8 2.40 × 10  m/s.8
+v  v  =p g c2 v  =p 3/0.8 = 3.75 × 10  m/s8 3.75 × 2.40 = 9.00
+r  =z 20 Ω R  =eq r  ∥z R  =L
+ =1020
+20×1000 19.608 Ω
+ΔV  =o ΔV   =i
+R  +R  
+s eq
+R  
+eq 2 ×  =219.608
+19.608 0.17857 ≈ 0.179 V.
+ΔV  /ΔV  
+o i V  
+Z r  ∥z R  
+L
+FF =  =V  I  
+oc sc
+V
+ 
+I
+ 
+m m
+ =0.65 × 40
+0.52 × 36
+ =26.0
+18.72 0.72.
+0.52/0.65 = 0.80 36/40 = 0.90 FF = 0.80 × 0.90 = 0.72
+f
+ 
+=1 100 Hz f
+ 
+=2 350 Hz f
+ 
+=s 500 Hz 250 Hz f
+ 
+=1 100 Hz
+f =2 350 Hz ∣500 − 350∣ = 150 Hz < 250 Hz cos(−300πt) = cos(300πt) cos(200πt) +
+2 cos(300πt)
+S =  =cosϕ
+P
+ =0.8
+80 100 kVA Q =  =S −P2 2
+ =100 − 802 2 60 kVAR
+pf = 0.8
