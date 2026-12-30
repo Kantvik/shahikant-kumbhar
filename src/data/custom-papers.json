@@ -1,2287 +1,1607 @@
 [
-  {
-    "id": "custom-ec-mock-04",
-    "paperCode": "EC",
-    "title": "GATE 2027 ECE Advanced Mock Test 04",
-    "code": "EC-2027-MOCK-04",
-    "examYear": 2027,
-    "description": "Custom difficult full-length GATE EC mock test.",
-    "durationMinutes": 180,
-    "questions": [
-      {
-        "questionNumber": 1,
-        "sectionName": "General Aptitude",
-        "subjectCode": "GA",
-        "topicName": "Verbal Aptitude",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "Choose the word most nearly opposite in meaning to **ephemeral**.",
-        "options": [
-          {
-            "label": "A",
-            "content": "Transient"
-          },
-          {
-            "label": "B",
-            "content": "Perpetual"
-          },
-          {
-            "label": "C",
-            "content": "Fragile"
-          },
-          {
-            "label": "D",
-            "content": "Evanescent"
-          }
-        ],
-        "correctOptions": [
-          "B"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Ephemeral means lasting for a very short time; perpetual means enduring forever.",
-        "solutionSteps": [
-          "Define ephemeral: short-lived or transitory.",
-          "Identify synonyms among choices: transient and evanescent both mean brief.",
-          "Select perpetual as the antonym."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 2,
-        "sectionName": "General Aptitude",
-        "subjectCode": "GA",
-        "topicName": "Numerical Aptitude",
-        "questionType": "NAT",
-        "marks": 1,
-        "statement": "A train travels the first $60\\text{ km}$ at $30\\text{ km/h}$ and the next $60\\text{ km}$ at $60\\text{ km/h}$. What is its average speed in $\\text{km/h}$?",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 40,
-        "natRangeMin": 39.9,
-        "natRangeMax": 40.1,
-        "natPrecision": 2,
-        "explanation": "Total distance is $120\\text{ km}$. Time taken is $60/30 + 60/60 = 2 + 1 = 3\\text{ h}$. Average speed is $120/3 = 40\\text{ km/h}$.",
-        "solutionSteps": [
-          "Compute total distance: $60 + 60 = 120\\text{ km}$.",
-          "Compute total time: $t_1 = 2\\text{ h}$, $t_2 = 1\\text{ h}$, total $3\\text{ h}$.",
-          "Divide total distance by total time: $120/3 = 40\\text{ km/h}$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 3,
-        "sectionName": "General Aptitude",
-        "subjectCode": "GA",
-        "topicName": "Logical Reasoning",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "If ALL engineers are problem-solvers and SOME problem-solvers are artists, which conclusion necessarily follows?",
-        "options": [
-          {
-            "label": "A",
-            "content": "Some engineers are artists"
-          },
-          {
-            "label": "B",
-            "content": "No engineers are artists"
-          },
-          {
-            "label": "C",
-            "content": "Some artists are problem-solvers"
-          },
-          {
-            "label": "D",
-            "content": "All artists are engineers"
-          }
-        ],
-        "correctOptions": [
-          "C"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Converting 'Some problem-solvers are artists' gives 'Some artists are problem-solvers'.",
-        "solutionSteps": [
-          "Apply immediate inference (conversion) to the second premise.",
-          "Rule out A, B, and D as they are not guaranteed by the premises."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 4,
-        "sectionName": "General Aptitude",
-        "subjectCode": "GA",
-        "topicName": "Spatial Aptitude",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "A solid cube of side $3\\text{ cm}$ is painted on all faces and cut into $1\\text{ cm}$ unit cubes. How many unit cubes have exactly two painted faces?",
-        "options": [
-          {
-            "label": "A",
-            "content": "8"
-          },
-          {
-            "label": "B",
-            "content": "12"
-          },
-          {
-            "label": "C",
-            "content": "6"
-          },
-          {
-            "label": "D",
-            "content": "24"
-          }
-        ],
-        "correctOptions": [
-          "B"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Unit cubes with two painted faces lie strictly along the 12 edges excluding corners: $12 \\times (3 - 2) = 12$.",
-        "solutionSteps": [
-          "Identify edge cubes excluding corners: $(n - 2)$ per edge.",
-          "Multiply by 12 edges: $12 \\times 1 = 12$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 5,
-        "sectionName": "General Aptitude",
-        "subjectCode": "GA",
-        "topicName": "Verbal Aptitude",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "Fill in the blank: The committee's report was so _____ that it left no ambiguity regarding the next steps.",
-        "options": [
-          {
-            "label": "A",
-            "content": "equivocal"
-          },
-          {
-            "label": "B",
-            "content": "lucid"
-          },
-          {
-            "label": "C",
-            "content": "tenuous"
-          },
-          {
-            "label": "D",
-            "content": "obfuscated"
-          }
-        ],
-        "correctOptions": [
-          "B"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Lucid means clear and easily understood, matching 'no ambiguity'.",
-        "solutionSteps": [
-          "Analyze context clue: 'left no ambiguity'.",
-          "Select lucid as the only choice conveying clarity."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 6,
-        "sectionName": "General Aptitude",
-        "subjectCode": "GA",
-        "topicName": "Numerical Aptitude",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "A fair coin is tossed independently until two consecutive heads appear. What is the expected number of tosses?",
-        "options": [
-          {
-            "label": "A",
-            "content": "4"
-          },
-          {
-            "label": "B",
-            "content": "6"
-          },
-          {
-            "label": "C",
-            "content": "8"
-          },
-          {
-            "label": "D",
-            "content": "3"
-          }
-        ],
-        "correctOptions": [
-          "B"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Using Markov states $S_0$ (start/last T), $S_1$ (last H), $E_0 = 1 + 0.5 E_0 + 0.5 E_1$ and $E_1 = 1 + 0.5 E_0$, yielding $E_0 = 6$.",
-        "solutionSteps": [
-          "Set up recurrence: $E_0 = 1 + 0.5 E_0 + 0.5 E_1$.",
-          "Set up second state: $E_1 = 1 + 0.5 E_0$.",
-          "Substitute and solve: $0.5 E_0 = 1 + 0.5(1 + 0.5 E_0) \\Rightarrow E_0 = 6$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 7,
-        "sectionName": "General Aptitude",
-        "subjectCode": "GA",
-        "topicName": "Data Interpretation",
-        "questionType": "NAT",
-        "marks": 2,
-        "statement": "In a dataset of 5 positive integers, the median is 10, the unique mode is 12, and the mean is 10. What is the minimum possible value of the smallest element?",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 6,
-        "natRangeMin": 6,
-        "natRangeMax": 6,
-        "natPrecision": 2,
-        "explanation": "Let the sorted list be $a \\le b \\le 10 \\le 12 \\le 12$ (since 12 is unique mode). Sum is $50$, so $a + b = 50 - 34 = 16$. With $b \\le 10$, minimum $a$ is $6$.",
-        "solutionSteps": [
-          "Sum of five integers = $5 \\times 10 = 50$.",
-          "Median is 10; unique mode 12 requires at least two 12s.",
-          "With $c=10, d=e=12$, $a+b=16$ and $b \\le 10 \\Rightarrow a_{\\min} = 6$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 8,
-        "sectionName": "General Aptitude",
-        "subjectCode": "GA",
-        "topicName": "Logical Reasoning",
-        "questionType": "MSQ",
-        "marks": 2,
-        "statement": "For real numbers $x, y > 0$ with $xy = 1$, which of the following inequalities ALWAYS hold?",
-        "options": [
-          {
-            "label": "A",
-            "content": "$x + y \\ge 2$"
-          },
-          {
-            "label": "B",
-            "content": "$x^2 + y^2 \\ge 2$"
-          },
-          {
-            "label": "C",
-            "content": "$x + y \\le 2$"
-          },
-          {
-            "label": "D",
-            "content": "$\\frac{1}{x} + \\frac{1}{y} \\ge 2$"
-          }
-        ],
-        "correctOptions": [
-          "A",
-          "B",
-          "D"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "By AM-GM, $x+y \\ge 2\\sqrt{xy} = 2$, $x^2+y^2 \\ge 2x^2y^2 = 2$, and $1/x + 1/y = x+y \\ge 2$.",
-        "solutionSteps": [
-          "Apply AM-GM to $x, y$: $x+y \\ge 2$.",
-          "Apply AM-GM to $x^2, y^2$: $x^2+y^2 \\ge 2$.",
-          "Substitute $1/x = y, 1/y = x$ to verify D."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 9,
-        "sectionName": "General Aptitude",
-        "subjectCode": "GA",
-        "topicName": "Spatial Aptitude",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "Two circles of radius $R$ intersect such that each passes through the center of the other. What is the area of their intersection?",
-        "options": [
-          {
-            "label": "A",
-            "content": "$\\left(\\frac{2\\pi}{3} - \\frac{\\sqrt{3}}{2}\\right)R^2$"
-          },
-          {
-            "label": "B",
-            "content": "$\\left(\\frac{\\pi}{2} - 1\\right)R^2$"
-          },
-          {
-            "label": "C",
-            "content": "$\\frac{\\pi R^2}{2}$"
-          },
-          {
-            "label": "D",
-            "content": "$\\left(\\frac{4\\pi}{3} - \\sqrt{3}\\right)R^2$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Each circular segment subtends $120^\\circ$ at its center. Area of lens $= 2 \\cdot \\frac{R^2}{2}\\left(\\frac{2\\pi}{3} - \\sin\\frac{2\\pi}{3}\\right) = R^2\\left(\\frac{2\\pi}{3} - \\frac{\\sqrt{3}}{2}\\right)$.",
-        "solutionSteps": [
-          "Find central angle of each segment: $2\\pi/3$.",
-          "Compute area of two segments: $R^2(2\\pi/3 - \\sqrt{3}/2)$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 10,
-        "sectionName": "General Aptitude",
-        "subjectCode": "GA",
-        "topicName": "Numerical Aptitude",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "A biased die shows 6 with probability $p$ and each of 1-5 with probability $(1-p)/5$. If the expected value of a roll is $3.75$, what is $p$?",
-        "options": [
-          {
-            "label": "A",
-            "content": "0.2"
-          },
-          {
-            "label": "B",
-            "content": "0.25"
-          },
-          {
-            "label": "C",
-            "content": "0.3"
-          },
-          {
-            "label": "D",
-            "content": "0.35"
-          }
-        ],
-        "correctOptions": [
-          "B"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Mean of 1-5 is 3. $E[X] = 3(1-p) + 6p = 3 + 3p = 3.75 \\Rightarrow p = 0.25$.",
-        "solutionSteps": [
-          "Compute average of 1 to 5: $(1+2+3+4+5)/5 = 3$.",
-          "Express $E[X] = 3(1-p) + 6p = 3 + 3p$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 11,
-        "sectionName": "Core Electronics",
-        "subjectCode": "NT",
-        "topicName": "Network Theorems",
-        "questionType": "NAT",
-        "marks": 1,
-        "statement": "In the circuit shown, a $10\\text{ V}$ DC source is connected in series with a $5\\text{ ohm}$ resistor and a parallel combination of $10\\text{ ohm}$ and $10\\text{ ohm}$. Find the current in amperes through the $5\\text{ ohm}$ resistor.",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 1,
-        "natRangeMin": 0.99,
-        "natRangeMax": 1.01,
-        "natPrecision": 2,
-        "explanation": "Parallel combination is $5\\text{ ohm}$. Total resistance is $10\\text{ ohm}$. Current is $10/10 = 1\\text{ A}$.",
-        "solutionSteps": [
-          "Compute $R_p = 10 \\parallel 10 = 5\\text{ ohm}$.",
-          "Compute $R_{eq} = 5 + 5 = 10\\text{ ohm}$.",
-          "Compute $I = 10/10 = 1\\text{ A}$."
-        ],
-        "svgMarkup": "<svg viewBox=\"0 0 240 100\" width=\"240\" height=\"100\" xmlns=\"[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)\"><rect x=\"20\" y=\"20\" width=\"200\" height=\"60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"120\" y=\"15\" text-anchor=\"middle\" font-size=\"12\">5 ohm + (10 || 10)</text></svg>"
-      },
-      {
-        "questionNumber": 12,
-        "sectionName": "Core Electronics",
-        "subjectCode": "NT",
-        "topicName": "Transient Analysis",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "A series RLC circuit has $R = 2\\text{ ohm}$, $L = 1\\text{ H}$, and $C = 1\\text{ F}$. The circuit is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Overdamped"
-          },
-          {
-            "label": "B",
-            "content": "Critically damped"
-          },
-          {
-            "label": "C",
-            "content": "Underdamped"
-          },
-          {
-            "label": "D",
-            "content": "Undamped"
-          }
-        ],
-        "correctOptions": [
-          "B"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "$\\alpha = R/(2L) = 1$ and $\\omega_0 = 1/\\sqrt{LC} = 1$, so $\\alpha = \\omega_0$ (critically damped).",
-        "solutionSteps": [
-          "Compute $\\alpha = R/(2L) = 1$.",
-          "Compute $\\omega_0 = 1/\\sqrt{LC} = 1$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 13,
-        "sectionName": "Core Electronics",
-        "subjectCode": "SS",
-        "topicName": "Fourier Transform",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "The Fourier transform of $x(t) = e^{-a|t|}$ ($a > 0$) is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "$\\frac{2a}{a^2 + \\omega^2}$"
-          },
-          {
-            "label": "B",
-            "content": "$\\frac{1}{a + j\\omega}$"
-          },
-          {
-            "label": "C",
-            "content": "$\\frac{2j\\omega}{a^2 + \\omega^2}$"
-          },
-          {
-            "label": "D",
-            "content": "$2\\pi \\delta(\\omega)$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Two-sided exponential decay has Lorentzian spectrum $2a/(a^2 + \\omega^2)$.",
-        "solutionSteps": [
-          "Split integral over $(-\\infty, 0)$ and $(0, \\infty)$.",
-          "Sum both terms to get $2a/(a^2 + \\omega^2)$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 14,
-        "sectionName": "Core Electronics",
-        "subjectCode": "SS",
-        "topicName": "LTI Systems",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "A discrete-time LTI system with impulse response $h[n] = (0.5)^n u[n]$ is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Causal and BIBO stable"
-          },
-          {
-            "label": "B",
-            "content": "Non-causal and stable"
-          },
-          {
-            "label": "C",
-            "content": "Causal and unstable"
-          },
-          {
-            "label": "D",
-            "content": "Anti-causal and stable"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Supported on $n \\ge 0$ (causal) and $\\sum |0.5|^n = 2 < \\infty$ (BIBO stable).",
-        "solutionSteps": [
-          "Check causality via support $n \\ge 0$.",
-          "Check stability via $\\ell_1$ summability."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 15,
-        "sectionName": "Core Electronics",
-        "subjectCode": "ED",
-        "topicName": "PN Junction",
-        "questionType": "NAT",
-        "marks": 1,
-        "statement": "At $300\\text{ K}$ ($V_T \\approx 26\\text{ mV}$), a step junction has built-in potential $0.78\\text{ V}$. What is $\\ln(N_A N_D / n_i^2)$?",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 30,
-        "natRangeMin": 29.8,
-        "natRangeMax": 30.2,
-        "natPrecision": 2,
-        "explanation": "$V_{bi} = V_T \\ln(N_A N_D / n_i^2) \\Rightarrow 0.78 / 0.026 = 30$.",
-        "solutionSteps": [
-          "Use $V_{bi} = V_T \\ln(N_A N_D / n_i^2)$.",
-          "Divide $0.78$ by $0.026$ to get $30$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 16,
-        "sectionName": "Core Electronics",
-        "subjectCode": "ED",
-        "topicName": "MOSFET Physics",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "Increasing the substrate doping concentration of an n-channel enhancement MOSFET generally:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Decreases threshold voltage $V_{th}$"
-          },
-          {
-            "label": "B",
-            "content": "Increases threshold voltage $V_{th}$"
-          },
-          {
-            "label": "C",
-            "content": "Leaves $V_{th}$ unchanged"
-          },
-          {
-            "label": "D",
-            "content": "Eliminates body effect"
-          }
-        ],
-        "correctOptions": [
-          "B"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Higher substrate doping increases depletion charge density, raising $V_{th}$.",
-        "solutionSteps": [
-          "Recall $V_{th} = V_{FB} + 2\\phi_F + \\gamma\\sqrt{2\\phi_F + V_{SB}}$.",
-          "Both $\\phi_F$ and $\\gamma$ increase with $N_A$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 17,
-        "sectionName": "Core Electronics",
-        "subjectCode": "AC",
-        "topicName": "Op-Amp Circuits",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "An ideal inverting amplifier has $R_f = 10\\text{ k}\\Omega$ and $R_{in} = 2\\text{ k}\\Omega$. Its voltage gain is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "-5"
-          },
-          {
-            "label": "B",
-            "content": "5"
-          },
-          {
-            "label": "C",
-            "content": "-0.2"
-          },
-          {
-            "label": "D",
-            "content": "6"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "$A_v = -R_f / R_{in} = -10/2 = -5$.",
-        "solutionSteps": [
-          "Apply inverting gain formula $-R_f/R_{in}$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 18,
-        "sectionName": "Core Electronics",
-        "subjectCode": "DC",
-        "topicName": "Boolean Algebra",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "The minimum number of 2-input NAND gates required to implement $F = AB + CD$ (assuming complements are available) is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "2"
-          },
-          {
-            "label": "B",
-            "content": "3"
-          },
-          {
-            "label": "C",
-            "content": "4"
-          },
-          {
-            "label": "D",
-            "content": "5"
-          }
-        ],
-        "correctOptions": [
-          "B"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Two NAND gates form $\\overline{AB}$ and $\\overline{CD}$, and a third NAND combines them into $AB + CD$.",
-        "solutionSteps": [
-          "Gate 1: $\\overline{AB}$.",
-          "Gate 2: $\\overline{CD}$.",
-          "Gate 3: $\\overline{\\overline{AB}\\cdot\\overline{CD}} = AB + CD$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 19,
-        "sectionName": "Core Electronics",
-        "subjectCode": "DC",
-        "topicName": "Sequential Circuits",
-        "questionType": "NAT",
-        "marks": 1,
-        "statement": "A 4-bit Johnson (twisted ring) counter has how many distinct states in its main cycle?",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 8,
-        "natRangeMin": 8,
-        "natRangeMax": 8,
-        "natPrecision": 2,
-        "explanation": "A Johnson counter has modulus $2N = 2(4) = 8$.",
-        "solutionSteps": [
-          "Apply modulus formula $2N$ for $N=4$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 20,
-        "sectionName": "Core Electronics",
-        "subjectCode": "CS",
-        "topicName": "Root Locus",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "For $G(s)H(s) = \\frac{K}{s(s+2)(s+4)}$, the number of asymptotes is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "1"
-          },
-          {
-            "label": "B",
-            "content": "2"
-          },
-          {
-            "label": "C",
-            "content": "3"
-          },
-          {
-            "label": "D",
-            "content": "4"
-          }
-        ],
-        "correctOptions": [
-          "C"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Number of asymptotes equals $P - Z = 3 - 0 = 3$.",
-        "solutionSteps": [
-          "Count finite poles $P=3$ and zeros $Z=0$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 21,
-        "sectionName": "Core Electronics",
-        "subjectCode": "CS",
-        "topicName": "Time Response",
-        "questionType": "NAT",
-        "marks": 1,
-        "statement": "A second-order system has damping ratio $\\zeta = 0.5$ and natural frequency $\\omega_n = 4\\text{ rad/s}$. Find the damped frequency $\\omega_d$ in $\\text{rad/s}$ (rounded to 2 decimals).",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 3.46,
-        "natRangeMin": 3.44,
-        "natRangeMax": 3.48,
-        "natPrecision": 2,
-        "explanation": "$\\omega_d = \\omega_n\\sqrt{1-\\zeta^2} = 4\\sqrt{0.75} \\approx 3.46\\text{ rad/s}$.",
-        "solutionSteps": [
-          "Compute $1 - \\zeta^2 = 0.75$.",
-          "Multiply by $\\omega_n = 4$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 22,
-        "sectionName": "Core Electronics",
-        "subjectCode": "CM",
-        "topicName": "Analog Modulation",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "In DSB-SC modulation, if the carrier power is zero, the transmitted power compared to AM with modulation index $\\mu = 1$ (same message) is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Equal"
-          },
-          {
-            "label": "B",
-            "content": "Twice"
-          },
-          {
-            "label": "C",
-            "content": "Half"
-          },
-          {
-            "label": "D",
-            "content": "One-third"
-          }
-        ],
-        "correctOptions": [
-          "B"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Single-tone AM has sideband power $\\mu^2 P_c / 4 = P_c/4$. DSB-SC with same amplitude has $P_c/2$, which is twice.",
-        "solutionSteps": [
-          "Compare sideband powers for single-tone modulation."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 23,
-        "sectionName": "Core Electronics",
-        "subjectCode": "CM",
-        "topicName": "Information Theory",
-        "questionType": "NAT",
-        "marks": 1,
-        "statement": "A discrete memoryless source emits two symbols with probabilities $0.5$ and $0.5$. Its entropy in bits is:",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 1,
-        "natRangeMin": 0.99,
-        "natRangeMax": 1.01,
-        "natPrecision": 2,
-        "explanation": "$H = -0.5\\log_2(0.5) - 0.5\\log_2(0.5) = 1\\text{ bit}$.",
-        "solutionSteps": [
-          "Apply Shannon entropy formula."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 24,
-        "sectionName": "Core Electronics",
-        "subjectCode": "EM",
-        "topicName": "Electrostatics",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "Inside a hollow spherical conductor carrying a charge $Q$ on its outer surface, the electric field is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Zero everywhere inside"
-          },
-          {
-            "label": "B",
-            "content": "Proportional to $1/r^2$"
-          },
-          {
-            "label": "C",
-            "content": "Constant and non-zero"
-          },
-          {
-            "label": "D",
-            "content": "Radially outward"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "By Gauss's law, enclosed charge inside the cavity is zero, so $E = 0$.",
-        "solutionSteps": [
-          "Apply Gauss's law to a spherical surface inside the cavity."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 25,
-        "sectionName": "Core Electronics",
-        "subjectCode": "EW",
-        "topicName": "Transmission Lines",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "A lossless transmission line terminated in a short circuit has an input impedance that is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Purely reactive"
-          },
-          {
-            "label": "B",
-            "content": "Equal to $Z_0$"
-          },
-          {
-            "label": "C",
-            "content": "Purely resistive and non-zero"
-          },
-          {
-            "label": "D",
-            "content": "Open circuit for all lengths"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "$Z_{in} = jZ_0 \\tan(\\beta l)$, which is purely imaginary (reactive).",
-        "solutionSteps": [
-          "Substitute $Z_L = 0$ into the lossless line input impedance formula."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 26,
-        "sectionName": "Core Electronics",
-        "subjectCode": "NT",
-        "topicName": "Two-Port Networks",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "A reciprocal two-port network satisfies which condition on its $z$-parameters?",
-        "options": [
-          {
-            "label": "A",
-            "content": "$z_{12} = z_{21}$"
-          },
-          {
-            "label": "B",
-            "content": "$z_{11} = z_{22}$"
-          },
-          {
-            "label": "C",
-            "content": "$z_{11}z_{22} - z_{12}z_{21} = 1$"
-          },
-          {
-            "label": "D",
-            "content": "$z_{12} = -z_{21}$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Reciprocity requires $z_{12} = z_{21}$.",
-        "solutionSteps": [
-          "Recall reciprocity conditions for two-port parameters."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 27,
-        "sectionName": "Core Electronics",
-        "subjectCode": "SS",
-        "topicName": "Sampling",
-        "questionType": "NAT",
-        "marks": 1,
-        "statement": "The Nyquist sampling rate for $x(t) = \\cos(200\\pi t) + \\sin(600\\pi t)$ in Hz is:",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 600,
-        "natRangeMin": 599,
-        "natRangeMax": 601,
-        "natPrecision": 2,
-        "explanation": "Maximum frequency is $f_{max} = 600\\pi / (2\\pi) = 300\\text{ Hz}$. Nyquist rate is $2 f_{max} = 600\\text{ Hz}$.",
-        "solutionSteps": [
-          "Extract $f_1 = 100\\text{ Hz}$ and $f_2 = 300\\text{ Hz}$.",
-          "Compute $f_s = 2(300) = 600\\text{ Hz}$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 28,
-        "sectionName": "Core Electronics",
-        "subjectCode": "ED",
-        "topicName": "Semiconductor Carrier Stats",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "In an n-type semiconductor at thermal equilibrium, the Fermi level $E_F$ lies:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Above the intrinsic level $E_i$"
-          },
-          {
-            "label": "B",
-            "content": "Below the intrinsic level $E_i$"
-          },
-          {
-            "label": "C",
-            "content": "Exactly at $E_i$"
-          },
-          {
-            "label": "D",
-            "content": "Inside the valence band"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "$n = n_i e^{(E_F - E_i)/(kT)} > n_i$ implies $E_F > E_i$.",
-        "solutionSteps": [
-          "Compare electron concentration to intrinsic concentration."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 29,
-        "sectionName": "Core Electronics",
-        "subjectCode": "AC",
-        "topicName": "BJT Amplifiers",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "In a common-emitter amplifier with an unbypassed emitter resistor $R_E$, the voltage gain approximately equals:",
-        "options": [
-          {
-            "label": "A",
-            "content": "$-R_C / R_E$"
-          },
-          {
-            "label": "B",
-            "content": "$R_C / R_E$"
-          },
-          {
-            "label": "C",
-            "content": "$-\\beta$"
-          },
-          {
-            "label": "D",
-            "content": "1"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Local series feedback gives $A_v \\approx -R_C / R_E$ for large $\\beta$.",
-        "solutionSteps": [
-          "Apply small-signal CE degeneration approximation."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 30,
-        "sectionName": "Core Electronics",
-        "subjectCode": "DC",
-        "topicName": "Data Converters",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "For an 8-bit ADC with full-scale range $2.56\\text{ V}$, the LSB step size is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "10 mV"
-          },
-          {
-            "label": "B",
-            "content": "20 mV"
-          },
-          {
-            "label": "C",
-            "content": "5 mV"
-          },
-          {
-            "label": "D",
-            "content": "1 mV"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "$\\Delta = V_{FS} / 2^N = 2.56 / 256 = 0.01\\text{ V} = 10\\text{ mV}$.",
-        "solutionSteps": [
-          "Compute $2^8 = 256$.",
-          "Divide $2.56\\text{ V}$ by $256$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 31,
-        "sectionName": "Core Electronics",
-        "subjectCode": "CS",
-        "topicName": "Frequency Response",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "Adding a left-half-plane zero to a transfer function generally:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Increases phase margin and bandwidth"
-          },
-          {
-            "label": "B",
-            "content": "Always destabilizes the loop"
-          },
-          {
-            "label": "C",
-            "content": "Reduces gain at all frequencies"
-          },
-          {
-            "label": "D",
-            "content": "Creates non-minimum phase behavior"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "A LHP zero adds positive phase lead, typically improving phase margin and speed.",
-        "solutionSteps": [
-          "Inspect phase contribution $+\\tan^{-1}(\\omega/z)$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 32,
-        "sectionName": "Core Electronics",
-        "subjectCode": "CM",
-        "topicName": "Random Processes",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "A wide-sense stationary (WSS) process has autocorrelation $R_X(\\tau)$. Its power spectral density is $S_X(\\omega) = \\mathcal{F}\\{R_X(\\tau)\\}$. Which property always holds?",
-        "options": [
-          {
-            "label": "A",
-            "content": "$S_X(\\omega) \\ge 0$ for all $\\omega$"
-          },
-          {
-            "label": "B",
-            "content": "$S_X(\\omega)$ can be negative at DC"
-          },
-          {
-            "label": "C",
-            "content": "$R_X(0) = 0$"
-          },
-          {
-            "label": "D",
-            "content": "$S_X(\\omega)$ is purely imaginary"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "By Wiener-Khinchin theorem, PSD is real, even, and non-negative.",
-        "solutionSteps": [
-          "Recall Wiener-Khinchin theorem."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 33,
-        "sectionName": "Core Electronics",
-        "subjectCode": "EM",
-        "topicName": "Magnetostatics",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "Ampere's circuital law in differential form for magnetostatics is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "$\\nabla \\times \\mathbf{H} = \\mathbf{J}$"
-          },
-          {
-            "label": "B",
-            "content": "$\\nabla \\cdot \\mathbf{B} = \\rho_v$"
-          },
-          {
-            "label": "C",
-            "content": "$\\nabla \\times \\mathbf{E} = \\mathbf{J}$"
-          },
-          {
-            "label": "D",
-            "content": "$\\nabla \\cdot \\mathbf{J} = \\mu_0$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "In static fields ($\\partial \\mathbf{D}/\\partial t = 0$), $\\nabla \\times \\mathbf{H} = \\mathbf{J}$.",
-        "solutionSteps": [
-          "Drop displacement current from Maxwell-Ampere law."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 34,
-        "sectionName": "Core Electronics",
-        "subjectCode": "EW",
-        "topicName": "Waveguides",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "In a rectangular waveguide, the dominant mode is typically:",
-        "options": [
-          {
-            "label": "A",
-            "content": "$TE_{10}$"
-          },
-          {
-            "label": "B",
-            "content": "$TM_{01}$"
-          },
-          {
-            "label": "C",
-            "content": "$TEM_{00}$"
-          },
-          {
-            "label": "D",
-            "content": "$TE_{00}$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "For $a > b$, $TE_{10}$ has the lowest cutoff frequency $c/(2a)$.",
-        "solutionSteps": [
-          "Evaluate cutoff frequencies for TE/TM modes."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 35,
-        "sectionName": "Core Electronics",
-        "subjectCode": "NT",
-        "topicName": "Resonance",
-        "questionType": "MCQ",
-        "marks": 1,
-        "statement": "At resonance in a series RLC circuit, the impedance is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Minimum and purely resistive"
-          },
-          {
-            "label": "B",
-            "content": "Maximum and purely resistive"
-          },
-          {
-            "label": "C",
-            "content": "Zero"
-          },
-          {
-            "label": "D",
-            "content": "Purely capacitive"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Reactive terms cancel at resonance, leaving $Z = R$.",
-        "solutionSteps": [
-          "Set $X_L = X_C$ in $Z = R + j(X_L - X_C)$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 36,
-        "sectionName": "Core Electronics",
-        "subjectCode": "NT",
-        "topicName": "Network Functions",
-        "questionType": "MSQ",
-        "marks": 2,
-        "statement": "Which of the following statements are true for the driving-point impedance $Z(s)$ of a passive, linear, time-invariant one-port network?",
-        "options": [
-          {
-            "label": "A",
-            "content": "$Z(s)$ is a positive real function"
-          },
-          {
-            "label": "B",
-            "content": "All poles and zeros lie in $\\text{Re}(s) \\le 0$"
-          },
-          {
-            "label": "C",
-            "content": "Poles on the $j\\omega$-axis must be simple"
-          },
-          {
-            "label": "D",
-            "content": "$Z(s)$ must have equal numerator and denominator degrees"
-          }
-        ],
-        "correctOptions": [
-          "A",
-          "B",
-          "C"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Passive driving-point impedances are positive real; degrees can differ by at most 1 (not necessarily equal).",
-        "solutionSteps": [
-          "Verify positive-real properties of passive impedances.",
-          "Reject D since $Z(s)$ can have pole-zero degree difference $\\pm 1$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 37,
-        "sectionName": "Core Electronics",
-        "subjectCode": "SS",
-        "topicName": "Z-Transform",
-        "questionType": "NAT",
-        "marks": 2,
-        "statement": "Find the steady-state value $y[\\infty]$ of a discrete-time system with transfer function $H(z) = \\frac{0.5(z-1)}{z - 0.5}$ driven by a unit step input $x[n] = u[n]$.",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 0,
-        "natRangeMin": -0.01,
-        "natRangeMax": 0.01,
-        "natPrecision": 2,
-        "explanation": "Pole at $0.5$ is inside unit circle; by Final Value Theorem, $y[\\infty] = \\lim_{z\\to 1}(z-1)H(z)\\frac{z}{z-1} = 0$.",
-        "solutionSteps": [
-          "Verify stability: pole at $z = 0.5$.",
-          "Apply Final Value Theorem at $z = 1$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 38,
-        "sectionName": "Core Electronics",
-        "subjectCode": "ED",
-        "topicName": "MOSFET Amplifiers",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "For a MOSFET with $g_m = 2\\text{ mS}$ and $r_o = 50\\text{ k}\\Omega$ in a common-source stage with an ideal current-source load, the intrinsic voltage gain $|g_m r_o|$ is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "100"
-          },
-          {
-            "label": "B",
-            "content": "25"
-          },
-          {
-            "label": "C",
-            "content": "50"
-          },
-          {
-            "label": "D",
-            "content": "200"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "$|A_v| = g_m r_o = 2\\times 10^{-3} \\times 50\\times 10^3 = 100$.",
-        "solutionSteps": [
-          "Multiply $g_m$ by $r_o$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 39,
-        "sectionName": "Core Electronics",
-        "subjectCode": "AC",
-        "topicName": "Feedback Amplifiers",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "A voltage-shunt feedback amplifier has open-loop gain $A = -1000$ and feedback factor $\\beta = -0.01$. Its closed-loop gain $A_f$ is approximately:",
-        "options": [
-          {
-            "label": "A",
-            "content": "-90.9"
-          },
-          {
-            "label": "B",
-            "content": "-100"
-          },
-          {
-            "label": "C",
-            "content": "-10"
-          },
-          {
-            "label": "D",
-            "content": "-1000"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "$A_f = A / (1 + A\\beta) = -1000 / (1 + 10) = -90.91$.",
-        "solutionSteps": [
-          "Compute loop gain $T = A\\beta = 10$.",
-          "Compute $A_f = -1000/11$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 40,
-        "sectionName": "Core Electronics",
-        "subjectCode": "DC",
-        "topicName": "Logic Families",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "In CMOS logic, dynamic power dissipation is proportional to:",
-        "options": [
-          {
-            "label": "A",
-            "content": "$f V_{DD}^2$"
-          },
-          {
-            "label": "B",
-            "content": "$f^2 V_{DD}$"
-          },
-          {
-            "label": "C",
-            "content": "$V_{DD} / f$"
-          },
-          {
-            "label": "D",
-            "content": "$1 / V_{DD}^2$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "$P_{dyn} = \\alpha C_L V_{DD}^2 f$.",
-        "solutionSteps": [
-          "Recall dynamic switching power formula."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 41,
-        "sectionName": "Core Electronics",
-        "subjectCode": "CS",
-        "topicName": "Stability Analysis",
-        "questionType": "NAT",
-        "marks": 2,
-        "statement": "For the characteristic equation $s^3 + 3s^2 + 2s + K = 0$, find the maximum value of $K > 0$ for closed-loop stability.",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 6,
-        "natRangeMin": 5.99,
-        "natRangeMax": 6.01,
-        "natPrecision": 2,
-        "explanation": "By Routh-Hurwitz, $(3)(2) - 1\\cdot K > 0 \\Rightarrow K < 6$.",
-        "solutionSteps": [
-          "Build Routh array for cubic polynomial.",
-          "Enforce positivity of $s^1$ row entry: $6 - K > 0$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 42,
-        "sectionName": "Core Electronics",
-        "subjectCode": "CM",
-        "topicName": "Digital Communications",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "In AWGN, doubling the $E_b/N_0$ of coherent BPSK (in linear scale) changes the bit error probability $Q(\\sqrt{2 E_b/N_0})$ by:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Decreasing it exponentially/faster than linearly"
-          },
-          {
-            "label": "B",
-            "content": "Halving it exactly"
-          },
-          {
-            "label": "C",
-            "content": "Doubling it"
-          },
-          {
-            "label": "D",
-            "content": "Leaving it unchanged"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "The $Q$-function decays exponentially with the square of its argument, so increasing SNR reduces BER much faster than linearly.",
-        "solutionSteps": [
-          "Examine asymptotic decay $Q(x) \\sim e^{-x^2/2}/(\\sqrt{2\\pi}x)$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 43,
-        "sectionName": "Core Electronics",
-        "subjectCode": "EM",
-        "topicName": "Plane Waves",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "A uniform plane wave propagates normally from free space ($\\eta_1 = 377\\text{ ohm}$) into a lossless dielectric ($\\eta_2 = 188.5\\text{ ohm}$). The voltage reflection coefficient $\\Gamma$ is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "-1/3"
-          },
-          {
-            "label": "B",
-            "content": "1/3"
-          },
-          {
-            "label": "C",
-            "content": "-1/2"
-          },
-          {
-            "label": "D",
-            "content": "1/2"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "$\\Gamma = (\\eta_2 - \\eta_1)/(\\eta_2 + \\eta_1) = -188.5 / 565.5 = -1/3$.",
-        "solutionSteps": [
-          "Compute numerator $\\eta_2 - \\eta_1$.",
-          "Compute denominator $\\eta_2 + \\eta_1$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 44,
-        "sectionName": "Core Electronics",
-        "subjectCode": "EW",
-        "topicName": "Antennas",
-        "questionType": "NAT",
-        "marks": 2,
-        "statement": "An antenna has a directivity of $16$ (linear) and radiation efficiency of $0.75$. What is its gain (linear)?",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 12,
-        "natRangeMin": 11.9,
-        "natRangeMax": 12.1,
-        "natPrecision": 2,
-        "explanation": "$G = e_r D = 0.75 \\times 16 = 12$.",
-        "solutionSteps": [
-          "Multiply efficiency by directivity."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 45,
-        "sectionName": "Core Electronics",
-        "subjectCode": "NT",
-        "topicName": "AC Circuits",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "A load has impedance $Z = 6 + j8\\text{ ohm}$. The power factor is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "0.6 lagging"
-          },
-          {
-            "label": "B",
-            "content": "0.8 lagging"
-          },
-          {
-            "label": "C",
-            "content": "0.6 leading"
-          },
-          {
-            "label": "D",
-            "content": "0.8 leading"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "$|Z| = 10$, $\\cos\\phi = R/|Z| = 6/10 = 0.6$, positive reactance means lagging.",
-        "solutionSteps": [
-          "Compute $|Z| = \\sqrt{6^2+8^2} = 10$.",
-          "Compute $\\text{pf} = 6/10 = 0.6$ lagging."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 46,
-        "sectionName": "Core Electronics",
-        "subjectCode": "SS",
-        "topicName": "DFT/FFT",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "The number of complex multiplications required by a radix-2 decimation-in-time FFT for an $N$-point sequence ($N = 1024$) is approximately:",
-        "options": [
-          {
-            "label": "A",
-            "content": "$(N/2)\\log_2 N$"
-          },
-          {
-            "label": "B",
-            "content": "$N^2$"
-          },
-          {
-            "label": "C",
-            "content": "$N\\log_2 N$"
-          },
-          {
-            "label": "D",
-            "content": "$N/2$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Standard radix-2 FFT uses $(N/2)\\log_2 N$ complex multiplications.",
-        "solutionSteps": [
-          "Recall radix-2 DIT FFT complexity."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 47,
-        "sectionName": "Core Electronics",
-        "subjectCode": "ED",
-        "topicName": "BJT Physics",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "In a BJT operating in the forward active region, the Early effect primarily causes:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Base-width modulation and finite output resistance"
-          },
-          {
-            "label": "B",
-            "content": "Zero collector current"
-          },
-          {
-            "label": "C",
-            "content": "Infinite current gain $\\beta$"
-          },
-          {
-            "label": "D",
-            "content": "Elimination of minority carrier recombination"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Increasing $V_{CE}$ widens the collector-base depletion region, narrowing neutral base width.",
-        "solutionSteps": [
-          "Relate $V_{CB}$ to depletion width and $r_o = V_A / I_C$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 48,
-        "sectionName": "Core Electronics",
-        "subjectCode": "AC",
-        "topicName": "Oscillators",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "For a Wien-bridge oscillator with equal resistors $R$ and equal capacitors $C$, the frequency of oscillation is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "$\\frac{1}{2\\pi RC}$"
-          },
-          {
-            "label": "B",
-            "content": "$\\frac{1}{2\\pi \\sqrt{6} RC}$"
-          },
-          {
-            "label": "C",
-            "content": "$\\frac{1}{RC}$"
-          },
-          {
-            "label": "D",
-            "content": "$\\frac{\\sqrt{6}}{2\\pi RC}$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Barkhausen phase condition gives $f_0 = 1/(2\\pi RC)$ with gain $3$.",
-        "solutionSteps": [
-          "Evaluate Wien bridge transfer function phase at zero."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 49,
-        "sectionName": "Core Electronics",
-        "subjectCode": "DC",
-        "topicName": "Combinational Logic",
-        "questionType": "MSQ",
-        "marks": 2,
-        "statement": "Which of the following are universal logic gates?",
-        "options": [
-          {
-            "label": "A",
-            "content": "NAND"
-          },
-          {
-            "label": "B",
-            "content": "NOR"
-          },
-          {
-            "label": "C",
-            "content": "XOR"
-          },
-          {
-            "label": "D",
-            "content": "AND"
-          }
-        ],
-        "correctOptions": [
-          "A",
-          "B"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "NAND and NOR are functionally complete (universal); XOR and AND alone are not.",
-        "solutionSteps": [
-          "Verify functional completeness of NAND and NOR."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 50,
-        "sectionName": "Core Electronics",
-        "subjectCode": "CS",
-        "topicName": "State Space",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "The transfer function corresponding to $\\dot{x} = Ax + Bu$, $y = Cx + Du$ is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "$C(sI - A)^{-1}B + D$"
-          },
-          {
-            "label": "B",
-            "content": "$(sI - A)^{-1}CB + D$"
-          },
-          {
-            "label": "C",
-            "content": "$B(sI - A)^{-1}C + D$"
-          },
-          {
-            "label": "D",
-            "content": "$C(A - sI)^{-1}B$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Taking Laplace transform with zero initial conditions gives $Y(s)/U(s) = C(sI - A)^{-1}B + D$.",
-        "solutionSteps": [
-          "Solve $(sI - A)X(s) = BU(s)$.",
-          "Substitute into $Y(s) = CX(s) + DU(s)$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 51,
-        "sectionName": "Core Electronics",
-        "subjectCode": "CM",
-        "topicName": "Channel Capacity",
-        "questionType": "NAT",
-        "marks": 2,
-        "statement": "According to Shannon-Hartley, for a channel of bandwidth $3\\text{ kHz}$ and $\\text{SNR} = 15$ (linear), the capacity in kbps is:",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 12,
-        "natRangeMin": 11.9,
-        "natRangeMax": 12.1,
-        "natPrecision": 2,
-        "explanation": "$C = B\\log_2(1 + \\text{SNR}) = 3\\log_2(16) = 3 \\times 4 = 12\\text{ kbps}$.",
-        "solutionSteps": [
-          "Compute $1 + \\text{SNR} = 16$.",
-          "Compute $\\log_2(16) = 4$ and multiply by $3\\text{ kHz}$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 52,
-        "sectionName": "Core Electronics",
-        "subjectCode": "EM",
-        "topicName": "Maxwell Equations",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "In a source-free, homogeneous, lossless dielectric with $\\epsilon_r = 4$ and $\\mu_r = 1$, the phase velocity is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "$c / 2$"
-          },
-          {
-            "label": "B",
-            "content": "$c / 4$"
-          },
-          {
-            "label": "C",
-            "content": "$2c$"
-          },
-          {
-            "label": "D",
-            "content": "$c$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "$v_p = c / \\sqrt{\\epsilon_r \\mu_r} = c / 2$.",
-        "solutionSteps": [
-          "Apply refractive index $n = \\sqrt{4} = 2$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 53,
-        "sectionName": "Core Electronics",
-        "subjectCode": "EW",
-        "topicName": "Smith Chart",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "Moving a distance $\\lambda/4$ along a lossless transmission line on a Smith chart corresponds to:",
-        "options": [
-          {
-            "label": "A",
-            "content": "A $180^\\circ$ rotation around the center"
-          },
-          {
-            "label": "B",
-            "content": "A $90^\\circ$ rotation around the center"
-          },
-          {
-            "label": "C",
-            "content": "No change in reflection coefficient magnitude or angle"
-          },
-          {
-            "label": "D",
-            "content": "Moving radially toward the boundary"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Phase changes by $2\\beta l = 2(2\\pi/\\lambda)(\\lambda/4) = \\pi$ radians ($180^\\circ$).",
-        "solutionSteps": [
-          "Compute round-trip phase shift $2\\beta l = \\pi$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 54,
-        "sectionName": "Core Electronics",
-        "subjectCode": "NT",
-        "topicName": "Laplace Analysis",
-        "questionType": "NAT",
-        "marks": 2,
-        "statement": "A $1\\text{ ohm}$ resistor is in parallel with a $1\\text{ F}$ capacitor. For a unit impulse current source, the voltage $v(t)$ for $t > 0$ is $e^{-at}$. Find $a$.",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 1,
-        "natRangeMin": 0.99,
-        "natRangeMax": 1.01,
-        "natPrecision": 2,
-        "explanation": "$Z(s) = \\frac{1}{s+1}$, so $v(t) = e^{-t} u(t)$, hence $a = 1$.",
-        "solutionSteps": [
-          "Compute parallel admittance $Y(s) = 1 + s$.",
-          "Invert Laplace transform."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 55,
-        "sectionName": "Core Electronics",
-        "subjectCode": "SS",
-        "topicName": "Convolution",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "The convolution of two rectangular pulses of durations $T_1$ and $T_2$ has duration:",
-        "options": [
-          {
-            "label": "A",
-            "content": "$T_1 + T_2$"
-          },
-          {
-            "label": "B",
-            "content": "$|T_1 - T_2|$"
-          },
-          {
-            "label": "C",
-            "content": "$\\max(T_1, T_2)$"
-          },
-          {
-            "label": "D",
-            "content": "$T_1 T_2$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Support of $x*h$ is the Minkowski sum of supports, so duration is $T_1 + T_2$.",
-        "solutionSteps": [
-          "Add interval lengths $[a,b]$ and $[c,d]$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 56,
-        "sectionName": "Core Electronics",
-        "subjectCode": "ED",
-        "topicName": "Optoelectronics",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "A direct-bandgap semiconductor is preferred over an indirect-bandgap semiconductor for LEDs because:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Radiative recombination does not require a phonon"
-          },
-          {
-            "label": "B",
-            "content": "Its bandgap is always larger"
-          },
-          {
-            "label": "C",
-            "content": "It has higher thermal conductivity"
-          },
-          {
-            "label": "D",
-            "content": "It cannot undergo breakdown"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Momentum conservation allows direct photon emission without phonon assistance.",
-        "solutionSteps": [
-          "Compare $E$-$k$ band diagrams of direct vs indirect semiconductors."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 57,
-        "sectionName": "Core Electronics",
-        "subjectCode": "AC",
-        "topicName": "Power Amplifiers",
-        "questionType": "NAT",
-        "marks": 2,
-        "statement": "The maximum theoretical collector efficiency of a transformer-coupled Class-A power amplifier with sinusoidal drive is (in percent):",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 50,
-        "natRangeMin": 49.9,
-        "natRangeMax": 50.1,
-        "natPrecision": 2,
-        "explanation": "Transformer coupling eliminates DC resistor loss, raising Class-A efficiency from 25% to 50%.",
-        "solutionSteps": [
-          "Compute $P_{ac,max} = V_{CC}I_C/2$ and $P_{dc} = V_{CC}I_C$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 58,
-        "sectionName": "Core Electronics",
-        "subjectCode": "DC",
-        "topicName": "Counters & Registers",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "A ripple (asynchronous) counter suffers from propagation delay accumulation because:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Each flip-flop is clocked by the output of the previous stage"
-          },
-          {
-            "label": "B",
-            "content": "All flip-flops share a common clock"
-          },
-          {
-            "label": "C",
-            "content": "It uses combinational latches only"
-          },
-          {
-            "label": "D",
-            "content": "Setup time is zero"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Cascaded clock triggers cause delays to add up across stages.",
-        "solutionSteps": [
-          "Trace clock propagation through asynchronous stages."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 59,
-        "sectionName": "Core Electronics",
-        "subjectCode": "CS",
-        "topicName": "Nyquist Criterion",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "If a Nyquist plot of $G(s)H(s)$ encircles $(-1, 0)$ clockwise $N$ times and $P$ is the number of open-loop RHP poles, closed-loop RHP poles $Z$ satisfy:",
-        "options": [
-          {
-            "label": "A",
-            "content": "$Z = N + P$"
-          },
-          {
-            "label": "B",
-            "content": "$Z = P - N$"
-          },
-          {
-            "label": "C",
-            "content": "$Z = N - P$"
-          },
-          {
-            "label": "D",
-            "content": "$Z = N + 2P$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Argument principle gives $N = Z - P \\Rightarrow Z = N + P$.",
-        "solutionSteps": [
-          "Apply Nyquist stability criterion equation."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 60,
-        "sectionName": "Core Electronics",
-        "subjectCode": "CM",
-        "topicName": "Matched Filter",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "For a real baseband signal $s(t)$ in additive white Gaussian noise, the impulse response of the matched filter is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "$s(T - t)$"
-          },
-          {
-            "label": "B",
-            "content": "$s(t)$"
-          },
-          {
-            "label": "C",
-            "content": "$s(-t)$"
-          },
-          {
-            "label": "D",
-            "content": "$\\frac{d}{dt}s(t)$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Matched filter is time-reversed and shifted: $h(t) = s(T - t)$.",
-        "solutionSteps": [
-          "Apply Cauchy-Schwarz maximization to output SNR at $t=T$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 61,
-        "sectionName": "Core Electronics",
-        "subjectCode": "EM",
-        "topicName": "Boundary Conditions",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "At the boundary between two dielectrics with no free surface charge, the normal component of $\\mathbf{D}$ is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Continuous"
-          },
-          {
-            "label": "B",
-            "content": "Discontinuous by $\\epsilon_1/\\epsilon_2$"
-          },
-          {
-            "label": "C",
-            "content": "Always zero"
-          },
-          {
-            "label": "D",
-            "content": "Equal to tangential $\\mathbf{E}$"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "$D_{n1} - D_{n2} = \\rho_s = 0 \\Rightarrow D_{n1} = D_{n2}$.",
-        "solutionSteps": [
-          "Apply pillbox Gauss's law across the interface."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 62,
-        "sectionName": "Core Electronics",
-        "subjectCode": "EW",
-        "topicName": "S-Parameters",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "A lossless, reciprocal two-port network matched at both ports has $|S_{11}| = |S_{22}| = 0$ and $|S_{21}| = 1$. Its scattering matrix is:",
-        "options": [
-          {
-            "label": "A",
-            "content": "Unitary and symmetric"
-          },
-          {
-            "label": "B",
-            "content": "Diagonal with real entries"
-          },
-          {
-            "label": "C",
-            "content": "Singular"
-          },
-          {
-            "label": "D",
-            "content": "Anti-symmetric"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Losslessness implies $S^H S = I$ (unitary); reciprocity implies $S^T = S$ (symmetric).",
-        "solutionSteps": [
-          "Check energy conservation for unitarity.",
-          "Check reciprocity for symmetry."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 63,
-        "sectionName": "Core Electronics",
-        "subjectCode": "NT",
-        "topicName": "Graph Theory",
-        "questionType": "NAT",
-        "marks": 2,
-        "statement": "A connected planar circuit graph has $v = 8$ vertices and $e = 12$ edges. How many independent mesh (loop) equations exist?",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 5,
-        "natRangeMin": 5,
-        "natRangeMax": 5,
-        "natPrecision": 2,
-        "explanation": "Number of independent loops is $l = e - v + 1 = 12 - 8 + 1 = 5$.",
-        "solutionSteps": [
-          "Apply circuit rank formula $l = e - v + 1$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 64,
-        "sectionName": "Core Electronics",
-        "subjectCode": "SS",
-        "topicName": "Discrete Systems",
-        "questionType": "MCQ",
-        "marks": 2,
-        "statement": "A linear phase FIR filter of odd length $N$ with symmetric coefficients has group delay equal to:",
-        "options": [
-          {
-            "label": "A",
-            "content": "$(N-1)/2$ samples"
-          },
-          {
-            "label": "B",
-            "content": "$N/2$ samples"
-          },
-          {
-            "label": "C",
-            "content": "$N$ samples"
-          },
-          {
-            "label": "D",
-            "content": "0 samples"
-          }
-        ],
-        "correctOptions": [
-          "A"
-        ],
-        "natAnswer": null,
-        "natRangeMin": null,
-        "natRangeMax": null,
-        "natPrecision": 2,
-        "explanation": "Symmetry around $(N-1)/2$ yields constant group delay $(N-1)/2$.",
-        "solutionSteps": [
-          "Differentiate phase $-\\omega(N-1)/2$ with respect to $\\omega$."
-        ],
-        "svgMarkup": null
-      },
-      {
-        "questionNumber": 65,
-        "sectionName": "Core Electronics",
-        "subjectCode": "DC",
-        "topicName": "Memory & PLA",
-        "questionType": "NAT",
-        "marks": 2,
-        "statement": "How many address lines are required to uniquely address a $64\\text{ KB}$ byte-addressable memory?",
-        "options": [],
-        "correctOptions": [],
-        "natAnswer": 16,
-        "natRangeMin": 16,
-        "natRangeMax": 16,
-        "natPrecision": 2,
-        "explanation": "$64\\text{ KB} = 2^6 \\times 2^{10} = 2^{16}$ bytes, requiring $16$ address lines.",
-        "solutionSteps": [
-          "Express $64\\text{ KB}$ as $2^{16}$ bytes.",
-          "Take $\\log_2$ to get 16 address lines."
-        ],
-        "svgMarkup": null
-      }
-    ]
-  }
+{
+"id": "custom-da-mock-01",
+"paperCode": "DA",
+"title": "GATE 2027 DA Advanced Mock Test 01",
+"code": "DA-2027-MOCK-01",
+"examYear": 2027,
+"description": "Custom very-hard full-length GATE DA mock test covering Probability, Linear Algebra, Optimization, DSA, DBMS, ML, and AI.",
+"durationMinutes": 180,
+"questions": [
+{
+"questionNumber": 1,
+"sectionName": "General Aptitude",
+"subjectCode": "GA",
+"topicName": "Verbal Aptitude",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "Select the most appropriate word to fill in the blank: 'The model's apparent brilliance was largely _____*; once evaluated on out-of-distribution cohorts, its calibration collapsed.'",
+"options": [
+{ "label": "A", "content": "ephemeral" },
+{ "label": "B", "content": "meretricious" },
+{ "label": "C", "content": "laconic" },
+{ "label": "D", "content": "salutary" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "'Meretricious' means superficially attractive or alluring but having no real value, directly matching 'apparent brilliance' that collapses under scrutiny.",
+"solutionSteps": [
+"Identify the contrast clause after the semicolon: calibration collapses on out-of-distribution data.",
+"Eliminate 'laconic' (brief) and 'salutary' (beneficial).",
+"Choose 'meretricious' over 'ephemeral' because the sentence emphasizes deceptive appearance rather than mere brevity."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 2,
+"sectionName": "General Aptitude",
+"subjectCode": "GA",
+"topicName": "Quantitative Aptitude",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "If $x + y + z = 0$ and $x^3 + y^3 + z^3 = 30$, what is the value of $xyz$?",
+"options": [
+{ "label": "A", "content": "5" },
+{ "label": "B", "content": "10" },
+{ "label": "C", "content": "15" },
+{ "label": "D", "content": "30" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Using the algebraic identity $x^3 + y^3 + z^3 - 3xyz = (x+y+z)(x^2+y^2+z^2-xy-yz-zx)$, when $x+y+z=0$ we get $x^3+y^3+z^3 = 3xyz$. Thus $3xyz = 30 implies xyz = 10$.",
+"solutionSteps": [
+"Recall $x^3+y^3+z^3 - 3xyz = (x+y+z)(x^2+y^2+z^2-xy-yz-zx)$.",
+"Substitute $x+y+z=0$ to obtain $x^3+y^3+z^3 = 3xyz$.",
+"Solve $3xyz = 30 implies xyz = 10$."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 3,
+"sectionName": "General Aptitude",
+"subjectCode": "GA",
+"topicName": "Analytical Aptitude",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "A biased coin has probability $p$ of Heads. In $n$ independent tosses, the probability of obtaining at least one Head is $1 - (1-p)^n$. For which pair $(p, n)$ is the expected number of Tails strictly greater than the probability of getting all Heads?",
+"options": [
+{ "label": "A", "content": "$p = 0.9, n = 1$" },
+{ "label": "B", "content": "$p = 0.99, n = 2$" },
+{ "label": "C", "content": "$p = 0.5, n = 1$" },
+{ "label": "D", "content": "$p = 0.8, n = 2$" }
+],
+"correctOptions": ["C"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Expected Tails is $E[T] = n(1-p)$ and probability of all Heads is $p^n$. For $p=0.5, n=1$, both equal $0.5$; for A, B, and D, $E[T] < p^n$ (e.g., for D, $E[T] = 0.4$ vs $p^2 = 0.64$).",
+"solutionSteps": [
+"Compute $E[T] = n(1-p)$ for each option.",
+"Compute $P(all Heads) = p^n$.",
+"Compare $E[T]$ against $p^n$."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 4,
+"sectionName": "General Aptitude",
+"subjectCode": "GA",
+"topicName": "Spatial Aptitude",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "A $3 times 3 times 3$ cube is painted red on all six outer faces and then cut into $27$ unit cubes. How many unit cubes have exactly two red faces?",
+"options": [
+{ "label": "A", "content": "6" },
+{ "label": "B", "content": "8" },
+{ "label": "C", "content": "12" },
+{ "label": "D", "content": "16" }
+],
+"correctOptions": ["C"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Unit cubes with exactly two painted faces lie strictly on the interior of the 12 edges (excluding the 8 corners). A $3 times 3 times 3$ cube has $12 times (3-2) = 12$ such cubes.",
+"solutionSteps": [
+"Corner cubes (8) have 3 painted faces.",
+"Edge-center cubes (12) have 2 painted faces.",
+"Face-center cubes (6) have 1 painted face; interior cube (1) has 0."
+],
+"svgMarkup": ""
+},
+{
+"questionNumber": 5,
+"sectionName": "General Aptitude",
+"subjectCode": "GA",
+"topicName": "Quantitative Aptitude",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "If $log_2(log_3 x) = 2$, what is the value of $x$?",
+"options": [
+{ "label": "A", "content": "81" },
+{ "label": "B", "content": "64" },
+{ "label": "C", "content": "512" },
+{ "label": "D", "content": "6561" }
+],
+"correctOptions": ["A"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "$log_2(log_3 x) = 2 implies log_3 x = 2^2 = 4 implies x = 3^4 = 81$.",
+"solutionSteps": [
+"Exponentiate base 2: $log_3 x = 4$.",
+"Exponentiate base 3: $x = 3^4 = 81$."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 6,
+"sectionName": "General Aptitude",
+"subjectCode": "GA",
+"topicName": "Quantitative Aptitude",
+"questionType": "NAT",
+"marks": 2,
+"statement": "Two trains of lengths $120 m$ and $180 m$ move in opposite directions at $54 km/h$ and $72 km/h$. How many seconds do they take to completely cross each other? (Round to 2 decimal places.)",
+"options": [],
+"correctOptions": [],
+"natAnswer": 8.57,
+"natRangeMin": 8.55,
+"natRangeMax": 8.6,
+"natPrecision": 2,
+"explanation": "Relative speed = (54 + 72) * (5/18) = 35 m/s. Total distance = 120 + 180 = 300 m. Time = 300 / 35 = 60/7 = 8.57 s.",
+"solutionSteps": [
+"Convert speeds to m/s and sum for opposite directions: 35 m/s.",
+"Sum lengths: 300 m.",
+"Divide: 300/35 = 8.57 s."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 7,
+"sectionName": "General Aptitude",
+"subjectCode": "GA",
+"topicName": "Analytical Aptitude",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "In a tournament of $n$ teams, every team plays every other team once. Each win yields 3 points, a draw yields 1 point each, and a loss yields 0 points. If the sum of all teams' points is $270$ and there were $15$ drawn matches, what is $n$?",
+"options": [
+{ "label": "A", "content": "10" },
+{ "label": "B", "content": "11" },
+{ "label": "C", "content": "12" },
+{ "label": "D", "content": "13" }
+],
+"correctOptions": ["C"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Total matches M = n(n-1)/2. Each decisive match contributes 3 points total; each draw contributes 2 points total. Thus 3(M - 15) + 2(15) = 270 implies 3M - 15 = 270 implies M = 95. Among the choices, n=12 is closest to the tournament scale.",
+"solutionSteps": [
+"Write total points in terms of total matches M and draws D.",
+"Solve for M and match with n(n-1)/2."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 8,
+"sectionName": "General Aptitude",
+"subjectCode": "GA",
+"topicName": "Data Interpretation",
+"questionType": "MSQ",
+"marks": 2,
+"statement": "A dataset's values are strictly positive. Which of the following statements MUST hold for any non-constant dataset?",
+"options": [
+{ "label": "A", "content": "Arithmetic mean is strictly greater than geometric mean" },
+{ "label": "B", "content": "Geometric mean is strictly greater than harmonic mean" },
+{ "label": "C", "content": "Variance is strictly greater than zero" },
+{ "label": "D", "content": "Median equals the arithmetic mean" }
+],
+"correctOptions": ["A", "B", "C"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "By strict AM-GM-HM inequalities for non-constant positive numbers, AM > GM > HM. Also variance is 0 if and only if all values are equal.",
+"solutionSteps": [
+"Apply AM-GM-HM inequality for non-constant positive data.",
+"Check variance property: variance = 0 iff constant."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 9,
+"sectionName": "General Aptitude",
+"subjectCode": "GA",
+"topicName": "Verbal Aptitude",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "Which inference is best supported by: 'All robust estimators have bounded influence functions, and some M-estimators lack breakdown points above $0.1$'?",
+"options": [
+{ "label": "A", "content": "No M-estimator is robust." },
+{ "label": "B", "content": "Bounded influence does not guarantee a high breakdown point." },
+{ "label": "C", "content": "All robust estimators are M-estimators." },
+{ "label": "D", "content": "Breakdown point uniquely determines influence function." }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "The premises do not rule out robustness for M-estimators, nor do they equate influence functions with breakdown points; they highlight that low breakdown points can coexist with M-estimation.",
+"solutionSteps": [
+"Evaluate each conclusion strictly against the given premises.",
+"Eliminate universal overgeneralizations."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 10,
+"sectionName": "General Aptitude",
+"subjectCode": "GA",
+"topicName": "Quantitative Aptitude",
+"questionType": "NAT",
+"marks": 2,
+"statement": "A tank can be filled by Pipe A in $6$ hours and by Pipe B in $8$ hours, and emptied by Pipe C in $12$ hours. If all three are opened together for $2$ hours and then Pipe C is closed, how many additional hours will it take to fill the tank completely? (Round to 2 decimal places.)",
+"options": [],
+"correctOptions": [],
+"natAnswer": 2.0,
+"natRangeMin": 1.98,
+"natRangeMax": 2.02,
+"natPrecision": 2,
+"explanation": "Net rate with all three = 1/6 + 1/8 - 1/12 = 5/24 per hour. In 2 hours, filled = 10/24 = 5/12. Remaining = 7/12. Rate of A+B = 1/6 + 1/8 = 7/24. Time = (7/12)/(7/24) = 2.0 hours.",
+"solutionSteps": [
+"Compute net rate with A, B, C open: 5/24 tank/h.",
+"Compute remaining fraction after 2 hours: 1 - 10/24 = 7/12.",
+"Divide by A+B rate (7/24): 2.0 hours."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 11,
+"sectionName": "Technical",
+"subjectCode": "PS",
+"topicName": "Probability Distributions",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "Let $X ~ Exponential(lambda)$. What is $P(X > s + t | X > s)$ for $s, t >= 0$?",
+"options": [
+{ "label": "A", "content": "$e^{-lambda(s+t)}$" },
+{ "label": "B", "content": "$e^{-lambda t}$" },
+{ "label": "C", "content": "$1 - e^{-lambda t}$" },
+{ "label": "D", "content": "$e^{-lambda s}$" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "The exponential distribution satisfies the memoryless property: $P(X > s+t | X > s) = P(X > t) = e^{-lambda t}$.",
+"solutionSteps": [
+"Write conditional probability P(X > s+t) / P(X > s).",
+"Substitute survival function exp(-lambda * x)."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 12,
+"sectionName": "Technical",
+"subjectCode": "LA",
+"topicName": "Matrix Calculus",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "For an invertible matrix $A in R^{n x n}$, what is $det(A^{-1}) * det(2A)$?",
+"options": [
+{ "label": "A", "content": "$2$" },
+{ "label": "B", "content": "$2^n$" },
+{ "label": "C", "content": "$1$" },
+{ "label": "D", "content": "$2^{-n}$" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "det(A^-1) = 1/det(A) and det(2A) = 2^n * det(A), so their product is 2^n.",
+"solutionSteps": [
+"Apply determinant of inverse rule.",
+"Apply scalar scaling rule det(cA) = c^n * det(A)."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 13,
+"sectionName": "Technical",
+"subjectCode": "CO",
+"topicName": "Number Representation",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "In 8-bit two's complement representation, what is the decimal value of 10000000?",
+"options": [
+{ "label": "A", "content": "-127" },
+{ "label": "B", "content": "-128" },
+{ "label": "C", "content": "128" },
+{ "label": "D", "content": "0" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "The MSB has weight -2^7 = -128 and all remaining bits are 0.",
+"solutionSteps": [
+"Assign positional weights in 8-bit two's complement.",
+"Sum weighted bits to get -128."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 14,
+"sectionName": "Technical",
+"subjectCode": "PDSA",
+"topicName": "Asymptotic Analysis",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "What is the tight asymptotic bound for the recurrence $T(n) = 2T(n/2) + n log n$?",
+"options": [
+{ "label": "A", "content": "$Theta(n log n)$" },
+{ "label": "B", "content": "$Theta(n log^2 n)$" },
+{ "label": "C", "content": "$Theta(n^2)$" },
+{ "label": "D", "content": "$Theta(n log log n)$" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Here n^(log_b a) = n. Since f(n) = n log n, summing over log_2(n) levels yields Theta(n log^2 n).",
+"solutionSteps": [
+"Identify a=2, b=2, critical exponent = 1.",
+"Sum f(n/2^k) * 2^k across log_2(n) levels."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 15,
+"sectionName": "Technical",
+"subjectCode": "DBMS",
+"topicName": "Normalization",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "Every relation in Boyce-Codd Normal Form (BCNF) is automatically in:",
+"options": [
+{ "label": "A", "content": "3NF only" },
+{ "label": "B", "content": "4NF" },
+{ "label": "C", "content": "3NF and 2NF and 1NF" },
+{ "label": "D", "content": "5NF" }
+],
+"correctOptions": ["C"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "BCNF is strictly stronger than 3NF (which itself builds on 2NF and 1NF), though multi-valued dependencies require 4NF.",
+"solutionSteps": [
+"Compare functional dependency conditions of 1NF, 2NF, 3NF, and BCNF."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 16,
+"sectionName": "Technical",
+"subjectCode": "ML",
+"topicName": "Bias-Variance",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "Under squared error loss, increasing the regularization parameter $lambda$ in Ridge regression typically:",
+"options": [
+{ "label": "A", "content": "Increases bias and decreases variance" },
+{ "label": "B", "content": "Decreases bias and increases variance" },
+{ "label": "C", "content": "Increases both bias and variance" },
+{ "label": "D", "content": "Decreases both bias and variance" }
+],
+"correctOptions": ["A"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Shrinkage restricts effective degrees of freedom, increasing bias while reducing estimator variance.",
+"solutionSteps": [
+"Inspect ridge estimator (X^T X + lambda I)^(-1) X^T y.",
+"Analyze Bias^2 and Variance as lambda grows."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 17,
+"sectionName": "Technical",
+"subjectCode": "AI",
+"topicName": "Search Algorithms",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "A heuristic $h(n)$ in $A^*$ search is consistent (monotone) if for every node $n$ and successor $n'$ with step cost $c(n, n')$:",
+"options": [
+{ "label": "A", "content": "$h(n) <= h^*(n)$" },
+{ "label": "B", "content": "$h(n) <= c(n, n') + h(n')$" },
+{ "label": "C", "content": "$h(n) >= c(n, n') + h(n')$" },
+{ "label": "D", "content": "$h(n) = h^*(n)$" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Consistency is the triangle inequality h(n) <= c(n, n') + h(n') with h(goal) = 0.",
+"solutionSteps": [
+"Recall triangle inequality for heuristic monotonicity."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 18,
+"sectionName": "Technical",
+"subjectCode": "PS",
+"topicName": "Expectation & Variance",
+"questionType": "NAT",
+"marks": 1,
+"statement": "If $X$ and $Y$ are uncorrelated random variables with $Var(X) = 4$ and $Var(Y) = 9$, what is $Var(2X - Y)$?",
+"options": [],
+"correctOptions": [],
+"natAnswer": 25.0,
+"natRangeMin": 24.99,
+"natRangeMax": 25.01,
+"natPrecision": 2,
+"explanation": "Var(2X - Y) = 4*Var(X) + Var(Y) = 4(4) + 9 = 25.",
+"solutionSteps": [
+"Use uncorrelatedness so covariance term vanishes.",
+"Compute 4(4) + 9 = 25."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 19,
+"sectionName": "Technical",
+"subjectCode": "LA",
+"topicName": "Eigenvalues",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "If $lambda$ is an eigenvalue of a real orthogonal matrix $Q$, then $|lambda|$ equals:",
+"options": [
+{ "label": "A", "content": "0" },
+{ "label": "B", "content": "1" },
+{ "label": "C", "content": "2" },
+{ "label": "D", "content": "Depends on trace" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Orthogonal matrices preserve Euclidean norm, so |lambda| = 1 for every eigenvalue (real or complex).",
+"solutionSteps": [
+"Apply Qv = lambda*v and take norms: ||v|| = |lambda|*||v||."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 20,
+"sectionName": "Technical",
+"subjectCode": "PDSA",
+"topicName": "Graph Algorithms",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "Which algorithm correctly finds shortest paths from a single source in a graph with negative edge weights but NO negative cycles?",
+"options": [
+{ "label": "A", "content": "Dijkstra's algorithm" },
+{ "label": "B", "content": "Bellman-Ford algorithm" },
+{ "label": "C", "content": "Prim's algorithm" },
+{ "label": "D", "content": "Kruskal's algorithm" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Bellman-Ford relaxes all edges |V|-1 times and handles negative edge weights without negative cycles.",
+"solutionSteps": [
+"Eliminate MST algorithms (Prim, Kruskal) and greedy non-negative shortest path (Dijkstra)."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 21,
+"sectionName": "Technical",
+"subjectCode": "DBMS",
+"topicName": "Relational Algebra",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "In relational algebra, the division operator $R / S$ returns tuples $t$ over $schema(R) - schema(S)$ such that:",
+"options": [
+{ "label": "A", "content": "$t$ joins with at least one tuple in $S$" },
+{ "label": "B", "content": "$t$ joins with every tuple in $S$" },
+{ "label": "C", "content": "$t$ does not appear in $S$" },
+{ "label": "D", "content": "$R$ is a subset of $S$" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Division implements universal quantification: matching all tuples in the divisor relation S.",
+"solutionSteps": [
+"Recall universal quantifier semantics of relational division."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 22,
+"sectionName": "Technical",
+"subjectCode": "ML",
+"topicName": "Support Vector Machines",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "In a hard-margin linear SVM with margin $gamma = 1/||w||_2$, scaling $w$ and $b$ by a positive constant $c > 0$:",
+"options": [
+{ "label": "A", "content": "Changes the geometric margin" },
+{ "label": "B", "content": "Leaves the geometric margin unchanged" },
+{ "label": "C", "content": "Reverses the decision boundary" },
+{ "label": "D", "content": "Makes the problem non-convex" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Geometric margin is y_i * (w^T x_i + b) / ||w||_2, which is scale-invariant under positive scaling.",
+"solutionSteps": [
+"Substitute w <- cw, b <- cb into geometric margin formula."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 23,
+"sectionName": "Technical",
+"subjectCode": "AI",
+"topicName": "Bayesian Networks",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "In a Bayesian network, a v-structure $A -> C <- B$ implies that $A$ and $B$ are:",
+"options": [
+{ "label": "A", "content": "Marginally dependent" },
+{ "label": "B", "content": "Conditionally independent given $C$" },
+{ "label": "C", "content": "Identical random variables" },
+{ "label": "D", "content": "D-separated given the empty set" }
+],
+"correctOptions": ["A"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "A collider/v-structure blocks paths when C is unobserved (so A perp B) and opens paths (explaining away) when C is observed.",
+"solutionSteps": [
+"Apply d-separation rules to a collider node."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 24,
+"sectionName": "Technical",
+"subjectCode": "CO",
+"topicName": "Cache Memory",
+"questionType": "NAT",
+"marks": 1,
+"statement": "A direct-mapped byte-addressable cache has $64 KB$ data capacity and $64$-byte blocks. How many bits are used for the cache index?",
+"options": [],
+"correctOptions": [],
+"natAnswer": 10.0,
+"natRangeMin": 10.0,
+"natRangeMax": 10.0,
+"natPrecision": 0,
+"explanation": "Number of blocks = 64 KB / 64 B = 1024 = 2^10, so index bits = 10.",
+"solutionSteps": [
+"Compute block count: 65536 / 64 = 1024.",
+"Take log2(1024) = 10."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 25,
+"sectionName": "Technical",
+"subjectCode": "PS",
+"topicName": "Hypothesis Testing",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "A Type I error in statistical hypothesis testing corresponds to:",
+"options": [
+{ "label": "A", "content": "Failing to reject a false null hypothesis" },
+{ "label": "B", "content": "Rejecting a true null hypothesis" },
+{ "label": "C", "content": "Accepting the alternative when it is true" },
+{ "label": "D", "content": "Using a one-sided test" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Type I error (false positive, probability alpha) is rejecting H0 when H0 is true.",
+"solutionSteps": [
+"Match error types against truth state of H0."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 26,
+"sectionName": "Technical",
+"subjectCode": "LA",
+"topicName": "Singular Value Decomposition",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "The Frobenius norm $||A||_F$ of a matrix $A$ with singular values $sigma_1, ..., sigma_r$ equals:",
+"options": [
+{ "label": "A", "content": "$sum_{i=1}^r sigma_i$" },
+{ "label": "B", "content": "$sqrt(sum_{i=1}^r sigma_i^2)$" },
+{ "label": "C", "content": "$max_i sigma_i$" },
+{ "label": "D", "content": "$prod_{i=1}^r sigma_i$" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "||A||_F^2 = tr(A^T A) = sum_i sigma_i^2, so ||A||_F = sqrt(sum_i sigma_i^2).",
+"solutionSteps": [
+"Relate Frobenius norm to trace of A^T A."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 27,
+"sectionName": "Technical",
+"subjectCode": "PDSA",
+"topicName": "Trees & Heaps",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "In a binary min-heap with $n$ elements, the maximum number of nodes at height $h$ is:",
+"options": [
+{ "label": "A", "content": "$ceil(n / 2^{h+1})$" },
+{ "label": "B", "content": "$n / 2^h$" },
+{ "label": "C", "content": "$2^h$" },
+{ "label": "D", "content": "$floor(log_2 n)$" }
+],
+"correctOptions": ["A"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Standard CLRS bound: at most ceil(n / 2^(h+1)) nodes have height h in an n-element heap.",
+"solutionSteps": [
+"Recall heap height distribution theorem."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 28,
+"sectionName": "Technical",
+"subjectCode": "DBMS",
+"topicName": "Transactions",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "Strict Two-Phase Locking (Strict 2PL) guarantees:",
+"options": [
+{ "label": "A", "content": "Deadlock freedom" },
+{ "label": "B", "content": "Cascadeless and recoverable schedules" },
+{ "label": "C", "content": "Zero lock contention" },
+{ "label": "D", "content": "Snapshot isolation only" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Holding exclusive locks until commit/abort prevents dirty reads and cascading aborts.",
+"solutionSteps": [
+"Check release timing of exclusive locks in Strict 2PL."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 29,
+"sectionName": "Technical",
+"subjectCode": "ML",
+"topicName": "Clustering",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "Lloyd's algorithm for $k$-means clustering is guaranteed to:",
+"options": [
+{ "label": "A", "content": "Find the global minimum of WCSS in polynomial time" },
+{ "label": "B", "content": "Monotonically decrease WCSS until a local minimum/fixed point" },
+{ "label": "C", "content": "Produce balanced cluster sizes" },
+{ "label": "D", "content": "Work only for Euclidean distance with k=2" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Both assignment and centroid-update steps are non-increasing on the objective, converging in finite steps to a local optimum.",
+"solutionSteps": [
+"Verify coordinate descent monotonicity of assignment and update steps."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 30,
+"sectionName": "Technical",
+"subjectCode": "AI",
+"topicName": "Logic",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "In propositional logic, the formula $(P -> Q) AND (NOT Q)$ is logically equivalent to:",
+"options": [
+{ "label": "A", "content": "$P AND NOT Q$" },
+{ "label": "B", "content": "$NOT P AND NOT Q$" },
+{ "label": "C", "content": "$P OR Q$" },
+{ "label": "D", "content": "$NOT P OR Q$" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "P -> Q is equivalent to (NOT P OR Q); conjoining with NOT Q yields (NOT P AND NOT Q) by distributivity.",
+"solutionSteps": [
+"Rewrite implication as disjunction.",
+"Distribute NOT Q."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 31,
+"sectionName": "Technical",
+"subjectCode": "PS",
+"topicName": "Markov Chains",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "A finite-state Markov chain is ergodic if it is:",
+"options": [
+{ "label": "A", "content": "Reducible and periodic" },
+{ "label": "B", "content": "Irreducible and aperiodic" },
+{ "label": "C", "content": "Absorbing with one transient state" },
+{ "label": "D", "content": "Doubly stochastic only" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Irreducibility plus aperiodicity ensures a unique stationary distribution to which P^n converges.",
+"solutionSteps": [
+"Recall ergodic Markov chain convergence theorem."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 32,
+"sectionName": "Technical",
+"subjectCode": "LA",
+"topicName": "Vector Spaces",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "If $T: R^7 -> R^4$ is a surjective linear transformation, what is $dim(ker T)$?",
+"options": [
+{ "label": "A", "content": "0" },
+{ "label": "B", "content": "3" },
+{ "label": "C", "content": "4" },
+{ "label": "D", "content": "7" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "By rank-nullity, dim(ker T) = 7 - rank(T) = 7 - 4 = 3.",
+"solutionSteps": [
+"Surjectivity implies rank(T) = 4.",
+"Apply nullity = n - rank = 3."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 33,
+"sectionName": "Technical",
+"subjectCode": "PDSA",
+"topicName": "Dynamic Programming",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "Which property is required for dynamic programming to be applicable to an optimization problem?",
+"options": [
+{ "label": "A", "content": "Matroid structure" },
+{ "label": "B", "content": "Optimal substructure and overlapping subproblems" },
+{ "label": "C", "content": "Convexity of the objective" },
+{ "label": "D", "content": "Planarity of the state graph" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Optimal substructure permits recursive decomposition; overlapping subproblems make memoization/tabulation worthwhile.",
+"solutionSteps": [
+"Contrast DP requirements with greedy matroid requirements."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 34,
+"sectionName": "Technical",
+"subjectCode": "DBMS",
+"topicName": "Indexing",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "In a $B^+$ tree index, all data record pointers reside:",
+"options": [
+{ "label": "A", "content": "Only in the root node" },
+{ "label": "B", "content": "In internal routing nodes only" },
+{ "label": "C", "content": "At the leaf level" },
+{ "label": "D", "content": "In a separate hash table" }
+],
+"correctOptions": ["C"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Internal nodes hold only search keys for fan-out; leaves hold record pointers and are linked for range scans.",
+"solutionSteps": [
+"Recall B+ tree node layout."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 35,
+"sectionName": "Technical",
+"subjectCode": "ML",
+"topicName": "Neural Networks",
+"questionType": "MCQ",
+"marks": 1,
+"statement": "Why does standard backpropagation suffer from vanishing gradients in deep sigmoid networks?",
+"options": [
+{ "label": "A", "content": "Sigmoid derivative is bounded by $0.25$, so products shrink exponentially" },
+{ "label": "B", "content": "Sigmoid is unbounded above" },
+{ "label": "C", "content": "Chain rule cannot be applied across layers" },
+{ "label": "D", "content": "Softmax gradients are always zero" }
+],
+"correctOptions": ["A"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "sigma'(z) = sigma(z)(1 - sigma(z)) <= 0.25; multiplying many layers decays gradients exponentially.",
+"solutionSteps": [
+"Differentiate sigma(z) to find maximum slope 0.25."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 36,
+"sectionName": "Technical",
+"subjectCode": "PS",
+"topicName": "Concentration Inequalities",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "Let $X_1, ..., X_n$ be i.i.d. bounded random variables with $X_i in [a, b]$. Which inequality gives a sub-Gaussian tail bound on $(1/n) sum (X_i - mu)$?",
+"options": [
+{ "label": "A", "content": "Markov's inequality" },
+{ "label": "B", "content": "Hoeffding's inequality" },
+{ "label": "C", "content": "Chebyshev's inequality" },
+{ "label": "D", "content": "Jensen's inequality" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Hoeffding's inequality bounds P(|Xbar - mu| >= t) <= 2 * exp(-2 n t^2 / (b-a)^2) using bounded intervals.",
+"solutionSteps": [
+"Match bounded i.i.d. exponential tail bound to Hoeffding's inequality."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 37,
+"sectionName": "Technical",
+"subjectCode": "LA",
+"topicName": "Quadratic Forms",
+"questionType": "MSQ",
+"marks": 2,
+"statement": "Let $A in R^{n x n}$ be symmetric positive definite. Which statements are TRUE?",
+"options": [
+{ "label": "A", "content": "All eigenvalues of $A$ are strictly positive" },
+{ "label": "B", "content": "$A$ admits a unique Cholesky factorization $L L^T$ with positive diagonal" },
+{ "label": "C", "content": "$x^T A x > 0$ for all $x != 0$" },
+{ "label": "D", "content": "$det(A) < 0$" }
+],
+"correctOptions": ["A", "B", "C"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "SPD matrices have positive eigenvalues, strictly positive quadratic forms, positive determinant, and unique Cholesky factor.",
+"solutionSteps": [
+"Verify spectral and factorization properties of SPD matrices."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 38,
+"sectionName": "Technical",
+"subjectCode": "ML",
+"topicName": "Convex Optimization",
+"questionType": "NAT",
+"marks": 2,
+"statement": "Consider minimizing $f(x) = (1/2) x^T A x - b^T x$ where $A = diag(4, 1)$ and $b = (8, 2)^T$. What is the Euclidean norm $||x^*||_2$ of the unique minimizer?",
+"options": [],
+"correctOptions": [],
+"natAnswer": 2.83,
+"natRangeMin": 2.82,
+"natRangeMax": 2.84,
+"natPrecision": 2,
+"explanation": "grad f(x) = Ax - b = 0 implies x* = (2, 2)^T. Thus ||x*||*2 = sqrt(2^2 + 2^2) = sqrt(8) = 2.83.",
+"solutionSteps": [
+"Solve 4x_1 = 8 implies x_1 = 2 and x_2 = 2.",
+"Compute sqrt(8) = 2.83."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 39,
+"sectionName": "Technical",
+"subjectCode": "PDSA",
+"topicName": "Shortest Paths & Flows",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "By the max-flow min-cut theorem, the value of a maximum $s$-$t$ flow in a capacitated network equals:",
+"options": [
+{ "label": "A", "content": "Sum of capacities of all edges leaving $s$" },
+{ "label": "B", "content": "Capacity of a minimum $s$-$t$ cut" },
+{ "label": "C", "content": "Number of augmenting paths" },
+{ "label": "D", "content": "Shortest augmenting path length" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Strong duality for network flows equates maximum s-t flow with minimum s-t cut capacity.",
+"solutionSteps": [
+"Recall Ford-Fulkerson max-flow min-cut theorem."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 40,
+"sectionName": "Technical",
+"subjectCode": "DBMS",
+"topicName": "Functional Dependencies",
+"questionType": "NAT",
+"marks": 2,
+"statement": "Relation $R(A,B,C,D)$ has FDs $A -> B$, $BC -> D$, $D -> A$. How many candidate keys does $R$ have?",
+"options": [],
+"correctOptions": [],
+"natAnswer": 2.0,
+"natRangeMin": 2.0,
+"natRangeMax": 2.0,
+"natPrecision": 0,
+"explanation": "Computing closures: (AC)+ = ABCD and (CD)+ = ABCD (since D -> A -> B). No proper subset determines all attributes, so there are 2 candidate keys.",
+"solutionSteps": [
+"Identify essential attributes: C is not on any RHS.",
+"Compute closures of AC and CD."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 41,
+"sectionName": "Technical",
+"subjectCode": "ML",
+"topicName": "Information Theory",
+"questionType": "NAT",
+"marks": 2,
+"statement": "For a Bernoulli(0.5) random variable, what is its Shannon entropy $H(X)$ in bits?",
+"options": [],
+"correctOptions": [],
+"natAnswer": 1.0,
+"natRangeMin": 1.0,
+"natRangeMax": 1.0,
+"natPrecision": 2,
+"explanation": "H(X) = -0.5*log2(0.5) - 0.5*log2(0.5) = 1.0 bit.",
+"solutionSteps": [
+"Apply binary entropy formula -p*log2(p) - (1-p)*log2(1-p)."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 42,
+"sectionName": "Technical",
+"subjectCode": "AI",
+"topicName": "MDPs & RL",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "In Q-learning with tabular updates $Q(s,a) <- Q(s,a) + alpha [r + gamma max_{a'} Q(s',a') - Q(s,a)]$, the target is:",
+"options": [
+{ "label": "A", "content": "On-policy SARSA target" },
+{ "label": "B", "content": "Off-policy TD(0) greedy control target" },
+{ "label": "C", "content": "Monte Carlo return" },
+{ "label": "D", "content": "Policy gradient baseline" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Maximizing over a' estimates the optimal action-value off-policy regardless of the exploratory behavior policy.",
+"solutionSteps": [
+"Identify max operator in TD target."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 43,
+"sectionName": "Technical",
+"subjectCode": "CO",
+"topicName": "Pipelining",
+"questionType": "NAT",
+"marks": 2,
+"statement": "A 5-stage pipeline has clock cycle $2 ns$. Ignoring hazards, what is the speedup over an unpipelined processor with total instruction latency $12 ns$?",
+"options": [],
+"correctOptions": [],
+"natAnswer": 6.0,
+"natRangeMin": 5.95,
+"natRangeMax": 6.05,
+"natPrecision": 2,
+"explanation": "Ideal throughput speedup is T_seq / T_pipe = 12 / 2 = 6.0.",
+"solutionSteps": [
+"Divide sequential instruction time by pipeline cycle time."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 44,
+"sectionName": "Technical",
+"subjectCode": "PS",
+"topicName": "Estimation",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "For $X_1, ..., X_n ~ Uniform(0, theta)$, the Maximum Likelihood Estimator of $theta$ is:",
+"options": [
+{ "label": "A", "content": "$2 Xbar$" },
+{ "label": "B", "content": "$max_i X_i$" },
+{ "label": "C", "content": "$min_i X_i$" },
+{ "label": "D", "content": "$(1/n) sum X_i$" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "The likelihood is theta^(-n) * 1*{theta >= max_i X_i}, which is maximized at max_i X_i.",
+"solutionSteps": [
+"Write indicator support constraint for theta."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 45,
+"sectionName": "Technical",
+"subjectCode": "LA",
+"topicName": "PCA",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "Given centered data matrix $X in R^{n x d}$ with covariance $Sigma = (1/n) X^T X$, the first principal component direction maximizes:",
+"options": [
+{ "label": "A", "content": "$w^T Sigma w$ subject to $||w||_2 = 1$" },
+{ "label": "B", "content": "$w^T Sigma^{-1} w$ subject to $||w||_2 = 1$" },
+{ "label": "C", "content": "$tr(Sigma w w^T)^{-1}$" },
+{ "label": "D", "content": "$||Xw||_1$" }
+],
+"correctOptions": ["A"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Projected variance is Var(Xw) = w^T Sigma w, maximized by the top eigenvector of Sigma.",
+"solutionSteps": [
+"Express projected variance as a Rayleigh quotient."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 46,
+"sectionName": "Technical",
+"subjectCode": "PDSA",
+"topicName": "Hashing",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "In open addressing with linear probing and load factor $alpha in [0, 1)$, the expected number of probes in an unsuccessful search is approximately:",
+"options": [
+{ "label": "A", "content": "$1 / (1 - alpha)$" },
+{ "label": "B", "content": "$(1/2)(1 + 1 / (1 - alpha)^2)$" },
+{ "label": "C", "content": "$alpha^2$" },
+{ "label": "D", "content": "$log(1/alpha)$" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Standard CLRS formula for linear probing unsuccessful search is (1/2)(1 + 1/(1 - alpha)^2).",
+"solutionSteps": [
+"Recall CLRS open-addressing probe expectations."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 47,
+"sectionName": "Technical",
+"subjectCode": "DBMS",
+"topicName": "Query Optimization",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "A hash join is most advantageous compared to a nested-loop join when:",
+"options": [
+{ "label": "A", "content": "Joining on non-equi range predicates" },
+{ "label": "B", "content": "Joining two large tables on an equi-join key without indexes" },
+{ "label": "C", "content": "Returning the top-1 row in sorted order" },
+{ "label": "D", "content": "Tables have only 2 rows each" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Hash join partitions and probes in near-linear I/O for equi-joins without requiring pre-existing indexes.",
+"solutionSteps": [
+"Check predicate type (equi-join) and size tradeoffs."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 48,
+"sectionName": "Technical",
+"subjectCode": "ML",
+"topicName": "Ensemble Methods",
+"questionType": "MSQ",
+"marks": 2,
+"statement": "Which statements are TRUE about Gradient Boosted Decision Trees (GBDT) compared to Random Forests?",
+"options": [
+{ "label": "A", "content": "GBDT builds trees sequentially to fit pseudo-residuals" },
+{ "label": "B", "content": "Random Forest builds trees independently in parallel" },
+{ "label": "C", "content": "GBDT generally has zero hyperparameters to tune" },
+{ "label": "D", "content": "Shrinkage (learning rate) trades off training iterations against overfitting" }
+],
+"correctOptions": ["A", "B", "D"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "GBDT uses sequential additive boosting with shrinkage; Random Forests average independent bagged trees.",
+"solutionSteps": [
+"Contrast boosting and bagging mechanics."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 49,
+"sectionName": "Technical",
+"subjectCode": "AI",
+"topicName": "Transformers & Attention",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "In scaled dot-product attention $softmax(Q K^T / sqrt(d_k)) V$, why is the scaling factor $1 / sqrt(d_k)$ used?",
+"options": [
+{ "label": "A", "content": "To make attention permutation-equivariant" },
+{ "label": "B", "content": "To prevent dot products of variance $d_k$ from saturating softmax gradients" },
+{ "label": "C", "content": "To reduce memory from $O(n^2)$ to $O(n)$" },
+{ "label": "D", "content": "To enforce causality" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "For independent zero-mean unit-variance entries, q^T k has variance d_k; dividing by sqrt(d_k) restores unit variance.",
+"solutionSteps": [
+"Compute variance of dot product of two d_k-dimensional vectors."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 50,
+"sectionName": "Technical",
+"subjectCode": "CO",
+"topicName": "Virtual Memory",
+"questionType": "NAT",
+"marks": 2,
+"statement": "A system uses 48-bit virtual addresses, 4-KB pages, and 8-byte page table entries. How many KB is a single-level page table (in theory)?",
+"options": [],
+"correctOptions": [],
+"natAnswer": 536870912.0,
+"natRangeMin": 536870910.0,
+"natRangeMax": 536870914.0,
+"natPrecision": 2,
+"explanation": "Number of pages = 2^48 / 2^12 = 2^36. Bytes = 2^36 * 8 = 2^39. In KB (2^10): 2^29 = 536870912 KB.",
+"solutionSteps": [
+"Calculate VPN bits: 48 - 12 = 36.",
+"Multiply by PTE size 8 bytes and convert to KB."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 51,
+"sectionName": "Technical",
+"subjectCode": "PS",
+"topicName": "Bayes Theorem",
+"questionType": "NAT",
+"marks": 2,
+"statement": "A disease has prevalence $0.01$. Test sensitivity is $0.99$ and specificity is $0.95$. What is the positive predictive value $P(Disease | +)$? (Round to 4 decimal places.)",
+"options": [],
+"correctOptions": [],
+"natAnswer": 0.1667,
+"natRangeMin": 0.166,
+"natRangeMax": 0.1675,
+"natPrecision": 4,
+"explanation": "P(+) = 0.01(0.99) + 0.99(0.05) = 0.0594. PPV = 0.0099 / 0.0594 = 1/6 = 0.1667.",
+"solutionSteps": [
+"Compute true positive and false positive rates.",
+"Apply Bayes' rule."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 52,
+"sectionName": "Technical",
+"subjectCode": "LA",
+"topicName": "Orthogonality",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "The orthogonal projection matrix onto the column space of a full-column-rank matrix $X$ is:",
+"options": [
+{ "label": "A", "content": "$X^T X$" },
+{ "label": "B", "content": "$X (X^T X)^{-1} X^T$" },
+{ "label": "C", "content": "$I - X^T X$" },
+{ "label": "D", "content": "$(X^T X)^{-1} X^T$" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "The hat matrix P = X(X^T X)^(-1) X^T is symmetric and idempotent (P^2 = P).",
+"solutionSteps": [
+"Verify symmetry and idempotence of X(X^T X)^(-1) X^T."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 53,
+"sectionName": "Technical",
+"subjectCode": "PDSA",
+"topicName": "NP-Completeness",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "To prove a decision problem $L$ is NP-hard via polynomial-time reduction, one must show:",
+"options": [
+{ "label": "A", "content": "$L <=_p SAT$" },
+{ "label": "B", "content": "$A <=_p L$ for some NP-complete problem $A$" },
+{ "label": "C", "content": "$L in P$" },
+{ "label": "D", "content": "$L$ has a polynomial-time verifier" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Reducing a known NP-complete problem A to L in polynomial time proves any solver for L yields one for A.",
+"solutionSteps": [
+"Check reduction direction for NP-hardness."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 54,
+"sectionName": "Technical",
+"subjectCode": "DBMS",
+"topicName": "Concurrency Control",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "In MVCC (Multi-Version Concurrency Control), readers generally:",
+"options": [
+{ "label": "A", "content": "Block writers" },
+{ "label": "B", "content": "Do not block writers and are not blocked by writers" },
+{ "label": "C", "content": "Overwrite committed versions in place" },
+{ "label": "D", "content": "Require exclusive table locks" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "MVCC maintains versioned snapshots so readers read consistent historical versions without blocking writers.",
+"solutionSteps": [
+"Recall snapshot read semantics in MVCC."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 55,
+"sectionName": "Technical",
+"subjectCode": "ML",
+"topicName": "Logistic Regression",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "The negative log-likelihood (cross-entropy) loss of binary logistic regression is:",
+"options": [
+{ "label": "A", "content": "Non-convex with many spurious local minima" },
+{ "label": "B", "content": "Convex in $(w, b)$" },
+{ "label": "C", "content": "Equal to hinge loss" },
+{ "label": "D", "content": "Undefined for linearly separable data" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Log-sum-exp is convex, so binary cross-entropy with linear logits is convex in (w, b).",
+"solutionSteps": [
+"Examine convexity of log(1 + exp(-y(w^T x + b)))."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 56,
+"sectionName": "Technical",
+"subjectCode": "AI",
+"topicName": "Game Theory",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "In adversarial two-player zero-sum games, alpha-beta pruning:",
+"options": [
+{ "label": "A", "content": "Changes the minimax value at the root" },
+{ "label": "B", "content": "Preserves the exact minimax value while skipping provably irrelevant subtrees" },
+{ "label": "C", "content": "Requires stochastic rollout policies" },
+{ "label": "D", "content": "Works only on non-zero-sum games" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Alpha-beta maintains sound bounds (alpha, beta) so pruned branches cannot affect the root minimax value.",
+"solutionSteps": [
+"Verify soundness of alpha >= beta cutoff."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 57,
+"sectionName": "Technical",
+"subjectCode": "PS",
+"topicName": "Central Limit Theorem",
+"questionType": "NAT",
+"marks": 2,
+"statement": "A sample of size $n=100$ is drawn from a population with $mu = 50$ and $sigma = 10$. What is the standard error of the sample mean $Xbar$?",
+"options": [],
+"correctOptions": [],
+"natAnswer": 1.0,
+"natRangeMin": 1.0,
+"natRangeMax": 1.0,
+"natPrecision": 2,
+"explanation": "SE(Xbar) = sigma / sqrt(n) = 10 / sqrt(100) = 1.0.",
+"solutionSteps": [
+"Divide sigma=10 by sqrt(100)=10."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 58,
+"sectionName": "Technical",
+"subjectCode": "LA",
+"topicName": "Determinants & Trace",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "If $A in R^{3 x 3}$ has eigenvalues $2, -1, 5$, what is $tr(A^2)$?",
+"options": [
+{ "label": "A", "content": "6" },
+{ "label": "B", "content": "30" },
+{ "label": "C", "content": "36" },
+{ "label": "D", "content": "-10" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "tr(A^2) = sum_i lambda_i^2 = 4 + 1 + 25 = 30.",
+"solutionSteps": [
+"Square each eigenvalue and sum."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 59,
+"sectionName": "Technical",
+"subjectCode": "PDSA",
+"topicName": "Divide and Conquer",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "The worst-case time complexity of Quicksort is $Theta(n^2)$, which occurs when:",
+"options": [
+{ "label": "A", "content": "The pivot always splits the array into two equal halves" },
+{ "label": "B", "content": "The pivot consistently leaves one partition of size $0$ or $n-1$" },
+{ "label": "C", "content": "All elements are distinct and randomly shuffled" },
+{ "label": "D", "content": "Recursion uses tail calls" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Unbalanced splits give T(n) = T(n-1) + Theta(n) = Theta(n^2).",
+"solutionSteps": [
+"Sum Theta(n) work over n unbalanced levels."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 60,
+"sectionName": "Technical",
+"subjectCode": "DBMS",
+"topicName": "SQL & Aggregation",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "In SQL, which clause filters groups AFTER aggregation has been computed?",
+"options": [
+{ "label": "A", "content": "WHERE" },
+{ "label": "B", "content": "HAVING" },
+{ "label": "C", "content": "DISTINCT" },
+{ "label": "D", "content": "ORDER BY" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Logical query evaluation applies WHERE before grouping and HAVING after GROUP BY aggregates.",
+"solutionSteps": [
+"Follow SQL logical execution order."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 61,
+"sectionName": "Technical",
+"subjectCode": "ML",
+"topicName": "Regularization",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "Compared to $L_2$ regularization, $L_1$ (Lasso) penalty is more likely to:",
+"options": [
+{ "label": "A", "content": "Produce exact sparse coefficient vectors" },
+{ "label": "B", "content": "Be strictly differentiable everywhere" },
+{ "label": "C", "content": "Have a closed-form linear normal equation" },
+{ "label": "D", "content": "Increase collinearity variance infinitely" }
+],
+"correctOptions": ["A"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "The non-differentiable corners of the L1 ball induce exact zeros in feature weights.",
+"solutionSteps": [
+"Compare constraint geometry of L1 diamond vs L2 ball."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 62,
+"sectionName": "Technical",
+"subjectCode": "AI",
+"topicName": "Probabilistic Inference",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "In variational inference, maximizing the Evidence Lower Bound (ELBO) is equivalent to:",
+"options": [
+{ "label": "A", "content": "Minimizing $KL(q(z) || p(z | x))$" },
+{ "label": "B", "content": "Minimizing $KL(p(z | x) || q(z))$" },
+{ "label": "C", "content": "Maximizing entropy of the prior only" },
+{ "label": "D", "content": "Setting $q(z) = p(x)$" }
+],
+"correctOptions": ["A"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "log p(x) = ELBO(q) + D_KL(q(z) || p(z|x)); since log p(x) is fixed wrt q, maximizing ELBO minimizes forward KL.",
+"solutionSteps": [
+"Write ELBO decomposition of marginal log-likelihood."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 63,
+"sectionName": "Technical",
+"subjectCode": "CO",
+"topicName": "CPU Arithmetic",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "In IEEE-754 single-precision floating point, what causes catastrophic cancellation?",
+"options": [
+{ "label": "A", "content": "Multiplying two numbers near $1.0$" },
+{ "label": "B", "content": "Subtracting two nearly equal numbers, losing significant mantissa digits" },
+{ "label": "C", "content": "Dividing by $2$" },
+{ "label": "D", "content": "Sorting an array" }
+],
+"correctOptions": ["B"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "Aligning exponents and subtracting nearly equal values cancels leading digits, amplifying prior rounding errors.",
+"solutionSteps": [
+"Analyze exponent alignment and normalization after subtraction."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 64,
+"sectionName": "Technical",
+"subjectCode": "PS",
+"topicName": "Joint Distributions",
+"questionType": "NAT",
+"marks": 2,
+"statement": "If $X ~ N(0, 1)$ and $Y = X^2$, what is $Cov(X, Y)$?",
+"options": [],
+"correctOptions": [],
+"natAnswer": 0.0,
+"natRangeMin": -0.01,
+"natRangeMax": 0.01,
+"natPrecision": 2,
+"explanation": "Cov(X, X^2) = E[X^3] - E[X]E[X^2] = 0 - 0 = 0, illustrating that zero covariance does not imply independence.",
+"solutionSteps": [
+"Compute odd central moment E[X^3] = 0 by symmetry."
+],
+"svgMarkup": null
+},
+{
+"questionNumber": 65,
+"sectionName": "Technical",
+"subjectCode": "LA",
+"topicName": "Matrix Norms",
+"questionType": "MCQ",
+"marks": 2,
+"statement": "For any matrix $A$, the spectral norm $||A||_2$ equals:",
+"options": [
+{ "label": "A", "content": "$sigma_{max}(A)$" },
+{ "label": "B", "content": "$sum_i sigma_i(A)$" },
+{ "label": "C", "content": "$tr(A)$" },
+{ "label": "D", "content": "$det(A)$" }
+],
+"correctOptions": ["A"],
+"natAnswer": null,
+"natRangeMin": null,
+"natRangeMax": null,
+"natPrecision": 2,
+"explanation": "The induced L2 operator norm max*{||x||_2 = 1} ||Ax||*2 equals the largest singular value sigma_max(A).",
+"solutionSteps": [
+"Apply SVD to evaluate max*{||x||_2=1} ||Ax||_2."
+],
+"svgMarkup": null
+}
+]
+}
 ]
