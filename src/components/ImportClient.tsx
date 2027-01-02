@@ -342,7 +342,7 @@ export function ImportClient() {
         </h2>
         <ol className="mt-2 list-decimal space-y-1.5 pl-5 text-xs text-[#222222] sm:text-sm">
           <li>
-            Replace <code>src/data/custom-papers.json</code> in your GitHub repo (<strong>Kantvik/GATE-MOCK</strong>) with the downloaded JSON file.
+            Replace <code>src/data/custom-papers.json</code> in your GitHub repo (<strong>Kantvik/shahikant-kumbhar</strong>) with the downloaded JSON file.
           </li>
           <li>
             Commit and push to the <code>main</code> branch — Vercel rebuilds automatically in ~45 seconds.

@@ -6,6 +6,8 @@ import { hashPassword, verifyPassword } from "./auth";
 import { computeTestResult } from "./marking";
 import { buildDaFullLengthQuestions } from "./seed-da";
 import { buildHardEcPaper } from "./seed-ec-hard-series";
+import { buildEcVeryToughJan02 } from "./seed-ec-2027-jan02";
+import { buildEcVeryToughJan03 } from "./seed-ec-2027-jan03";
 import { ALL_SUBJECTS, type SubjectDef } from "./seed-subjects";
 import { normalizeCustomPaperQuestions, type CustomPaperInput } from "./custom-loader";
 import customPapersRaw from "@/data/custom-papers.json";
@@ -43,7 +45,7 @@ interface StoreShape {
   results: TestResultDTO[];
 }
 
-const STORE_VERSION = 6; // bumped: EC Mock 02 (exact PDF) + 1 extra Difficult EC paper + custom-papers.json GitHub loader
+const STORE_VERSION = 7; // bumped: added Very Tough EC Mock Tests for Sat 02 Jan 2027 & Sun 03 Jan 2027
 const IS_SERVERLESS = Boolean(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME);
 const DATA_DIR = IS_SERVERLESS ? path.join(os.tmpdir(), "gate-cbt-data") : path.join(process.cwd(), ".data");
 const STORE_FILE = path.join(DATA_DIR, "gate-cbt-store.json");
@@ -131,7 +133,41 @@ function buildSeedStore(): StoreShape {
     };
   };
 
-  // 1) Today's EC Mock Test — EXACT questions from GATE_2027_EC_Mock_Test_02 PDF (Dec 28, 2026)
+  // 0A) TODAY: Sat, 02 Jan 2027 — Very Tough GATE 2027 EC Mock Test
+  const ecJan02Qs = buildEcVeryToughJan02();
+  allQuestions.push(...ecJan02Qs);
+  allTests.push(
+    makeTest({
+      id: "gate-ec-vt-20270102",
+      paperCode: "EC",
+      paperName: "Electronics and Communication Engineering",
+      title: "Today's Test (Sat, 02 Jan 2027) — GATE 2027 EC Very Tough Mock 04",
+      code: "EC-2027-VT-20270102",
+      examYear: 2027,
+      description:
+        "Very Tough full-length GATE 2027 EC paper for Sat, 02 Jan 2027 covering ALL subjects (EM, Networks, Signals & Systems, ED, Analog, Digital, Control, Comm, Electromagnetics) with SVG circuit/SFG diagrams, tricky MSQs, and exact NATs. Strict fullscreen mode enabled.",
+      questions: ecJan02Qs,
+    })
+  );
+
+  // 0B) TOMORROW: Sun, 03 Jan 2027 — Very Tough GATE 2027 EC Mock Test
+  const ecJan03Qs = buildEcVeryToughJan03();
+  allQuestions.push(...ecJan03Qs);
+  allTests.push(
+    makeTest({
+      id: "gate-ec-vt-20270103",
+      paperCode: "EC",
+      paperName: "Electronics and Communication Engineering",
+      title: "Tomorrow's Test (Sun, 03 Jan 2027) — GATE 2027 EC Very Tough Mock 05",
+      code: "EC-2027-VT-20270103",
+      examYear: 2027,
+      description:
+        "Very Tough full-length GATE 2027 EC paper for Sun, 03 Jan 2027 — completely fresh multi-concept questions across ALL EC subjects (Bode, Op-amp T-network, MUX, cascode, quasi-Fermi, 16-QAM, Poynting, waveguides). Strict fullscreen mode enabled.",
+      questions: ecJan03Qs,
+    })
+  );
+
+  // 1) Reference EC Mock Test 02 — EXACT questions from GATE_2027_EC_Mock_Test_02 PDF (Dec 28, 2026)
   const today = formatDay(0);
   const ecMock02Qs = buildHardEcPaper(1);
   allQuestions.push(...ecMock02Qs);
@@ -140,7 +176,7 @@ function buildSeedStore(): StoreShape {
       id: "gate-ec-mock-02",
       paperCode: "EC",
       paperName: "Electronics and Communication Engineering",
-      title: `Today's Test — GATE 2027 ECE Advanced Mock Test 02 (${today.dateLabel})`,
+      title: `GATE 2027 ECE Advanced Mock Test 02 (${today.dateLabel})`,
       code: `EC-2027-MOCK-02`,
       examYear: 2027,
       description: `Exact paper from GATE_2027_EC_Mock_Test_02.pdf (Difficult to Very Difficult • 33 MCQ | 4 MSQ | 28 NAT • 10 SVG diagrams • PYQ 2007–2026 + EE/IN/CS/PH/MA overlap). Strict fullscreen mode enabled.`,
