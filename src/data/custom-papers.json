@@ -1603,5 +1603,2225 @@
 "svgMarkup": null
 }
 ]
+},
+{
+ "id": "gate-ec-pyq-mock-06",
+ "paperCode": "EC",
+ "title": "GATE 2027 EC Tough Mock 06 (PYQ Pattern)",
+ "code": "EC-2027-PYQ-06",
+ "examYear": 2027,
+ "description": "Tough full-length GATE EC mock modelled on the 2024-2026 papers: 35 MCQ, 12 MSQ and 18 NAT, grouped by type as in the real exam, with 9 circuit and system figures and step-by-step solutions.",
+ "durationMinutes": 180,
+ "isPublished": true,
+ "questions": [
+  {
+   "questionNumber": 1,
+   "sectionName": "General Aptitude",
+   "subjectCode": "GA",
+   "topicName": "Verbal Aptitude",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "The senator's ostensibly ________ speech was, in fact, laced with barbs, and those who knew the senator well were not ________ by its gentle tone.",
+   "options": [
+    {
+     "label": "A",
+     "content": "acerbic, beguiled"
+    },
+    {
+     "label": "B",
+     "content": "conciliatory, dismayed"
+    },
+    {
+     "label": "C",
+     "content": "conciliatory, beguiled"
+    },
+    {
+     "label": "D",
+     "content": "vitriolic, placated"
+    }
+   ],
+   "correctOptions": [
+    "C"
+   ],
+   "explanation": "'Ostensibly' sets up a contrast with 'laced with barbs', so the first blank is a peaceful word. People who knew better were not deceived, i.e. not beguiled.",
+   "solutionSteps": [
+    "Blank 1 must oppose 'barbs' and agree with 'gentle tone': conciliatory.",
+    "Blank 2 must mean 'deceived' or 'charmed': beguiled.",
+    "'Dismayed by its gentle tone' does not fit the reason given."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 2,
+   "sectionName": "General Aptitude",
+   "subjectCode": "GA",
+   "topicName": "Verbal Logic",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "Consider the statement: 'Every engineer in the team has reviewed at least one design that was later rejected.'\nIf this statement is **false**, which one of the following is necessarily true?",
+   "options": [
+    {
+     "label": "A",
+     "content": "No engineer in the team has reviewed a design that was later rejected."
+    },
+    {
+     "label": "B",
+     "content": "There is at least one engineer in the team, none of whose reviewed designs was later rejected."
+    },
+    {
+     "label": "C",
+     "content": "Every engineer in the team has reviewed at least one design that was not rejected."
+    },
+    {
+     "label": "D",
+     "content": "There is exactly one engineer in the team who has reviewed a rejected design."
+    }
+   ],
+   "correctOptions": [
+    "B"
+   ],
+   "explanation": "The negation of 'for every engineer there exists a rejected design' is 'there exists an engineer for whom no reviewed design was rejected'.",
+   "solutionSteps": [
+    "Original: $\\forall e\\,\\exists d:\\ R(e,d)\\wedge \\text{rejected}(d)$.",
+    "Negation: $\\exists e\\,\\forall d:\\ R(e,d)\\Rightarrow \\neg\\,\\text{rejected}(d)$.",
+    "So at least one engineer has reviewed no design that was later rejected."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 3,
+   "sectionName": "General Aptitude",
+   "subjectCode": "GA",
+   "topicName": "Logarithms",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "Real numbers $x$ and $y$, with $1 < x < y$, satisfy $\\log_x y + \\log_y x = \\dfrac{10}{3}$ and $xy = 256$. The value of $x+y$ is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$32$"
+    },
+    {
+     "label": "B",
+     "content": "$80$"
+    },
+    {
+     "label": "C",
+     "content": "$130$"
+    },
+    {
+     "label": "D",
+     "content": "$68$"
+    }
+   ],
+   "correctOptions": [
+    "D"
+   ],
+   "explanation": "With $t=\\log_x y>1$, $t+1/t=10/3$ gives $t=3$, so $y=x^3$ and $x^4=256$.",
+   "solutionSteps": [
+    "$3t^2-10t+3=0 \\Rightarrow t=3$ or $1/3$; since $y>x$, $t=3$.",
+    "$x\\cdot x^3=256\\Rightarrow x=4,\\ y=64$.",
+    "$x+y=68$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 4,
+   "sectionName": "General Aptitude",
+   "subjectCode": "GA",
+   "topicName": "Clocks",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "Between 4 o'clock and 5 o'clock, the hour hand and the minute hand of a clock are perpendicular to each other at two instants. The time (in minutes) between these two instants is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$32\\frac{8}{11}$"
+    },
+    {
+     "label": "B",
+     "content": "$30$"
+    },
+    {
+     "label": "C",
+     "content": "$27\\frac{3}{11}$"
+    },
+    {
+     "label": "D",
+     "content": "$38\\frac{2}{11}$"
+    }
+   ],
+   "correctOptions": [
+    "A"
+   ],
+   "explanation": "Between the two instants the minute hand gains $180^\\circ$ on the hour hand, at a relative rate of $5.5^\\circ$ per minute.",
+   "solutionSteps": [
+    "At 4:00 the minute hand is $120^\\circ$ behind.",
+    "First instant: gain of $30^\\circ$. Second instant: gain of $210^\\circ$.",
+    "Difference $=180/5.5=360/11=32\\frac{8}{11}$ minutes."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 5,
+   "sectionName": "General Aptitude",
+   "subjectCode": "GA",
+   "topicName": "Spatial Aptitude",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "A solid cube is painted on four of its faces; the two unpainted faces share a common edge. The cube is then cut into $125$ identical smaller cubes. How many smaller cubes have **exactly one** painted face?",
+   "options": [
+    {
+     "label": "A",
+     "content": "$54$"
+    },
+    {
+     "label": "B",
+     "content": "$56$"
+    },
+    {
+     "label": "C",
+     "content": "$48$"
+    },
+    {
+     "label": "D",
+     "content": "$60$"
+    }
+   ],
+   "correctOptions": [
+    "B"
+   ],
+   "explanation": "Counting painted unit squares: $4\\times25=100$. Two cubes carry 3 painted faces and 19 carry 2, leaving 56 with exactly one.",
+   "solutionSteps": [
+    "The painted faces are one opposite pair (P, P') and one adjacent pair (Q, R).",
+    "Painted-painted edges: Q-R, P-Q, P-R, P'-Q, P'-R. Three painted faces meet at 2 corners, so 2 cubes have three painted faces.",
+    "Cubes with exactly two: edge Q-R gives $5-2=3$; each of the other four edges gives $5-1=4$. Total $3+16=19$.",
+    "Exactly one: $100-3(2)-2(19)=56$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 6,
+   "sectionName": "General Aptitude",
+   "subjectCode": "GA",
+   "topicName": "Combinatorics",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "How many four-digit positive integers have their digits in strictly increasing order from left to right and are divisible by $3$?",
+   "options": [
+    {
+     "label": "A",
+     "content": "$36$"
+    },
+    {
+     "label": "B",
+     "content": "$45$"
+    },
+    {
+     "label": "C",
+     "content": "$42$"
+    },
+    {
+     "label": "D",
+     "content": "$54$"
+    }
+   ],
+   "correctOptions": [
+    "C"
+   ],
+   "explanation": "Each valid number corresponds to a 4-element subset of {1,...,9} whose sum is a multiple of 3.",
+   "solutionSteps": [
+    "Residue classes mod 3 each contain 3 digits. Let (a, b, c) be the numbers chosen with residues 0, 1, 2. We need a+b+c=4 and b+2c divisible by 3, i.e. b and c leave the same remainder.",
+    "$(a,b,c)=(1,3,0)$: $3\\cdot1=3$; $(1,0,3)$: $3$; $(2,1,1)$: $3\\cdot3\\cdot3=27$; $(0,2,2)$: $3\\cdot3=9$.",
+    "Total $=3+3+27+9=42$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 7,
+   "sectionName": "General Aptitude",
+   "subjectCode": "GA",
+   "topicName": "Speed and Distance",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "Two trains start simultaneously from stations P and Q towards each other and meet on the way. After the meeting, the train from P takes $4$ hours to reach Q, and the train from Q takes $9$ hours to reach P. If the speed of the train from P is $60$ km/h, the distance (in km) between P and Q is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$520$"
+    },
+    {
+     "label": "B",
+     "content": "$560$"
+    },
+    {
+     "label": "C",
+     "content": "$650$"
+    },
+    {
+     "label": "D",
+     "content": "$600$"
+    }
+   ],
+   "correctOptions": [
+    "D"
+   ],
+   "explanation": "For this set-up $v_P/v_Q=\\sqrt{t_Q/t_P}=3/2$ and the meeting time is $\\sqrt{t_Pt_Q}$.",
+   "solutionSteps": [
+    "$v_Q=60\\times\\frac23=40$ km/h.",
+    "Meeting time $=\\sqrt{4\\times 9}=6$ h.",
+    "Distance $=(60+40)\\times6=600$ km. Check: $600/60=10=6+4$ h."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 8,
+   "sectionName": "General Aptitude",
+   "subjectCode": "GA",
+   "topicName": "Data Interpretation",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "Production and defect rates at four plants are given below. The overall defect rate of all four plants combined is $3.0\\%$.\n$$\\begin{array}{|c|c|c|}\\hline \\text{Plant} & \\text{Production (units)} & \\text{Defect rate}\\\\ \\hline P & 40000 & 2.5\\%\\\\ Q & 60000 & 3.0\\%\\\\ R & 50000 & 4.0\\%\\\\ S & 50000 & ?\\\\ \\hline\\end{array}$$\nThe defect rate at plant S, and the probability that a randomly chosen **defective** unit was produced at R, are respectively",
+   "options": [
+    {
+     "label": "A",
+     "content": "$2.4\\%$ and $1/3$"
+    },
+    {
+     "label": "B",
+     "content": "$2.5\\%$ and $1/3$"
+    },
+    {
+     "label": "C",
+     "content": "$2.4\\%$ and $1/4$"
+    },
+    {
+     "label": "D",
+     "content": "$2.8\\%$ and $2/5$"
+    }
+   ],
+   "correctOptions": [
+    "A"
+   ],
+   "explanation": "Total defects are $3\\%$ of $200000=6000$; subtract the known plants to get S.",
+   "solutionSteps": [
+    "Defects: P = 1000, Q = 1800, R = 2000.",
+    "S $=6000-4800=1200$, a rate of $1200/50000=2.4\\%$.",
+    "$P(R\\mid\\text{defective})=2000/6000=1/3$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 9,
+   "sectionName": "General Aptitude",
+   "subjectCode": "GA",
+   "topicName": "Analytical Reasoning",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "Six friends P, Q, R, S, T and U sit around a circular table, equally spaced and facing the centre.\n(i) P sits directly opposite S.\n(ii) T sits immediately to the left of P.\n(iii) R is not adjacent to S.\n(iv) Q is not adjacent to T.\nWho sits directly opposite T?",
+   "options": [
+    {
+     "label": "A",
+     "content": "R"
+    },
+    {
+     "label": "B",
+     "content": "S"
+    },
+    {
+     "label": "C",
+     "content": "Q"
+    },
+    {
+     "label": "D",
+     "content": "U"
+    }
+   ],
+   "correctOptions": [
+    "C"
+   ],
+   "explanation": "The constraints fix every seat, and Q is opposite T.",
+   "solutionSteps": [
+    "Number the seats 0 to 5 with P at 0, so S is at 3. Put T at 1.",
+    "The seats adjacent to S are 2 and 4, so R must be at 5.",
+    "Q is at 2 or 4. Seat 2 is next to T, so Q is at 4 and U is at 2.",
+    "The seat opposite T (seat 1) is seat 4, which is Q."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 10,
+   "sectionName": "General Aptitude",
+   "subjectCode": "GA",
+   "topicName": "Reading Comprehension",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "'When a city lowered the speed limit on its main roads, average travel times rose by about three per cent, while the day-to-day variation in travel times fell by a third. In a survey taken six months later, most commuters said that their journeys had become quicker.'\nWhich one of the following can be most reasonably inferred from the passage?",
+   "options": [
+    {
+     "label": "A",
+     "content": "The lower speed limit reduced the average travel time on the main roads."
+    },
+    {
+     "label": "B",
+     "content": "Commuters' sense of how quick a journey is may depend on its predictability and not only on its average duration."
+    },
+    {
+     "label": "C",
+     "content": "The lower speed limit reduced the number of road accidents in the city."
+    },
+    {
+     "label": "D",
+     "content": "Fewer commuters used the main roads after the speed limit was lowered."
+    }
+   ],
+   "correctOptions": [
+    "B"
+   ],
+   "explanation": "Journeys became slightly longer but more predictable, yet were described as quicker. So perception did not track the average time alone.",
+   "solutionSteps": [
+    "The average time rose, so journeys were not actually quicker on average.",
+    "The only reported improvement is lower variation.",
+    "Hence predictability plausibly influenced how commuters judged speed. The passage says nothing on accidents or traffic volume."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 11,
+   "sectionName": "Technical Section",
+   "subjectCode": "EM",
+   "topicName": "Linear Algebra",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "Let $A$ be a real $3\\times3$ orthogonal matrix with $\\det(A)=-1$ and $\\text{trace}(A)=0$. The smallest positive integer $n$ for which $A^n=I$ is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$2$"
+    },
+    {
+     "label": "B",
+     "content": "$3$"
+    },
+    {
+     "label": "C",
+     "content": "$6$"
+    },
+    {
+     "label": "D",
+     "content": "$12$"
+    }
+   ],
+   "correctOptions": [
+    "C"
+   ],
+   "explanation": "The eigenvalues are $-1$ and $e^{\\pm j\\pi/3}$, so the smallest power giving identity is 6.",
+   "solutionSteps": [
+    "An orthogonal $3\\times3$ matrix with determinant $-1$ has eigenvalues $-1, e^{\\pm j\\theta}$.",
+    "Trace: $-1+2\\cos\\theta=0\\Rightarrow\\theta=60^\\circ$.",
+    "$A$ is normal, hence diagonalizable, so we need $(-1)^n=1$ and $e^{jn\\pi/3}=1$, giving $n=6$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 12,
+   "sectionName": "Technical Section",
+   "subjectCode": "NT",
+   "topicName": "Inductor Switching",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "An inductor $L_1=2$ H carrying a current of $3$ A is disconnected from its source and, at the same instant $t=0$, connected in series with an initially unenergised inductor $L_2=1$ H and a resistor $R$ to form a closed loop. All switching is ideal. The energy (in J) lost at the switching instant itself, i.e. between $t=0^-$ and $t=0^+$, is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$3$"
+    },
+    {
+     "label": "B",
+     "content": "$0$"
+    },
+    {
+     "label": "C",
+     "content": "$6$"
+    },
+    {
+     "label": "D",
+     "content": "$9$"
+    }
+   ],
+   "correctOptions": [
+    "A"
+   ],
+   "explanation": "Loop flux linkage is conserved across the switching instant, but energy is not.",
+   "solutionSteps": [
+    "$L_1i(0^-)=(L_1+L_2)i(0^+)\\Rightarrow i(0^+)=6/3=2$ A.",
+    "$W(0^-)=\\frac12(2)(3)^2=9$ J, $W(0^+)=\\frac12(3)(2)^2=6$ J.",
+    "Energy lost = 3 J."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 13,
+   "sectionName": "Technical Section",
+   "subjectCode": "NT",
+   "topicName": "Maximum Power Transfer",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "The terminal voltage of a linear resistive network containing independent sources is $6$ V when a $3\\ \\Omega$ resistor is connected across its terminals, and $8$ V when an $8\\ \\Omega$ resistor is connected instead. The maximum power (in W) the network can deliver to a resistive load is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$12$"
+    },
+    {
+     "label": "B",
+     "content": "$12.5$"
+    },
+    {
+     "label": "C",
+     "content": "$25$"
+    },
+    {
+     "label": "D",
+     "content": "$10$"
+    }
+   ],
+   "correctOptions": [
+    "B"
+   ],
+   "explanation": "Two load measurements determine the Thevenin equivalent.",
+   "solutionSteps": [
+    "Load currents: $6/3=2$ A and $8/8=1$ A.",
+    "$V_{th}=6+2R_{th}=8+R_{th}\\Rightarrow R_{th}=2\\ \\Omega,\\ V_{th}=10$ V.",
+    "$P_{max}=V_{th}^2/4R_{th}=100/8=12.5$ W."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 14,
+   "sectionName": "Technical Section",
+   "subjectCode": "SS",
+   "topicName": "System Properties",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "A continuous-time system has input $x(t)$ and output $y(t)=\\displaystyle\\int_{-\\infty}^{2t}x(\\tau)\\,d\\tau$. The system is",
+   "options": [
+    {
+     "label": "A",
+     "content": "linear, time-invariant, non-causal and unstable"
+    },
+    {
+     "label": "B",
+     "content": "linear, time-varying, causal and unstable"
+    },
+    {
+     "label": "C",
+     "content": "linear, time-varying, non-causal and stable"
+    },
+    {
+     "label": "D",
+     "content": "linear, time-varying, non-causal and unstable"
+    }
+   ],
+   "correctOptions": [
+    "D"
+   ],
+   "explanation": "Integration is linear, but the upper limit $2t$ makes the system time-varying and, for $t>0$, dependent on future input.",
+   "solutionSteps": [
+    "Delay test: input $x(t-t_0)$ gives $\\int_{-\\infty}^{2t-t_0}x\\,d\\tau$, but $y(t-t_0)=\\int_{-\\infty}^{2t-2t_0}x\\,d\\tau$. Time-varying.",
+    "At $t=1$ the output needs $x(\\tau)$ up to $\\tau=2$. Non-causal.",
+    "$x(t)=u(t)$ gives $y(t)=2t\\,u(t)$, which is unbounded. Unstable."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 15,
+   "sectionName": "Technical Section",
+   "subjectCode": "ED",
+   "topicName": "PN Junction",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "In an abrupt silicon p-n junction at thermal equilibrium, the doping concentrations on **both** sides are increased by a factor of $4$. Neglecting the change in built-in potential, the zero-bias depletion width $W$ and the peak electric field $E_{max}$ become, respectively,",
+   "options": [
+    {
+     "label": "A",
+     "content": "half and twice their original values"
+    },
+    {
+     "label": "B",
+     "content": "half and four times their original values"
+    },
+    {
+     "label": "C",
+     "content": "one-fourth and twice their original values"
+    },
+    {
+     "label": "D",
+     "content": "one-fourth and four times their original values"
+    }
+   ],
+   "correctOptions": [
+    "A"
+   ],
+   "explanation": "At fixed $V_{bi}$, $W\\propto1/\\sqrt{N}$ and $E_{max}=2V_{bi}/W$.",
+   "solutionSteps": [
+    "$W=\\sqrt{\\frac{2\\varepsilon V_{bi}}{q}\\left(\\frac1{N_A}+\\frac1{N_D}\\right)}$, so $W\\to W/2$.",
+    "$E_{max}=2V_{bi}/W\\to2E_{max}$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 16,
+   "sectionName": "Technical Section",
+   "subjectCode": "AC",
+   "topicName": "Op-Amp Circuits",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "The op-amp in the circuit shown is ideal and operates in its linear region. The input resistance $R_{in}$ seen at the input terminal is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$+5\\ \\text{k}\\Omega$"
+    },
+    {
+     "label": "B",
+     "content": "$-20\\ \\text{k}\\Omega$"
+    },
+    {
+     "label": "C",
+     "content": "$-5\\ \\text{k}\\Omega$"
+    },
+    {
+     "label": "D",
+     "content": "infinite"
+    }
+   ],
+   "correctOptions": [
+    "C"
+   ],
+   "explanation": "The output is $V_i(1+R_f/R_g)$, which is higher than $V_i$, so current flows back out of the input: a negative resistance.",
+   "solutionSteps": [
+    "$V_o=V_i(1+20/10)=3V_i$.",
+    "$I_i=(V_i-V_o)/R=-2V_i/R$.",
+    "$R_{in}=-R/2=-5\\ \\text{k}\\Omega$."
+   ],
+   "svgMarkup": "<svg viewBox=\"0 0 310 185\" width=\"310\" height=\"185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto\"><rect width=\"310\" height=\"185\" fill=\"#fff\"/><polygon points=\"180,58 180,122 240,90\" fill=\"#eaf2f8\" stroke=\"#17365d\" stroke-width=\"1.8\"/><text x=\"185\" y=\"79\" font-family=\"Arial\" font-size=\"13\" fill=\"#222\" text-anchor=\"start\">−</text><text x=\"185\" y=\"109\" font-family=\"Arial\" font-size=\"13\" fill=\"#222\" text-anchor=\"start\">+</text><polyline points=\"180,75 130,75 130,30\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"130,30 167.0,30 170.0,24 176.0,36 182.0,24 188.0,36 194.0,24 200.0,36 203.0,30 240,30\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"240,30 240,150\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"240,90 275,90\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"278\" cy=\"90\" r=\"3.2\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"284\" y=\"94\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">Vo</text><polyline points=\"60,75 77.0,75 80.0,69 86.0,81 92.0,69 98.0,81 104.0,69 110.0,81 113.0,75 130,75\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"60,75 60,95\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"50,95 70,95\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"54,99 66,99\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"58,103 62,103\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"180,105 150,105 150,150 40,150\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"150,150 177.0,150 180.0,144 186.0,156 192.0,144 198.0,156 204.0,144 210.0,156 213.0,150 240,150\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"37\" cy=\"150\" r=\"3.2\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><circle cx=\"130\" cy=\"75\" r=\"2.8\" fill=\"#222\"/><circle cx=\"240\" cy=\"90\" r=\"2.8\" fill=\"#222\"/><circle cx=\"150\" cy=\"150\" r=\"2.8\" fill=\"#222\"/><text x=\"185\" y=\"18\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">Rf = 20 kΩ</text><text x=\"95\" y=\"62\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">Rg = 10 kΩ</text><text x=\"195\" y=\"172\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">R = 10 kΩ</text><polyline points=\"60,165 95,165\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"95,165 89.0,168.6 89.0,161.4\" fill=\"#222\"/><text x=\"50\" y=\"169\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">Rin</text></svg>",
+   "difficulty": "HARD",
+   "svgCaption": "Figure for Q16"
+  },
+  {
+   "questionNumber": 17,
+   "sectionName": "Technical Section",
+   "subjectCode": "DC",
+   "topicName": "Boolean Algebra",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "The Boolean function $F=A\\oplus B\\oplus C\\oplus AB\\oplus BC\\oplus CA\\oplus ABC$ is equivalent to",
+   "options": [
+    {
+     "label": "A",
+     "content": "$AB+BC+CA$"
+    },
+    {
+     "label": "B",
+     "content": "$A+B+C$"
+    },
+    {
+     "label": "C",
+     "content": "$ABC$"
+    },
+    {
+     "label": "D",
+     "content": "$\\overline{A+B+C}$"
+    }
+   ],
+   "correctOptions": [
+    "B"
+   ],
+   "explanation": "Use $X\\oplus Y\\oplus XY=X+Y$ repeatedly.",
+   "solutionSteps": [
+    "$A\\oplus B\\oplus AB=A+B$. Call it $X$.",
+    "The remaining terms are $C\\oplus C(A\\oplus B\\oplus AB)=C\\oplus CX$.",
+    "$F=X\\oplus C\\oplus XC=X+C=A+B+C$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 18,
+   "sectionName": "Technical Section",
+   "subjectCode": "DC",
+   "topicName": "Number Systems",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "Two 8-bit two's-complement numbers are $P=(9C)_{16}$ and $Q=(7B)_{16}$. The 8-bit result of $P-Q$ and the value of the overflow flag $V$ are",
+   "options": [
+    {
+     "label": "A",
+     "content": "$(21)_{16}$ and $V=0$"
+    },
+    {
+     "label": "B",
+     "content": "$(17)_{16}$ and $V=1$"
+    },
+    {
+     "label": "C",
+     "content": "$(DF)_{16}$ and $V=0$"
+    },
+    {
+     "label": "D",
+     "content": "$(21)_{16}$ and $V=1$"
+    }
+   ],
+   "correctOptions": [
+    "D"
+   ],
+   "explanation": "$P=-100$ and $Q=+123$, so the true difference $-223$ lies outside $[-128,127]$.",
+   "solutionSteps": [
+    "$9C_{16}=156-256=-100$; $7B_{16}=123$.",
+    "$-100-123=-223$, which overflows, so $V=1$.",
+    "8-bit result: $-223+256=33=21_{16}$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 19,
+   "sectionName": "Technical Section",
+   "subjectCode": "CS",
+   "topicName": "Stability with Delay",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "A unity negative feedback system has the open-loop transfer function $G(s)=\\dfrac{2e^{-sT}}{s}$. The closed-loop system is stable only if the delay $T$ (in seconds) is less than",
+   "options": [
+    {
+     "label": "A",
+     "content": "$\\pi/8$"
+    },
+    {
+     "label": "B",
+     "content": "$\\pi/4$"
+    },
+    {
+     "label": "C",
+     "content": "$\\pi/2$"
+    },
+    {
+     "label": "D",
+     "content": "$\\pi$"
+    }
+   ],
+   "correctOptions": [
+    "B"
+   ],
+   "explanation": "The delay must not use up the phase margin of the integrator at the gain crossover frequency.",
+   "solutionSteps": [
+    "$|G(j\\omega)|=2/\\omega=1\\Rightarrow\\omega_{gc}=2$ rad/s.",
+    "Phase margin: $180^\\circ-90^\\circ-\\omega_{gc}T>0$, i.e. $2T<\\pi/2$.",
+    "$T<\\pi/4$ s."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 20,
+   "sectionName": "Technical Section",
+   "subjectCode": "CM",
+   "topicName": "Mutual Information",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "A random variable $X$ is uniformly distributed over $\\{-2,-1,0,1,2\\}$, and $Y=X^2$. The mutual information $I(X;Y)$, in bits, is closest to",
+   "options": [
+    {
+     "label": "A",
+     "content": "$2.32$"
+    },
+    {
+     "label": "B",
+     "content": "$1.58$"
+    },
+    {
+     "label": "C",
+     "content": "$1.52$"
+    },
+    {
+     "label": "D",
+     "content": "$0.80$"
+    }
+   ],
+   "correctOptions": [
+    "C"
+   ],
+   "explanation": "$Y$ is a deterministic function of $X$, so $H(Y|X)=0$ and $I(X;Y)=H(Y)$.",
+   "solutionSteps": [
+    "$P(Y=0)=0.2,\\ P(Y=1)=P(Y=4)=0.4$.",
+    "$H(Y)=0.2\\log_25+2(0.4)\\log_22.5=0.464+1.058=1.522$ bits."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 21,
+   "sectionName": "Technical Section",
+   "subjectCode": "CM",
+   "topicName": "Angle Modulation",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "An FM signal is $s(t)=10\\cos\\left(2\\pi10^6t+4\\sin(4000\\pi t)\\right)$. The amplitude of the single-tone message is now **halved** and its frequency is **doubled**, with the modulator unchanged. By Carson's rule, the bandwidth (in kHz) of the new FM signal is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$16$"
+    },
+    {
+     "label": "B",
+     "content": "$12$"
+    },
+    {
+     "label": "C",
+     "content": "$20$"
+    },
+    {
+     "label": "D",
+     "content": "$24$"
+    }
+   ],
+   "correctOptions": [
+    "A"
+   ],
+   "explanation": "In FM the peak deviation depends only on message amplitude; the message frequency enters separately.",
+   "solutionSteps": [
+    "Originally $f_m=2$ kHz, $\\beta=4$, so $\\Delta f=8$ kHz.",
+    "New values: $\\Delta f=4$ kHz and $f_m=4$ kHz.",
+    "$B=2(\\Delta f+f_m)=16$ kHz."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 22,
+   "sectionName": "Technical Section",
+   "subjectCode": "EW",
+   "topicName": "Wave Polarization",
+   "questionType": "MCQ",
+   "marks": 1,
+   "statement": "The electric field of a uniform plane wave in free space is $\\vec E=E_0\\left[\\hat y\\cos(\\omega t+\\beta x)+\\hat z\\sin(\\omega t+\\beta x)\\right]$. The wave is",
+   "options": [
+    {
+     "label": "A",
+     "content": "right-hand circularly polarized, travelling along $-\\hat x$"
+    },
+    {
+     "label": "B",
+     "content": "left-hand circularly polarized, travelling along $+\\hat x$"
+    },
+    {
+     "label": "C",
+     "content": "right-hand circularly polarized, travelling along $+\\hat x$"
+    },
+    {
+     "label": "D",
+     "content": "left-hand circularly polarized, travelling along $-\\hat x$"
+    }
+   ],
+   "correctOptions": [
+    "D"
+   ],
+   "explanation": "The wave travels along $-\\hat x$, while the field vector rotates from $\\hat y$ to $\\hat z$.",
+   "solutionSteps": [
+    "The phase $\\omega t+\\beta x$ means propagation along $-\\hat x$.",
+    "At $x=0$, $\\vec E$ is along $\\hat y$ at $t=0$ and along $\\hat z$ a quarter period later: right-handed about $+\\hat x$.",
+    "Relative to the propagation direction $-\\hat x$ the sense is left-handed, so it is LHCP."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 23,
+   "sectionName": "Technical Section",
+   "subjectCode": "EM",
+   "topicName": "Linear Algebra",
+   "questionType": "MSQ",
+   "marks": 1,
+   "statement": "Let $A$ be a real $4\\times4$ matrix satisfying $A^2=A$ and $\\text{trace}(A)=2$. Which of the following statements is/are necessarily **TRUE**?",
+   "options": [
+    {
+     "label": "A",
+     "content": "The rank of $A$ is $2$"
+    },
+    {
+     "label": "B",
+     "content": "$A$ is symmetric"
+    },
+    {
+     "label": "C",
+     "content": "$\\det(I+A)=4$"
+    },
+    {
+     "label": "D",
+     "content": "$A$ is diagonalizable"
+    }
+   ],
+   "correctOptions": [
+    "A",
+    "C",
+    "D"
+   ],
+   "explanation": "An idempotent matrix is diagonalizable with eigenvalues 0 and 1, and its rank equals its trace.",
+   "solutionSteps": [
+    "Eigenvalues are $1,1,0,0$, so the rank is 2.",
+    "$\\det(I+A)=(2)(2)(1)(1)=4$.",
+    "The minimal polynomial divides $x(x-1)$, which has distinct roots, so $A$ is diagonalizable.",
+    "Symmetry is not required: $\\begin{bmatrix}1&1\\\\0&0\\end{bmatrix}$ is idempotent but not symmetric."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 24,
+   "sectionName": "Technical Section",
+   "subjectCode": "SS",
+   "topicName": "All-Pass Systems",
+   "questionType": "MSQ",
+   "marks": 1,
+   "statement": "A causal discrete-time LTI system has the transfer function $H(z)=\\dfrac{z^{-1}-0.5}{1-0.5z^{-1}}$ and impulse response $h[n]$. Which of the following statements is/are **TRUE**?",
+   "options": [
+    {
+     "label": "A",
+     "content": "$|H(e^{j\\omega})|=1$ for all $\\omega$"
+    },
+    {
+     "label": "B",
+     "content": "The system is minimum phase"
+    },
+    {
+     "label": "C",
+     "content": "$h[0]=1$"
+    },
+    {
+     "label": "D",
+     "content": "$\\displaystyle\\sum_{n=0}^{\\infty}|h[n]|^2=1$"
+    }
+   ],
+   "correctOptions": [
+    "A",
+    "D"
+   ],
+   "explanation": "The numerator and denominator coefficients are mirror images, so the system is all-pass.",
+   "solutionSteps": [
+    "$|H(e^{j\\omega})|=1$ for all $\\omega$.",
+    "The zero is at $z=2$, outside the unit circle, so the system is not minimum phase.",
+    "$h[0]=\\lim_{z\\to\\infty}H(z)=-0.5$.",
+    "Parseval: $\\sum|h[n]|^2=\\frac1{2\\pi}\\int|H|^2d\\omega=1$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 25,
+   "sectionName": "Technical Section",
+   "subjectCode": "ED",
+   "topicName": "MOSFET Body Effect",
+   "questionType": "MSQ",
+   "marks": 1,
+   "statement": "For a long-channel n-channel enhancement MOSFET, the source-to-body reverse bias is increased from zero while $V_{GS}$ and $V_{DS}$ are held constant and the device remains in saturation. Which of the following statements is/are **TRUE**?",
+   "options": [
+    {
+     "label": "A",
+     "content": "The magnitude of the depletion charge per unit area under the channel increases"
+    },
+    {
+     "label": "B",
+     "content": "The threshold voltage decreases"
+    },
+    {
+     "label": "C",
+     "content": "The transconductance $g_m$ decreases"
+    },
+    {
+     "label": "D",
+     "content": "The body-effect coefficient $\\gamma$ would be larger if the gate oxide were thinner"
+    }
+   ],
+   "correctOptions": [
+    "A",
+    "C"
+   ],
+   "explanation": "Body bias widens the depletion region, which raises $|Q_{dep}|$ and $V_{TH}$.",
+   "solutionSteps": [
+    "$|Q_{dep}|=\\sqrt{2q\\varepsilon N_A(2\\phi_F+V_{SB})}$ increases, so $V_{TH}$ increases.",
+    "$g_m=\\mu_nC_{ox}(W/L)(V_{GS}-V_{TH})$ decreases.",
+    "$\\gamma=\\sqrt{2q\\varepsilon N_A}/C_{ox}$. A thinner oxide raises $C_{ox}$, so $\\gamma$ falls."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 26,
+   "sectionName": "Technical Section",
+   "subjectCode": "DC",
+   "topicName": "Functional Completeness",
+   "questionType": "MSQ",
+   "marks": 1,
+   "statement": "Which of the following sets of logic operations/elements is/are functionally complete, i.e. sufficient to realize **any** Boolean function? (A constant logic level may be used only if it is listed in the set.)",
+   "options": [
+    {
+     "label": "A",
+     "content": "The gate $F(A,B)=A+\\overline B$ alone"
+    },
+    {
+     "label": "B",
+     "content": "The gate $F(A,B)=A+\\overline B$ together with constant $0$"
+    },
+    {
+     "label": "C",
+     "content": "A 2:1 multiplexer together with constants $0$ and $1$"
+    },
+    {
+     "label": "D",
+     "content": "XOR and AND gates"
+    }
+   ],
+   "correctOptions": [
+    "B",
+    "C"
+   ],
+   "explanation": "A set is complete if NOT together with AND (or OR) can be built from it. A set whose members all preserve 0, or all preserve 1, can never be complete.",
+   "solutionSteps": [
+    "$A+\\overline B$ with constant 0: set $A=0$ to get $\\overline B$; OR then follows. Complete.",
+    "$A+\\overline B$ alone outputs 1 when all inputs are 1, so it can never produce NOT. Not complete.",
+    "A 2:1 MUX with constants 0 and 1 gives NOT, AND and OR. Complete.",
+    "XOR and AND both output 0 for all-zero inputs, so NOT is impossible. Not complete."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 27,
+   "sectionName": "Technical Section",
+   "subjectCode": "CS",
+   "topicName": "Root Locus",
+   "questionType": "MSQ",
+   "marks": 1,
+   "statement": "A unity negative feedback system has $G(s)=\\dfrac{K(s+1)}{s^2(s+9)}$, $K>0$. Which of the following statements is/are **TRUE**?",
+   "options": [
+    {
+     "label": "A",
+     "content": "The asymptotes of the root locus intersect the real axis at $s=-4$"
+    },
+    {
+     "label": "B",
+     "content": "At $K=27$, all three closed-loop poles coincide at $s=-3$"
+    },
+    {
+     "label": "C",
+     "content": "The closed-loop system is stable only for $K<27$"
+    },
+    {
+     "label": "D",
+     "content": "The steady-state error for a unit ramp input is finite and non-zero"
+    }
+   ],
+   "correctOptions": [
+    "A",
+    "B"
+   ],
+   "explanation": "The characteristic equation is $s^3+9s^2+Ks+K=0$, which becomes $(s+3)^3=0$ at $K=27$.",
+   "solutionSteps": [
+    "Asymptote centroid: $(-9-(-1))/(3-1)=-4$.",
+    "$(s+3)^3=s^3+9s^2+27s+27$, which matches $K=27$.",
+    "Routh: $9K>K$ holds for every $K>0$, so the loop is always stable.",
+    "Type-2 system: the steady-state error to a unit ramp is zero."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 28,
+   "sectionName": "Technical Section",
+   "subjectCode": "EW",
+   "topicName": "Rectangular Waveguide",
+   "questionType": "MSQ",
+   "marks": 1,
+   "statement": "An air-filled rectangular waveguide has inner dimensions $a$ and $b$ with $a=2b$. Which of the following statements is/are **TRUE**?",
+   "options": [
+    {
+     "label": "A",
+     "content": "The $\\text{TM}_{10}$ mode propagates above the $\\text{TE}_{10}$ cutoff frequency"
+    },
+    {
+     "label": "B",
+     "content": "The $\\text{TE}_{20}$ and $\\text{TE}_{01}$ modes have the same cutoff frequency"
+    },
+    {
+     "label": "C",
+     "content": "The lowest TM-mode cutoff frequency is $\\sqrt5$ times the $\\text{TE}_{10}$ cutoff frequency"
+    },
+    {
+     "label": "D",
+     "content": "For a propagating mode, the product of the phase velocity and the group velocity is $c^2$"
+    }
+   ],
+   "correctOptions": [
+    "B",
+    "C",
+    "D"
+   ],
+   "explanation": "$f_{c,mn}=\\frac c2\\sqrt{(m/a)^2+(n/b)^2}$ with $1/b=2/a$ gives $f_{c,mn}=f_{c,10}\\sqrt{m^2+4n^2}$.",
+   "solutionSteps": [
+    "$\\text{TE}_{20}$ and $\\text{TE}_{01}$ both cut off at $2f_{c,10}$.",
+    "The lowest TM mode is $\\text{TM}_{11}$, with cutoff $\\sqrt5f_{c,10}$. $\\text{TM}_{10}$ does not exist.",
+    "$\\lambda_g=\\lambda_0/\\sqrt{1-(f_c/f)^2}>\\lambda_0$.",
+    "$v_pv_g=c^2$ for every propagating mode."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 29,
+   "sectionName": "Technical Section",
+   "subjectCode": "EM",
+   "topicName": "Probability",
+   "questionType": "NAT",
+   "marks": 1,
+   "statement": "$X$ and $Y$ are independent random variables, each uniformly distributed over $(0,1)$. The conditional probability $P\\left(XY<\\tfrac12\\,\\middle|\\,X>\\tfrac12\\right)$ is ______. (rounded off to two decimal places)",
+   "natAnswer": 0.69,
+   "natRangeMin": 0.68,
+   "natRangeMax": 0.7,
+   "natPrecision": 2,
+   "explanation": "For $x>1/2$, $P(Y<1/(2x))=1/(2x)$; average this over $x\\in(1/2,1)$.",
+   "solutionSteps": [
+    "$P(X>\\frac12,XY<\\frac12)=\\int_{1/2}^1\\frac{dx}{2x}=\\frac12\\ln2$.",
+    "Divide by $P(X>\\frac12)=\\frac12$.",
+    "Result: $\\ln2=0.693\\approx0.69$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 30,
+   "sectionName": "Technical Section",
+   "subjectCode": "NT",
+   "topicName": "Power Factor Correction",
+   "questionType": "NAT",
+   "marks": 1,
+   "statement": "A load of impedance $(3+j4)\\ \\Omega$ is connected across a $50$ Hz sinusoidal voltage source. The capacitance (in $\\mu$F) to be connected in parallel with the load so that the source sees unity power factor is ______. (rounded off to the nearest integer)",
+   "natAnswer": 509,
+   "natRangeMin": 508,
+   "natRangeMax": 511,
+   "natPrecision": 0,
+   "explanation": "The capacitor susceptance must cancel the inductive susceptance of the load.",
+   "solutionSteps": [
+    "$Y_L=\\frac1{3+j4}=0.12-j0.16$ S.",
+    "$\\omega C=0.16$ S.",
+    "$C=0.16/(100\\pi)=509.3\\ \\mu\\text{F}\\approx509\\ \\mu$F."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 31,
+   "sectionName": "Technical Section",
+   "subjectCode": "SS",
+   "topicName": "Fourier Transform",
+   "questionType": "NAT",
+   "marks": 1,
+   "statement": "The value of $\\displaystyle\\int_{-\\infty}^{\\infty}\\left[\\frac{\\sin(2\\pi t)}{\\pi t}\\right]^2\\cos(2\\pi t)\\,dt$ is ______. (answer in integer)",
+   "natAnswer": 1,
+   "natRangeMin": 1,
+   "natRangeMax": 1,
+   "natPrecision": 0,
+   "explanation": "The integral is the Fourier transform of $\\left[\\sin(2\\pi t)/\\pi t\\right]^2$ evaluated at $f=1$ Hz.",
+   "solutionSteps": [
+    "$\\frac{\\sin2\\pi t}{\\pi t}\\leftrightarrow\\text{rect}$ of height 1 on $|f|<1$.",
+    "Squaring gives a triangle in frequency: peak 2 at $f=0$, falling to 0 at $|f|=2$.",
+    "At $f=1$ the value is $1$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 32,
+   "sectionName": "Technical Section",
+   "subjectCode": "ED",
+   "topicName": "Carrier Statistics",
+   "questionType": "NAT",
+   "marks": 1,
+   "statement": "At a certain elevated temperature, a compensated silicon sample has $N_D-N_A=3\\times10^{14}\\ \\text{cm}^{-3}$ and $n_i=2\\times10^{14}\\ \\text{cm}^{-3}$. All dopants are ionized and $\\mu_n=3\\mu_p$. The percentage of the total drift current carried by electrons is ______. (rounded off to one decimal place)",
+   "natAnswer": 92.3,
+   "natRangeMin": 92.2,
+   "natRangeMax": 92.4,
+   "natPrecision": 1,
+   "explanation": "Here $n_i$ is comparable to the net doping, so the full charge-neutrality equation is needed.",
+   "solutionSteps": [
+    "$n=\\frac{3}{2}+\\sqrt{\\left(\\frac32\\right)^2+2^2}=4$ (in $10^{14}\\ \\text{cm}^{-3}$).",
+    "$p=n_i^2/n=1$ (in $10^{14}\\ \\text{cm}^{-3}$).",
+    "Fraction $=\\frac{n\\mu_n}{n\\mu_n+p\\mu_p}=\\frac{12}{13}=92.3\\%$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 33,
+   "sectionName": "Technical Section",
+   "subjectCode": "AC",
+   "topicName": "Emitter Follower",
+   "questionType": "NAT",
+   "marks": 1,
+   "statement": "An emitter follower is biased at a collector current such that $r_\\pi=2.5\\ \\text{k}\\Omega$, with $\\beta=99$ and $r_o=\\infty$. The signal source resistance at the base is $10\\ \\text{k}\\Omega$ and the emitter resistor is $R_E=1\\ \\text{k}\\Omega$. Neglecting the bias network, the small-signal output resistance (in $\\Omega$) at the emitter, including $R_E$, is ______. (rounded off to one decimal place)",
+   "natAnswer": 111.1,
+   "natRangeMin": 111.0,
+   "natRangeMax": 111.2,
+   "natPrecision": 1,
+   "explanation": "Resistances in the base circuit appear divided by $\\beta+1$ when seen from the emitter.",
+   "solutionSteps": [
+    "$\\frac{r_\\pi+R_s}{\\beta+1}=\\frac{12.5\\ \\text{k}}{100}=125\\ \\Omega$.",
+    "$R_{out}=125\\parallel1000=111.1\\ \\Omega$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 34,
+   "sectionName": "Technical Section",
+   "subjectCode": "CM",
+   "topicName": "Delta Modulation",
+   "questionType": "NAT",
+   "marks": 1,
+   "statement": "The message $m(t)=2\\cos(\\omega_0t)+\\sin(2\\omega_0t)$ V, with $\\omega_0=2\\pi(800)$ rad/s, is applied to a linear delta modulator operating at $64000$ samples/s. The minimum step size (in V) needed to avoid slope overload is ______. (rounded off to two decimal places)",
+   "natAnswer": 0.31,
+   "natRangeMin": 0.31,
+   "natRangeMax": 0.32,
+   "natPrecision": 2,
+   "explanation": "The step size must satisfy $\\Delta f_s\\ge\\max|m'(t)|$. The maximum must be found for the sum, allowing for the sign.",
+   "solutionSteps": [
+    "$m'(t)=2\\omega_0[\\cos2\\theta-\\sin\\theta]=2\\omega_0[1-2u^2-u]$ with $u=\\sin\\theta$.",
+    "Extremes: $u=-\\frac14$ gives $1.125$; $u=1$ gives $-2$. So $|m'|_{max}=4\\omega_0$.",
+    "$\\Delta=4(2\\pi)(800)/64000=0.314\\approx0.31$ V."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 35,
+   "sectionName": "Technical Section",
+   "subjectCode": "CM",
+   "topicName": "Coherent Detection",
+   "questionType": "NAT",
+   "marks": 1,
+   "statement": "In a coherent BPSK receiver, the local carrier has a constant phase error of $30^\\circ$. Compared with a receiver having no phase error, the additional $E_b/N_0$ (in dB) required to maintain the same bit error rate is ______. (rounded off to two decimal places)",
+   "natAnswer": 1.25,
+   "natRangeMin": 1.24,
+   "natRangeMax": 1.26,
+   "natPrecision": 2,
+   "explanation": "The phase error scales the signal amplitude by $\\cos\\phi$, and hence the effective $E_b$ by $\\cos^2\\phi$.",
+   "solutionSteps": [
+    "$P_e=Q\\left(\\sqrt{2E_b\\cos^2\\phi/N_0}\\right)$.",
+    "Loss $=-20\\log_{10}(\\cos30^\\circ)=1.249$ dB $\\approx1.25$ dB."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 36,
+   "sectionName": "Technical Section",
+   "subjectCode": "EM",
+   "topicName": "Differential Equations",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "Let $y(x)$ be the solution of $x^2y''-3xy'+4y=0$ for $x>0$, with $y(1)=1$ and $y'(1)=4$. The value of $y(e)$ is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$e^2$"
+    },
+    {
+     "label": "B",
+     "content": "$3e^2$"
+    },
+    {
+     "label": "C",
+     "content": "$2e^2$"
+    },
+    {
+     "label": "D",
+     "content": "$5e^2$"
+    }
+   ],
+   "correctOptions": [
+    "B"
+   ],
+   "explanation": "This is a Cauchy-Euler equation with a repeated root.",
+   "solutionSteps": [
+    "Try $y=x^m$: $m(m-1)-3m+4=(m-2)^2=0$.",
+    "$y=x^2(c_1+c_2\\ln x)$; $y(1)=1\\Rightarrow c_1=1$.",
+    "$y'(1)=2c_1+c_2=4\\Rightarrow c_2=2$.",
+    "$y(e)=e^2(1+2)=3e^2$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 37,
+   "sectionName": "Technical Section",
+   "subjectCode": "EM",
+   "topicName": "Complex Analysis",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "The value of the counter-clockwise contour integral $\\displaystyle\\oint_{|z|=1}(z^2+1)\\,e^{1/z}\\,dz$ is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$\\dfrac{\\pi j}{3}$"
+    },
+    {
+     "label": "B",
+     "content": "$2\\pi j$"
+    },
+    {
+     "label": "C",
+     "content": "$0$"
+    },
+    {
+     "label": "D",
+     "content": "$\\dfrac{7\\pi j}{3}$"
+    }
+   ],
+   "correctOptions": [
+    "D"
+   ],
+   "explanation": "$z=0$ is an essential singularity, so read the residue from the Laurent series.",
+   "solutionSteps": [
+    "$e^{1/z}=\\sum\\frac{z^{-k}}{k!}$.",
+    "Coefficient of $z^{-1}$: $\\frac1{3!}$ from $z^2e^{1/z}$ and $1$ from $e^{1/z}$.",
+    "Integral $=2\\pi j\\left(1+\\frac16\\right)=\\frac{7\\pi j}{3}$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 38,
+   "sectionName": "Technical Section",
+   "subjectCode": "NT",
+   "topicName": "Two-Port Networks",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "A two-port network N consists only of linear resistors. With port 2 short-circuited, a $10$ V source at port 1 supplies $5$ A, and the current in the short circuit at port 2 is $2$ A. Port 1 is now terminated in a $2\\ \\Omega$ resistor and a $20$ V source is connected at port 2. The magnitude of the current (in A) in the $2\\ \\Omega$ resistor is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$2$"
+    },
+    {
+     "label": "B",
+     "content": "$4$"
+    },
+    {
+     "label": "C",
+     "content": "$1$"
+    },
+    {
+     "label": "D",
+     "content": "$2.5$"
+    }
+   ],
+   "correctOptions": [
+    "A"
+   ],
+   "explanation": "The first test gives $y_{11}$ and $|y_{21}|$; reciprocity gives $y_{12}=y_{21}$.",
+   "solutionSteps": [
+    "$y_{11}=5/10=0.5$ S, $y_{21}=-2/10=-0.2$ S $=y_{12}$.",
+    "Second test: $I_1=0.5V_1-0.2(20)$ and $I_1=-V_1/2$.",
+    "$V_1=4$ V, so the current is $4/2=2$ A."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 39,
+   "sectionName": "Technical Section",
+   "subjectCode": "SS",
+   "topicName": "Z-Transform",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "The z-transform of a sequence $x[n]$ is $X(z)=\\ln(1-2z)$, with region of convergence $|z|<\\tfrac12$. The sequence $x[n]$ is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$-\\dfrac{2^{-n}}{n}\\,u[-n-1]$"
+    },
+    {
+     "label": "B",
+     "content": "$-\\dfrac{2^{n}}{n}\\,u[n-1]$"
+    },
+    {
+     "label": "C",
+     "content": "$\\dfrac{2^{-n}}{n}\\,u[-n-1]$"
+    },
+    {
+     "label": "D",
+     "content": "$\\dfrac{2^{n}}{n}\\,u[-n-1]$"
+    }
+   ],
+   "correctOptions": [
+    "C"
+   ],
+   "explanation": "Expand the logarithm in positive powers of $z$, which correspond to negative $n$.",
+   "solutionSteps": [
+    "$\\ln(1-2z)=-\\sum_{k=1}^\\infty\\frac{2^kz^k}{k}$ for $|2z|<1$.",
+    "$z^k$ corresponds to $n=-k$, so $x[-k]=-2^k/k$.",
+    "Put $k=-n$: $x[n]=\\frac{2^{-n}}{n}$ for $n\\le-1$. Check: $x[-1]=-2$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 40,
+   "sectionName": "Technical Section",
+   "subjectCode": "ED",
+   "topicName": "MOSFET Threshold",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "An n-channel MOSFET has an SiO$_2$ gate oxide of thickness $10$ nm. Its channel receives a shallow boron implant of dose $5\\times10^{11}\\ \\text{cm}^{-2}$, located at the Si-SiO$_2$ interface. Processing also introduces a fixed positive charge of density $2\\times10^{11}\\ \\text{cm}^{-2}$ (in units of $q$) at the same interface.\nGiven $q=1.6\\times10^{-19}$ C, $\\varepsilon_0=8.854\\times10^{-14}$ F/cm, $\\varepsilon_r(\\text{SiO}_2)=3.9$. The net change in threshold voltage is closest to",
+   "options": [
+    {
+     "label": "A",
+     "content": "$-0.14$ V"
+    },
+    {
+     "label": "B",
+     "content": "$+0.14$ V"
+    },
+    {
+     "label": "C",
+     "content": "$+0.32$ V"
+    },
+    {
+     "label": "D",
+     "content": "$-0.32$ V"
+    }
+   ],
+   "correctOptions": [
+    "B"
+   ],
+   "explanation": "Ionized boron acceptors are negative and raise the threshold; positive oxide charge lowers it.",
+   "solutionSteps": [
+    "$C_{ox}=3.9(8.854\\times10^{-14})/10^{-6}=3.453\\times10^{-7}\\ \\text{F/cm}^2$.",
+    "$\\Delta V_T=\\frac{q(5-2)\\times10^{11}}{C_{ox}}=\\frac{4.8\\times10^{-8}}{3.453\\times10^{-7}}$.",
+    "$\\Delta V_T=+0.139$ V."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 41,
+   "sectionName": "Technical Section",
+   "subjectCode": "AC",
+   "topicName": "Waveform Generators",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "The op-amp in the circuit shown is ideal except that its output saturates at $+12$ V and $-6$ V. The frequency (in Hz) of the output waveform is closest to",
+   "options": [
+    {
+     "label": "A",
+     "content": "$455$"
+    },
+    {
+     "label": "B",
+     "content": "$500$"
+    },
+    {
+     "label": "C",
+     "content": "$721$"
+    },
+    {
+     "label": "D",
+     "content": "$434$"
+    }
+   ],
+   "correctOptions": [
+    "D"
+   ],
+   "explanation": "With unequal saturation levels the two half-periods differ, so $T=2RC\\ln3$ does not apply.",
+   "solutionSteps": [
+    "$\\beta=\\frac12$: the thresholds are $+6$ V and $-3$ V. $RC=1$ ms.",
+    "Charging towards $+12$ V: $t_1=RC\\ln\\frac{12+3}{12-6}=RC\\ln2.5$.",
+    "Discharging towards $-6$ V: $t_2=RC\\ln\\frac{6+6}{6-3}=RC\\ln4$.",
+    "$T=RC\\ln10=2.303$ ms, so $f\\approx434$ Hz."
+   ],
+   "svgMarkup": "<svg viewBox=\"0 0 320 225\" width=\"320\" height=\"225\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto\"><rect width=\"320\" height=\"225\" fill=\"#fff\"/><polygon points=\"180,58 180,122 240,90\" fill=\"#eaf2f8\" stroke=\"#17365d\" stroke-width=\"1.8\"/><text x=\"185\" y=\"79\" font-family=\"Arial\" font-size=\"13\" fill=\"#222\" text-anchor=\"start\">−</text><text x=\"185\" y=\"109\" font-family=\"Arial\" font-size=\"13\" fill=\"#222\" text-anchor=\"start\">+</text><polyline points=\"180,75 130,75 130,30\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"130,30 167.0,30 170.0,24 176.0,36 182.0,24 188.0,36 194.0,24 200.0,36 203.0,30 240,30\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"240,30 240,150\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"240,90 275,90\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"278\" cy=\"90\" r=\"3.2\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"284\" y=\"94\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">vo</text><polyline points=\"130,75 90,75\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"90,75 90,97.0\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"79,97.0 101,97.0\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"79,103.0 101,103.0\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"90,103.0 90,125\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"80,125 100,125\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"84,129 96,129\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"88,133 92,133\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"180,105 150,105 150,150\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"150,150 177.0,150 180.0,144 186.0,156 192.0,144 198.0,156 204.0,144 210.0,156 213.0,150 240,150\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"150,150 150,157.0 144,160.0 156,166.0 144,172.0 156,178.0 144,184.0 156,190.0 150,193.0 150,200\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"140,200 160,200\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"144,204 156,204\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"148,208 152,208\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"130\" cy=\"75\" r=\"2.8\" fill=\"#222\"/><circle cx=\"240\" cy=\"90\" r=\"2.8\" fill=\"#222\"/><circle cx=\"150\" cy=\"150\" r=\"2.8\" fill=\"#222\"/><text x=\"185\" y=\"18\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">R = 10 kΩ</text><text x=\"74\" y=\"104\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">C = 0.1 μF</text><text x=\"197\" y=\"172\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">10 kΩ</text><text x=\"138\" y=\"180\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">10 kΩ</text></svg>",
+   "difficulty": "HARD",
+   "svgCaption": "Figure for Q41"
+  },
+  {
+   "questionNumber": 42,
+   "sectionName": "Technical Section",
+   "subjectCode": "AC",
+   "topicName": "MOS Amplifiers",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "In the amplifier shown, M1 (NMOS, $W/L=40$) carries a bias current $I$. An ideal current source supplies $0.75I$, and the diode-connected M2 (PMOS, $W/L=10$) supplies the rest. Given $\\mu_n=2.25\\mu_p$, and neglecting channel-length modulation and body effect, the small-signal voltage gain $v_{out}/v_{in}$ is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$-6$"
+    },
+    {
+     "label": "B",
+     "content": "$-3$"
+    },
+    {
+     "label": "C",
+     "content": "$-12$"
+    },
+    {
+     "label": "D",
+     "content": "$-1.5$"
+    }
+   ],
+   "correctOptions": [
+    "A"
+   ],
+   "explanation": "The gain is $-g_{m1}/g_{m2}$. Diverting 75% of the current away from M2 halves $g_{m2}$.",
+   "solutionSteps": [
+    "$g_m=\\sqrt{2\\mu C_{ox}(W/L)I_D}$.",
+    "$\\frac{g_{m1}}{g_{m2}}=\\sqrt{\\frac{\\mu_n}{\\mu_p}\\cdot\\frac{40}{10}\\cdot\\frac{I}{0.25I}}=\\sqrt{2.25\\times4\\times4}$.",
+    "Gain $=-6$."
+   ],
+   "svgMarkup": "<svg viewBox=\"0 0 320 205\" width=\"320\" height=\"205\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto\"><rect width=\"320\" height=\"205\" fill=\"#fff\"/><polyline points=\"90,22 280,22\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"185\" y=\"14\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">VDD</text><polyline points=\"160,22 160,37\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"150,47 150,77\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"145,50 145,74\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"160,37 160,50 150,50\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"150,74 160,74 160,87\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"141.5\" cy=\"62\" r=\"3.2\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><polyline points=\"138,62 130,62\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"160,50 151,50\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"151,50 157.0,46.4 157.0,53.6\" fill=\"#222\"/><polyline points=\"160,87 160,125\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"130,62 120,62 120,100 160,100\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"150,135 150,165\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"145,138 145,162\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"160,125 160,138 150,138\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"150,162 160,162 160,175\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"145,150 130,150\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"150,162 159,162\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"159,162 153.0,165.6 153.0,158.4\" fill=\"#222\"/><polyline points=\"150,175 170,175\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"154,179 166,179\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"158,183 162,183\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"130,150 95,150\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"92\" cy=\"150\" r=\"3.2\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"84\" y=\"154\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">vin</text><polyline points=\"160,100 275,100\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"278\" cy=\"100\" r=\"3.2\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"285\" y=\"104\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">vout</text><polyline points=\"230,22 230,45\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"230\" cy=\"60\" r=\"15\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"230,51 230,69\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"230,69 226.4,63.0 233.6,63.0\" fill=\"#222\"/><polyline points=\"230,75 230,100\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"2.8\" fill=\"#222\"/><circle cx=\"230\" cy=\"100\" r=\"2.8\" fill=\"#222\"/><text x=\"252\" y=\"64\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">0.75 I</text><text x=\"168\" y=\"58\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">M2</text><text x=\"168\" y=\"76\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">10</text><text x=\"168\" y=\"148\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">M1</text><text x=\"168\" y=\"166\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">40</text><text x=\"60\" y=\"200\" font-family=\"Arial\" font-size=\"9\" fill=\"#222\" text-anchor=\"start\">(numbers beside M1, M2: W/L)</text></svg>",
+   "difficulty": "HARD",
+   "svgCaption": "Figure for Q42"
+  },
+  {
+   "questionNumber": 43,
+   "sectionName": "Technical Section",
+   "subjectCode": "DC",
+   "topicName": "Sequential Circuits",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "In the circuit shown, the three positive-edge-triggered D flip-flops are initially cleared ($Q_2Q_1Q_0=000$) and the clock frequency is $100$ MHz. In steady operation, the frequency and the duty cycle of the waveform at $Q_1$ are, respectively,",
+   "options": [
+    {
+     "label": "A",
+     "content": "$20$ MHz and $60\\%$"
+    },
+    {
+     "label": "B",
+     "content": "$16.7$ MHz and $50\\%$"
+    },
+    {
+     "label": "C",
+     "content": "$20$ MHz and $40\\%$"
+    },
+    {
+     "label": "D",
+     "content": "$25$ MHz and $50\\%$"
+    }
+   ],
+   "correctOptions": [
+    "C"
+   ],
+   "explanation": "With $D_2=\\overline{Q_1+Q_0}$, the register cycles through five states.",
+   "solutionSteps": [
+    "$D_2=\\overline{Q_1+Q_0},\\ D_1=Q_2,\\ D_0=Q_1$.",
+    "State sequence: $000\\to100\\to110\\to011\\to001\\to000$, which is mod-5.",
+    "$f=100/5=20$ MHz. $Q_1=1$ in $110$ and $011$, so the duty cycle is $2/5=40\\%$."
+   ],
+   "svgMarkup": "<svg viewBox=\"0 0 420 185\" width=\"420\" height=\"185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto\"><rect width=\"420\" height=\"185\" fill=\"#fff\"/><rect x=\"110\" y=\"40\" width=\"50\" height=\"60\" fill=\"#eaf2f8\" stroke=\"#17365d\" stroke-width=\"1.8\"/><text x=\"115\" y=\"64\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">D2</text><text x=\"155\" y=\"64\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">Q2</text><polyline points=\"128,100 135,90 142,100\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"135,100 135,125\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"135\" cy=\"125\" r=\"2.8\" fill=\"#222\"/><rect x=\"210\" y=\"40\" width=\"50\" height=\"60\" fill=\"#eaf2f8\" stroke=\"#17365d\" stroke-width=\"1.8\"/><text x=\"215\" y=\"64\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">D1</text><text x=\"255\" y=\"64\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">Q1</text><polyline points=\"228,100 235,90 242,100\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"235,100 235,125\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"235\" cy=\"125\" r=\"2.8\" fill=\"#222\"/><rect x=\"310\" y=\"40\" width=\"50\" height=\"60\" fill=\"#eaf2f8\" stroke=\"#17365d\" stroke-width=\"1.8\"/><text x=\"315\" y=\"64\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">D0</text><text x=\"355\" y=\"64\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">Q0</text><polyline points=\"328,100 335,90 342,100\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"335,100 335,125\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"335\" cy=\"125\" r=\"2.8\" fill=\"#222\"/><polyline points=\"160,60 210,60\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"260,60 310,60\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"360,60 385,60 385,168 12,168 12,52 30,52\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"285,60 285,150 20,150 20,68 30,68\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"285\" cy=\"60\" r=\"2.8\" fill=\"#222\"/><rect x=\"30\" y=\"42\" width=\"46\" height=\"36\" fill=\"#fff\" stroke=\"#17365d\" stroke-width=\"1.8\"/><text x=\"53\" y=\"64\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">NOR</text><polyline points=\"76,60 110,60\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"75,125 335,125\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"70\" y=\"129\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">CLK</text></svg>",
+   "difficulty": "HARD",
+   "svgCaption": "Figure for Q43"
+  },
+  {
+   "questionNumber": 44,
+   "sectionName": "Technical Section",
+   "subjectCode": "DC",
+   "topicName": "Logic Minimization",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "For the function $F(w,x,y,z)=\\sum m(0,1,2,5,6,7,8,9,10,14)$, with $w$ as the MSB, the number of prime implicants, the number of essential prime implicants, and the number of literals in the minimal sum-of-products expression are, respectively,",
+   "options": [
+    {
+     "label": "A",
+     "content": "$6,\\ 3,\\ 7$"
+    },
+    {
+     "label": "B",
+     "content": "$6,\\ 2,\\ 7$"
+    },
+    {
+     "label": "C",
+     "content": "$5,\\ 2,\\ 7$"
+    },
+    {
+     "label": "D",
+     "content": "$6,\\ 2,\\ 9$"
+    }
+   ],
+   "correctOptions": [
+    "B"
+   ],
+   "explanation": "Find all maximal groups on the K-map, then mark those that alone cover some minterm.",
+   "solutionSteps": [
+    "Prime implicants: $\\bar x\\bar y,\\ \\bar x\\bar z,\\ y\\bar z,\\ \\bar w\\bar yz,\\ \\bar wxz,\\ \\bar wxy$ (six).",
+    "Minterm 9 is covered only by $\\bar x\\bar y$, and minterm 14 only by $y\\bar z$: two essential prime implicants.",
+    "Remaining minterms 5 and 7 are covered together by $\\bar wxz$.",
+    "$F=\\bar x\\bar y+y\\bar z+\\bar wxz$, which has 7 literals."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 45,
+   "sectionName": "Technical Section",
+   "subjectCode": "CS",
+   "topicName": "State Feedback",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "The system $\\dot x=\\begin{bmatrix}1&1\\\\0&2\\end{bmatrix}x+\\begin{bmatrix}0\\\\1\\end{bmatrix}u$ uses the state feedback $u=-\\begin{bmatrix}k_1&k_2\\end{bmatrix}x$. The values of $(k_1,k_2)$ that place the closed-loop poles at $s=-2$ and $s=-3$ are",
+   "options": [
+    {
+     "label": "A",
+     "content": "$(6,\\ 5)$"
+    },
+    {
+     "label": "B",
+     "content": "$(8,\\ 12)$"
+    },
+    {
+     "label": "C",
+     "content": "$(4,\\ 8)$"
+    },
+    {
+     "label": "D",
+     "content": "$(12,\\ 8)$"
+    }
+   ],
+   "correctOptions": [
+    "D"
+   ],
+   "explanation": "Match the trace and determinant of $A-BK$ to the desired poles.",
+   "solutionSteps": [
+    "$A-BK=\\begin{bmatrix}1&1\\\\-k_1&2-k_2\\end{bmatrix}$.",
+    "Trace: $3-k_2=-5\\Rightarrow k_2=8$.",
+    "Determinant: $(2-k_2)+k_1=6\\Rightarrow k_1=12$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 46,
+   "sectionName": "Technical Section",
+   "subjectCode": "CM",
+   "topicName": "MAP Detection",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "A binary source sends $s=+1$ with probability $0.2$ and $s=-1$ with probability $0.8$. The receiver observes $r=s+n$, where $n$ is zero-mean Gaussian noise of variance $0.5$, independent of $s$. With the detector that minimizes the probability of error, the error probability is\n(Here $Q(x)=\\frac1{\\sqrt{2\\pi}}\\int_x^\\infty e^{-t^2/2}dt$.)",
+   "options": [
+    {
+     "label": "A",
+     "content": "$0.8\\,Q(1.90)+0.2\\,Q(0.92)$"
+    },
+    {
+     "label": "B",
+     "content": "$0.2\\,Q(1.90)+0.8\\,Q(0.92)$"
+    },
+    {
+     "label": "C",
+     "content": "$Q(1.41)$"
+    },
+    {
+     "label": "D",
+     "content": "$0.8\\,Q(1.35)+0.2\\,Q(0.65)$"
+    }
+   ],
+   "correctOptions": [
+    "A"
+   ],
+   "explanation": "The MAP threshold shifts away from zero, towards the less likely symbol.",
+   "solutionSteps": [
+    "Threshold: $r_0=\\frac{\\sigma^2}{2}\\ln\\frac{0.8}{0.2}=0.25\\ln4=0.347$.",
+    "$P(e|-1)=Q\\left(\\frac{1+0.347}{0.707}\\right)=Q(1.90)$.",
+    "$P(e|+1)=Q\\left(\\frac{1-0.347}{0.707}\\right)=Q(0.92)$.",
+    "$P_e=0.8Q(1.90)+0.2Q(0.92)$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 47,
+   "sectionName": "Technical Section",
+   "subjectCode": "EW",
+   "topicName": "Normal Incidence",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "A uniform plane wave in free space is normally incident on a lossless, non-magnetic slab ($\\varepsilon_r=4$) backed by a semi-infinite lossless, non-magnetic medium ($\\varepsilon_r=9$), as shown. The slab thickness is a quarter of the wavelength **inside the slab**. The percentage of the incident power transmitted into the semi-infinite medium is closest to",
+   "options": [
+    {
+     "label": "A",
+     "content": "$75.0$"
+    },
+    {
+     "label": "B",
+     "content": "$88.9$"
+    },
+    {
+     "label": "C",
+     "content": "$98.0$"
+    },
+    {
+     "label": "D",
+     "content": "$96.0$"
+    }
+   ],
+   "correctOptions": [
+    "C"
+   ],
+   "explanation": "The quarter-wave slab acts as an impedance transformer.",
+   "solutionSteps": [
+    "$\\eta_2=60\\pi,\\ \\eta_3=40\\pi\\ \\Omega$.",
+    "$\\eta_{in}=\\eta_2^2/\\eta_3=90\\pi\\ \\Omega$.",
+    "$\\Gamma=\\frac{90-120}{90+120}=-\\frac17$.",
+    "Transmitted fraction $=1-\\frac1{49}=97.96\\%$."
+   ],
+   "svgMarkup": "<svg viewBox=\"0 0 360 130\" width=\"360\" height=\"130\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto\"><rect width=\"360\" height=\"130\" fill=\"#fff\"/><rect x=\"20\" y=\"15\" width=\"110\" height=\"90\" fill=\"#fff\" stroke=\"#17365d\" stroke-width=\"1.8\"/><rect x=\"130\" y=\"15\" width=\"80\" height=\"90\" fill=\"#d6e6f2\" stroke=\"#17365d\" stroke-width=\"1.8\"/><rect x=\"210\" y=\"15\" width=\"120\" height=\"90\" fill=\"#a9c8de\" stroke=\"#17365d\" stroke-width=\"1.8\"/><text x=\"75\" y=\"35\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">Free space</text><text x=\"170\" y=\"35\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">εr = 4</text><text x=\"270\" y=\"35\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">εr = 9</text><polyline points=\"40,65 110,65\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"110,65 104.0,68.6 104.0,61.4\" fill=\"#222\"/><text x=\"75\" y=\"58\" font-family=\"Arial\" font-size=\"10\" fill=\"#222\" text-anchor=\"middle\">Pinc</text><polyline points=\"130,92 210,92\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"210,92 204.0,95.6 204.0,88.4\" fill=\"#222\"/><text x=\"170\" y=\"86\" font-family=\"Arial\" font-size=\"9.5\" fill=\"#222\" text-anchor=\"middle\">λ/4 (in slab)</text><polyline points=\"225,65 300,65\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"300,65 294.0,68.6 294.0,61.4\" fill=\"#222\"/><text x=\"262\" y=\"58\" font-family=\"Arial\" font-size=\"10\" fill=\"#222\" text-anchor=\"middle\">Ptrans</text><text x=\"270\" y=\"121\" font-family=\"Arial\" font-size=\"9.5\" fill=\"#222\" text-anchor=\"middle\">(semi-infinite)</text></svg>",
+   "difficulty": "HARD",
+   "svgCaption": "Figure for Q47"
+  },
+  {
+   "questionNumber": 48,
+   "sectionName": "Technical Section",
+   "subjectCode": "EW",
+   "topicName": "Transmission Lines",
+   "questionType": "MCQ",
+   "marks": 2,
+   "statement": "A lossless $50\\ \\Omega$ transmission line is terminated in an unknown load $Z_L$. The VSWR on the line is $3$, and the voltage minimum nearest to the load is at a distance $\\lambda/8$ from it. The value of $Z_L$ (in $\\Omega$) is",
+   "options": [
+    {
+     "label": "A",
+     "content": "$30+j40$"
+    },
+    {
+     "label": "B",
+     "content": "$30-j40$"
+    },
+    {
+     "label": "C",
+     "content": "$40-j30$"
+    },
+    {
+     "label": "D",
+     "content": "$16.7-j50$"
+    }
+   ],
+   "correctOptions": [
+    "B"
+   ],
+   "explanation": "At the voltage minimum the impedance is real and equal to $Z_0/S$. Transform it back to the load.",
+   "solutionSteps": [
+    "$Z_{min}=50/3\\ \\Omega$ at $d=\\lambda/8$, where $\\tan\\beta d=1$.",
+    "Moving towards the load: $Z_L=Z_0\\frac{Z_{min}-jZ_0}{Z_0-jZ_{min}}=50\\,\\frac{1/3-j}{1-j/3}$.",
+    "$Z_L=50(0.6-j0.8)=30-j40\\ \\Omega$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 49,
+   "sectionName": "Technical Section",
+   "subjectCode": "EM",
+   "topicName": "Multivariable Calculus",
+   "questionType": "MSQ",
+   "marks": 2,
+   "statement": "Consider $f(x,y)=x^3+y^3-3xy$ for real $x,y$. Which of the following statements is/are **TRUE**?",
+   "options": [
+    {
+     "label": "A",
+     "content": "$(0,0)$ is a saddle point of $f$"
+    },
+    {
+     "label": "B",
+     "content": "$(1,1)$ is a global minimum point of $f$"
+    },
+    {
+     "label": "C",
+     "content": "$f$ has a local minimum value of $-1$"
+    },
+    {
+     "label": "D",
+     "content": "The maximum rate of increase of $f$ at $(1,0)$ is $3\\sqrt2$ per unit distance"
+    }
+   ],
+   "correctOptions": [
+    "A",
+    "C",
+    "D"
+   ],
+   "explanation": "Set the gradient to zero and use the Hessian determinant $36xy-9$.",
+   "solutionSteps": [
+    "$f_x=3x^2-3y=0,\\ f_y=3y^2-3x=0$ give $(0,0)$ and $(1,1)$.",
+    "$(0,0)$: Hessian determinant $-9<0$, a saddle. $(1,1)$: determinant $27>0$ and $f_{xx}=6>0$, a local minimum with $f=-1$.",
+    "$f\\to-\\infty$ as $x\\to-\\infty$, so there is no global minimum.",
+    "$\\nabla f(1,0)=(3,-3)$, with magnitude $3\\sqrt2$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 50,
+   "sectionName": "Technical Section",
+   "subjectCode": "SS",
+   "topicName": "Bandpass Sampling",
+   "questionType": "MSQ",
+   "marks": 2,
+   "statement": "The spectrum of a real bandpass signal is non-zero only for $10\\ \\text{kHz}<|f|<14\\ \\text{kHz}$. The signal is ideally sampled at a rate $f_s$. For which of the following values of $f_s$ can the signal be recovered exactly from its samples using an ideal filter?",
+   "options": [
+    {
+     "label": "A",
+     "content": "$8$ kHz"
+    },
+    {
+     "label": "B",
+     "content": "$9.6$ kHz"
+    },
+    {
+     "label": "C",
+     "content": "$12$ kHz"
+    },
+    {
+     "label": "D",
+     "content": "$16$ kHz"
+    }
+   ],
+   "correctOptions": [
+    "B",
+    "D"
+   ],
+   "explanation": "Alias-free bandpass sampling requires $\\frac{2f_H}{n}\\le f_s\\le\\frac{2f_L}{n-1}$ for an integer $n\\le f_H/B$.",
+   "solutionSteps": [
+    "$f_H/B=14/4=3.5$, so $n=1,2,3$.",
+    "$n=3$: $9.33\\le f_s\\le10$ kHz. $n=2$: $14\\le f_s\\le20$ kHz. $n=1$: $f_s\\ge28$ kHz.",
+    "9.6 kHz and 16 kHz lie in these ranges; 8 kHz and 12 kHz do not."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 51,
+   "sectionName": "Technical Section",
+   "subjectCode": "ED",
+   "topicName": "BJT Base Width",
+   "questionType": "MSQ",
+   "marks": 2,
+   "statement": "The neutral base width of an npn BJT is reduced to half, with all doping concentrations and other dimensions unchanged. Recombination in the base is negligible and the base current is due entirely to holes injected into the emitter. For operation in the forward active region, which of the following statements is/are **TRUE**?",
+   "options": [
+    {
+     "label": "A",
+     "content": "The common-emitter current gain approximately doubles"
+    },
+    {
+     "label": "B",
+     "content": "The base transit time reduces to half of its original value"
+    },
+    {
+     "label": "C",
+     "content": "The magnitude of the Early voltage increases"
+    },
+    {
+     "label": "D",
+     "content": "The collector voltage at which base punch-through occurs decreases"
+    }
+   ],
+   "correctOptions": [
+    "A",
+    "D"
+   ],
+   "explanation": "The collector current varies as $1/W_B$ and the transit time as $W_B^2$.",
+   "solutionSteps": [
+    "$I_C\\propto1/W_B$ while $I_B$ (injection into the emitter) is unchanged, so $\\beta$ doubles.",
+    "$\\tau_B=W_B^2/2D_n$ falls to one-fourth.",
+    "A thinner base is modulated more strongly by the collector voltage, so the Early voltage magnitude falls.",
+    "The base is fully depleted at a lower collector voltage, so the punch-through voltage falls."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 52,
+   "sectionName": "Technical Section",
+   "subjectCode": "AC",
+   "topicName": "Op-Amp Limitations",
+   "questionType": "MSQ",
+   "marks": 2,
+   "statement": "An op-amp has a unity-gain bandwidth of $1$ MHz (single-pole response), a slew rate of $0.5\\ \\text{V}/\\mu\\text{s}$, and is otherwise ideal. Which of the following statements is/are **TRUE**?",
+   "options": [
+    {
+     "label": "A",
+     "content": "As a non-inverting amplifier of gain $10$, its small-signal bandwidth is $100$ kHz"
+    },
+    {
+     "label": "B",
+     "content": "As an inverting amplifier of gain $-10$, its small-signal bandwidth is also $100$ kHz"
+    },
+    {
+     "label": "C",
+     "content": "For an undistorted sinusoidal output of $5$ V peak, the input frequency must not exceed about $15.9$ kHz"
+    },
+    {
+     "label": "D",
+     "content": "As a non-inverting amplifier of gain $10$ with a $0.1$ V peak, $50$ kHz sinusoidal input, its output is slew-rate limited"
+    }
+   ],
+   "correctOptions": [
+    "A",
+    "C"
+   ],
+   "explanation": "Small-signal bandwidth is set by the noise gain. Large-signal speed is set by the slew rate.",
+   "solutionSteps": [
+    "Non-inverting gain 10: noise gain 10, so the bandwidth is $100$ kHz.",
+    "Inverting gain $-10$: noise gain is $1+10=11$, so the bandwidth is $90.9$ kHz.",
+    "For a $5$ V peak output: $f_{max}=\\frac{0.5\\times10^6}{2\\pi(5)}=15.9$ kHz.",
+    "Output of at most $1$ V peak at $50$ kHz needs at most $0.314\\ \\text{V}/\\mu\\text{s}<0.5$, so there is no slewing."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 53,
+   "sectionName": "Technical Section",
+   "subjectCode": "CS",
+   "topicName": "Relative Stability",
+   "questionType": "MSQ",
+   "marks": 2,
+   "statement": "A unity negative feedback system has $G(s)=\\dfrac{K}{s(s+2)(s+4)}$, $K>0$. Which of the following statements is/are **TRUE**?",
+   "options": [
+    {
+     "label": "A",
+     "content": "For $K=48$, the system oscillates at approximately $2.83$ rad/s"
+    },
+    {
+     "label": "B",
+     "content": "For $K=24$, the gain margin is approximately $6$ dB"
+    },
+    {
+     "label": "C",
+     "content": "For $K=24$, the steady-state error for a unit ramp input is $1/3$"
+    },
+    {
+     "label": "D",
+     "content": "For $K=24$, all closed-loop poles have real parts less than $-1$"
+    }
+   ],
+   "correctOptions": [
+    "A",
+    "B",
+    "C"
+   ],
+   "explanation": "Characteristic equation: $s^3+6s^2+8s+K=0$.",
+   "solutionSteps": [
+    "Routh: marginal stability at $K=48$, with $\\omega=\\sqrt8=2.83$ rad/s.",
+    "At $K=24$ the gain margin is $48/24=2$, i.e. $6$ dB.",
+    "At $K=24$, $K_v=24/8=3$, so the unit-ramp error is $1/3$.",
+    "Put $s=p-1$ with $K=24$: $p^3+3p^2-p+21=0$. The negative coefficient means some roots lie to the right of $s=-1$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 54,
+   "sectionName": "Technical Section",
+   "subjectCode": "CM",
+   "topicName": "Random Processes",
+   "questionType": "MSQ",
+   "marks": 2,
+   "statement": "Let $X(t)=A\\cos(2\\pi f_0t+\\Theta)$, where $f_0>0$ is a constant, $\\Theta$ is uniformly distributed over $[0,2\\pi)$, and $A$ is a random variable independent of $\\Theta$ taking the values $1$ and $3$ with equal probability. Which of the following statements is/are **TRUE**?",
+   "options": [
+    {
+     "label": "A",
+     "content": "$X(t)$ is wide-sense stationary"
+    },
+    {
+     "label": "B",
+     "content": "$X(t)$ is ergodic in autocorrelation"
+    },
+    {
+     "label": "C",
+     "content": "The ensemble-average power of $X(t)$ is $2.5$"
+    },
+    {
+     "label": "D",
+     "content": "The time average of every sample function equals the ensemble mean"
+    }
+   ],
+   "correctOptions": [
+    "A",
+    "C",
+    "D"
+   ],
+   "explanation": "The random phase makes the process WSS, but the random amplitude breaks ergodicity in power.",
+   "solutionSteps": [
+    "$E[X(t)]=0$ and $R_X(\\tau)=\\frac{E[A^2]}2\\cos2\\pi f_0\\tau$, so the process is WSS.",
+    "$E[A^2]=(1+9)/2=5$, so the average power is $2.5$.",
+    "The time average of any sample function is 0, which equals the ensemble mean.",
+    "The time-averaged power of a sample function is $A^2/2=0.5$ or $4.5$, not $2.5$. So it is not ergodic in autocorrelation."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 55,
+   "sectionName": "Technical Section",
+   "subjectCode": "EM",
+   "topicName": "Joint Gaussian",
+   "questionType": "NAT",
+   "marks": 2,
+   "statement": "$X$ and $Y$ are zero-mean jointly Gaussian random variables with variances $4$ and $9$, respectively, and correlation coefficient $0.5$. The value of $E[Y^2\\,|\\,X=4]$ is ______. (rounded off to two decimal places)",
+   "natAnswer": 15.75,
+   "natRangeMin": 15.74,
+   "natRangeMax": 15.76,
+   "natPrecision": 2,
+   "explanation": "Given $X$, $Y$ is Gaussian with a shifted mean and a reduced variance.",
+   "solutionSteps": [
+    "$E[Y|X=4]=\\rho\\frac{\\sigma_Y}{\\sigma_X}(4)=0.5\\cdot\\frac32\\cdot4=3$.",
+    "$\\text{Var}(Y|X)=\\sigma_Y^2(1-\\rho^2)=9(0.75)=6.75$.",
+    "$E[Y^2|X=4]=6.75+9=15.75$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 56,
+   "sectionName": "Technical Section",
+   "subjectCode": "EM",
+   "topicName": "Green's Theorem",
+   "questionType": "NAT",
+   "marks": 2,
+   "statement": "Let $C$ be the circle $x^2+y^2=4$ traversed counter-clockwise. The value of $\\displaystyle\\oint_C(e^x-y^3)\\,dx+(x^3+\\sin y)\\,dy$ is ______. (rounded off to one decimal place)",
+   "natAnswer": 75.4,
+   "natRangeMin": 75.3,
+   "natRangeMax": 75.5,
+   "natPrecision": 1,
+   "explanation": "Green's theorem removes the $e^x$ and $\\sin y$ terms.",
+   "solutionSteps": [
+    "$\\frac{\\partial Q}{\\partial x}-\\frac{\\partial P}{\\partial y}=3x^2+3y^2$.",
+    "$\\iint3r^2\\,dA=3\\int_0^{2\\pi}\\int_0^2r^3\\,dr\\,d\\theta=3(2\\pi)(4)=24\\pi$.",
+    "$24\\pi=75.4$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 57,
+   "sectionName": "Technical Section",
+   "subjectCode": "NT",
+   "topicName": "Transients with Dependent Sources",
+   "questionType": "NAT",
+   "marks": 2,
+   "statement": "In the circuit shown, the capacitor is uncharged at $t=0^-$ and the $12$ V source is applied at $t=0$. The dependent current source delivers $2i_x$ into the upper node. The capacitor voltage $v(t)$, in volts, at $t=3$ ms is ______. (rounded off to two decimal places)",
+   "natAnswer": 6.99,
+   "natRangeMin": 6.97,
+   "natRangeMax": 7.01,
+   "natPrecision": 2,
+   "explanation": "The dependent source triples the effective input current, which changes both the final value and the time constant.",
+   "solutionSteps": [
+    "KCL at the upper node: $3i_x=\\frac{v}{4\\text{k}}+C\\frac{dv}{dt}$ with $i_x=\\frac{12-v}{4\\text{k}}$.",
+    "Steady state: $3(12-v)=v\\Rightarrow v(\\infty)=9$ V.",
+    "$R_{eq}=\\frac{4\\text{k}}{3+1}=1\\ \\text{k}\\Omega$, so $\\tau=2$ ms.",
+    "$v(3\\text{ ms})=9(1-e^{-1.5})=6.99$ V."
+   ],
+   "svgMarkup": "<svg viewBox=\"0 0 390 190\" width=\"390\" height=\"190\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto\"><rect width=\"390\" height=\"190\" fill=\"#fff\"/><polyline points=\"40,85 40,40 70,40\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"40\" cy=\"100\" r=\"15\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"40\" y=\"97\" font-family=\"Arial\" font-size=\"12\" fill=\"#222\" text-anchor=\"middle\">+</text><text x=\"40\" y=\"111\" font-family=\"Arial\" font-size=\"12\" fill=\"#222\" text-anchor=\"middle\">−</text><polyline points=\"40,115 40,160 330,160\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"70,40 97.0,40 100.0,34 106.0,46 112.0,34 118.0,46 124.0,34 130.0,46 133.0,40 160,40\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"160,40 330,40\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"200,40 200,82\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"200,82 215,100 200,118 185,100\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"200,110 200,90\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"200,90 203.6,96.0 196.4,96.0\" fill=\"#222\"/><polyline points=\"200,118 200,160\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"265,40 265,82.0 259,85.0 271,91.0 259,97.0 271,103.0 259,109.0 271,115.0 265,118.0 265,160\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"330,40 330,97.0\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"319,97.0 341,97.0\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"319,103.0 341,103.0\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"330,103.0 330,160\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"70,24 100,24\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"100,24 94.0,27.6 94.0,20.4\" fill=\"#222\"/><text x=\"85\" y=\"18\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">ix</text><text x=\"115\" y=\"62\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">4 kΩ</text><text x=\"22\" y=\"104\" font-family=\"Arial\" font-size=\"9.5\" fill=\"#222\" text-anchor=\"end\">12 V</text><text x=\"222\" y=\"104\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">2ix</text><text x=\"277\" y=\"104\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">4 kΩ</text><text x=\"346\" y=\"96\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">+</text><text x=\"346\" y=\"118\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">−</text><text x=\"356\" y=\"106\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">v(t)</text><text x=\"318\" y=\"130\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">2 μF</text><circle cx=\"200\" cy=\"40\" r=\"2.8\" fill=\"#222\"/><circle cx=\"265\" cy=\"40\" r=\"2.8\" fill=\"#222\"/><circle cx=\"200\" cy=\"160\" r=\"2.8\" fill=\"#222\"/><circle cx=\"265\" cy=\"160\" r=\"2.8\" fill=\"#222\"/></svg>",
+   "difficulty": "HARD",
+   "svgCaption": "Figure for Q57"
+  },
+  {
+   "questionNumber": 58,
+   "sectionName": "Technical Section",
+   "subjectCode": "NT",
+   "topicName": "Coupled Circuits",
+   "questionType": "NAT",
+   "marks": 2,
+   "statement": "In the magnetically coupled circuit shown, the self-reactances of the coils are $6\\ \\Omega$ and $8\\ \\Omega$ and the mutual reactance is $4\\ \\Omega$. The source voltage is given in rms. If $Z_L$ is chosen for maximum average power transfer, the power (in W) delivered to $Z_L$ is ______. (rounded off to one decimal place)",
+   "natAnswer": 12.5,
+   "natRangeMin": 12.4,
+   "natRangeMax": 12.6,
+   "natPrecision": 1,
+   "explanation": "Find the Thevenin equivalent at the secondary terminals, including the reflected primary impedance.",
+   "solutionSteps": [
+    "$|V_{oc}|=\\frac{10\\times4}{|2+j6|}$, so $|V_{oc}|^2=\\frac{1600}{40}=40$.",
+    "$Z_{th}=j8+\\frac{4^2}{2+j6}=j8+0.8-j2.4=0.8+j5.6\\ \\Omega$.",
+    "$P_{max}=\\frac{|V_{oc}|^2}{4R_{th}}=\\frac{40}{3.2}=12.5$ W."
+   ],
+   "svgMarkup": "<svg viewBox=\"0 0 380 175\" width=\"380\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto\"><rect width=\"380\" height=\"175\" fill=\"#fff\"/><polyline points=\"50,65 50,35\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"50\" cy=\"80\" r=\"15\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"50\" y=\"84\" font-family=\"Arial\" font-size=\"15\" fill=\"#222\" text-anchor=\"middle\">~</text><polyline points=\"50,95 50,135 150,135\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"50,35 82.0,35 85.0,29 91.0,41 97.0,29 103.0,41 109.0,29 115.0,41 118.0,35 150,35\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"150,35 150,61.0\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"150,109.0 150,135\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M150,61.0 a6,6 0 0 1 0,12 a6,6 0 0 1 0,12 a6,6 0 0 1 0,12 a6,6 0 0 1 0,12\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"195,35 195,61.0\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"195,109.0 195,135\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M195,61.0 a6,6 0 0 0 0,12 a6,6 0 0 0 0,12 a6,6 0 0 0 0,12 a6,6 0 0 0 0,12\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"195,35 290,35\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"195,135 290,135\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><rect x=\"275\" y=\"60\" width=\"30\" height=\"50\" fill=\"#fff\" stroke=\"#17365d\" stroke-width=\"1.8\"/><polyline points=\"290,35 290,60\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"290,110 290,135\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"290\" y=\"89\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">ZL</text><text x=\"100\" y=\"22\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">2 Ω</text><text x=\"50\" y=\"155\" font-family=\"Arial\" font-size=\"10\" fill=\"#222\" text-anchor=\"middle\">10∠0° V (rms)</text><text x=\"142\" y=\"90\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">j6 Ω</text><text x=\"203\" y=\"90\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">j8 Ω</text><text x=\"172\" y=\"22\" font-family=\"Arial\" font-size=\"10.5\" fill=\"#222\" text-anchor=\"middle\">M: j4 Ω</text><circle cx=\"163\" cy=\"52\" r=\"2.8\" fill=\"#222\"/><circle cx=\"182\" cy=\"52\" r=\"2.8\" fill=\"#222\"/></svg>",
+   "difficulty": "HARD",
+   "svgCaption": "Figure for Q58"
+  },
+  {
+   "questionNumber": 59,
+   "sectionName": "Technical Section",
+   "subjectCode": "SS",
+   "topicName": "Periodic Inputs to LTI Systems",
+   "questionType": "NAT",
+   "marks": 2,
+   "statement": "The input $x(t)=\\displaystyle\\sum_{k=-\\infty}^{\\infty}(-1)^k\\delta(t-k)$ is applied to a causal LTI system with impulse response $h(t)=e^{-t}u(t)$. The value of the output $y(t)$ at $t=0.5$ is ______. (rounded off to two decimal places)",
+   "natAnswer": 0.44,
+   "natRangeMin": 0.43,
+   "natRangeMax": 0.45,
+   "natPrecision": 2,
+   "explanation": "Sum the responses to all impulses at $k\\le0$, keeping the alternating signs.",
+   "solutionSteps": [
+    "$y(0.5)=\\sum_{k\\le0}(-1)^ke^{-(0.5-k)}$.",
+    "With $m=-k$: $y=e^{-0.5}\\sum_{m=0}^\\infty(-e^{-1})^m=\\frac{e^{-0.5}}{1+e^{-1}}$.",
+    "$y(0.5)=0.6065/1.3679=0.443\\approx0.44$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 60,
+   "sectionName": "Technical Section",
+   "subjectCode": "ED",
+   "topicName": "Carrier Diffusion",
+   "questionType": "NAT",
+   "marks": 2,
+   "statement": "Excess holes are maintained at a steady concentration of $10^{15}\\ \\text{cm}^{-3}$ at $x=0$ in an n-type silicon bar of length $100\\ \\mu$m. An ideal ohmic contact at $x=100\\ \\mu$m forces the excess concentration to zero. Given $D_p=10\\ \\text{cm}^2/\\text{s}$, hole lifetime $\\tau_p=10\\ \\mu$s and $q=1.6\\times10^{-19}$ C, the hole diffusion current density (in $\\text{mA/cm}^2$) at $x=0$ is ______. (rounded off to the nearest integer)",
+   "natAnswer": 210,
+   "natRangeMin": 209,
+   "natRangeMax": 211,
+   "natPrecision": 0,
+   "explanation": "The bar length equals the diffusion length, so neither the long-bar nor the short-bar approximation is valid.",
+   "solutionSteps": [
+    "$L_p=\\sqrt{D_p\\tau_p}=\\sqrt{10\\times10^{-5}}=0.01$ cm $=100\\ \\mu$m $=W$.",
+    "$\\Delta p(x)=\\Delta p(0)\\frac{\\sinh((W-x)/L_p)}{\\sinh(W/L_p)}$.",
+    "$J_p(0)=\\frac{qD_p\\Delta p(0)}{L_p}\\coth\\frac W{L_p}=160\\ \\text{mA/cm}^2\\times\\coth1$.",
+    "$=160\\times1.313=210\\ \\text{mA/cm}^2$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 61,
+   "sectionName": "Technical Section",
+   "subjectCode": "AC",
+   "topicName": "MOSFET Amplifier",
+   "questionType": "NAT",
+   "marks": 2,
+   "statement": "In the amplifier shown, the NMOS transistor has $V_{TH}=1$ V, $\\mu_nC_{ox}(W/L)=2\\ \\text{mA/V}^2$ and $\\lambda=0$. All capacitors are short circuits at the signal frequency. The magnitude of the small-signal voltage gain $|v_o/v_i|$ is ______. (rounded off to two decimal places)",
+   "natAnswer": 4.68,
+   "natRangeMin": 4.66,
+   "natRangeMax": 4.7,
+   "natPrecision": 2,
+   "explanation": "Solve the dc quadratic first, reject the root that turns the transistor off, then use the bypassed common-source gain.",
+   "solutionSteps": [
+    "$V_G=5$ V, $V_{GS}=5-I$ ($I$ in mA).",
+    "$I=\\frac12(2)(4-I)^2\\Rightarrow I^2-9I+16=0\\Rightarrow I=2.438$ mA. The other root, $6.56$ mA, gives $V_{GS}<V_{TH}$.",
+    "$g_m=2(4-2.438)=3.123$ mS. $V_D=6.34\\ \\text{V}>V_G-V_{TH}$, so the device is in saturation.",
+    "$|A_v|=g_mR_D=3.123\\times1.5=4.68$."
+   ],
+   "svgMarkup": "<svg viewBox=\"0 0 350 245\" width=\"350\" height=\"245\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto\"><rect width=\"350\" height=\"245\" fill=\"#fff\"/><polyline points=\"90,22 230,22\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"160\" y=\"14\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">VDD = 10 V</text><polyline points=\"110,22 110,48.0 104,51.0 116,57.0 104,63.0 116,69.0 104,75.0 116,81.0 110,84.0 110,110\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"110,110 110,139.5 104,142.5 116,148.5 104,154.5 116,160.5 104,166.5 116,172.5 110,175.5 110,205\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"100,205 120,205\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"104,209 116,209\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"108,213 112,213\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"110,110 170,110\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"190,95 190,125\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"185,98 185,122\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"200,85 200,98 190,98\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"190,122 200,122 200,135\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"185,110 170,110\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"190,122 199,122\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"199,122 193.0,125.6 193.0,118.4\" fill=\"#222\"/><polyline points=\"200,22 200,35.5 194,38.5 206,44.5 194,50.5 206,56.5 194,62.5 206,68.5 200,71.5 200,85\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"200,135 200,152.0 194,155.0 206,161.0 194,167.0 206,173.0 194,179.0 206,185.0 200,188.0 200,205\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"190,205 210,205\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"194,209 206,209\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"198,213 202,213\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"200,145 255,145\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"255,145 255,172.0\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"244,172.0 266,172.0\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"244,178.0 266,178.0\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"255,178.0 255,205\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"245,205 265,205\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"249,209 261,209\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"253,213 257,213\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"40,110 72.0,110\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"72.0,99 72.0,121\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"78.0,99 78.0,121\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"78.0,110 110,110\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"37\" cy=\"110\" r=\"3.2\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"28\" y=\"114\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">vi</text><polyline points=\"200,80 290,80\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"293\" cy=\"80\" r=\"3.2\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"300\" y=\"84\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">vo</text><circle cx=\"110\" cy=\"110\" r=\"2.8\" fill=\"#222\"/><circle cx=\"200\" cy=\"80\" r=\"2.8\" fill=\"#222\"/><circle cx=\"200\" cy=\"145\" r=\"2.8\" fill=\"#222\"/><text x=\"98\" y=\"70\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">1 MΩ</text><text x=\"98\" y=\"162\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">1 MΩ</text><text x=\"212\" y=\"56\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">1.5 kΩ</text><text x=\"190\" y=\"175\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"end\">1 kΩ</text><text x=\"272\" y=\"179\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"start\">CS → ∞</text><text x=\"75\" y=\"92\" font-family=\"Arial\" font-size=\"10\" fill=\"#222\" text-anchor=\"middle\">CC → ∞</text></svg>",
+   "difficulty": "HARD",
+   "svgCaption": "Figure for Q61"
+  },
+  {
+   "questionNumber": 62,
+   "sectionName": "Technical Section",
+   "subjectCode": "DC",
+   "topicName": "Static Timing Analysis",
+   "questionType": "NAT",
+   "marks": 2,
+   "statement": "In the sequential circuit shown, each flip-flop has a clock-to-Q delay of $0.3$ ns and a setup time of $0.2$ ns. The propagation delays of the two logic blocks are marked. The clock of FF2 is delayed by $\\delta$ with respect to that of FF1, and $\\delta\\ge0$ can be chosen freely. Assuming no hold violations, the maximum achievable clock frequency (in MHz) is ______. (answer in integer)",
+   "natAnswer": 400,
+   "natRangeMin": 400,
+   "natRangeMax": 400,
+   "natPrecision": 0,
+   "explanation": "Skew helps one path and hurts the other, so the best choice equalizes the two constraints.",
+   "solutionSteps": [
+    "FF1 to FF2: $T+\\delta\\ge0.3+2.5+0.2=3.0$ ns.",
+    "FF2 to FF1: $T-\\delta\\ge0.3+1.5+0.2=2.0$ ns.",
+    "Adding: $2T\\ge5$, so $T_{min}=2.5$ ns at $\\delta=0.5$ ns.",
+    "$f_{max}=400$ MHz."
+   ],
+   "svgMarkup": "<svg viewBox=\"0 0 400 185\" width=\"400\" height=\"185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto\"><rect width=\"400\" height=\"185\" fill=\"#fff\"/><rect x=\"60\" y=\"35\" width=\"55\" height=\"60\" fill=\"#eaf2f8\" stroke=\"#17365d\" stroke-width=\"1.8\"/><rect x=\"270\" y=\"35\" width=\"55\" height=\"60\" fill=\"#eaf2f8\" stroke=\"#17365d\" stroke-width=\"1.8\"/><rect x=\"155\" y=\"48\" width=\"75\" height=\"32\" fill=\"#fff\" stroke=\"#17365d\" stroke-width=\"1.8\"/><rect x=\"155\" y=\"140\" width=\"75\" height=\"32\" fill=\"#fff\" stroke=\"#17365d\" stroke-width=\"1.8\"/><text x=\"87\" y=\"68\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">FF1</text><text x=\"297\" y=\"68\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">FF2</text><text x=\"192\" y=\"68\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">2.5 ns</text><text x=\"192\" y=\"160\" font-family=\"Arial\" font-size=\"11\" fill=\"#222\" text-anchor=\"middle\">1.5 ns</text><text x=\"192\" y=\"40\" font-family=\"Arial\" font-size=\"10\" fill=\"#222\" text-anchor=\"middle\">Logic A</text><text x=\"192\" y=\"134\" font-family=\"Arial\" font-size=\"10\" fill=\"#222\" text-anchor=\"middle\">Logic B</text><polyline points=\"115,64 155,64\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"155,64 149.0,67.6 149.0,60.4\" fill=\"#222\"/><polyline points=\"230,64 270,64\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"270,64 264.0,67.6 264.0,60.4\" fill=\"#222\"/><polyline points=\"325,64 360,64 360,156\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"360,156 230,156\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"230,156 236.0,152.4 236.0,159.6\" fill=\"#222\"/><polyline points=\"155,156 25,156 25,64\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"25,64 60,64\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"60,64 54.0,67.6 54.0,60.4\" fill=\"#222\"/><polyline points=\"80,95 87,86 94,95\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"290,95 297,86 304,95\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"87,95 87,112\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"297,95 297,112\" stroke=\"#222\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"87\" y=\"124\" font-family=\"Arial\" font-size=\"10\" fill=\"#222\" text-anchor=\"middle\">clk</text><text x=\"297\" y=\"124\" font-family=\"Arial\" font-size=\"10\" fill=\"#222\" text-anchor=\"middle\">clk + δ</text></svg>",
+   "difficulty": "HARD",
+   "svgCaption": "Figure for Q62"
+  },
+  {
+   "questionNumber": 63,
+   "sectionName": "Technical Section",
+   "subjectCode": "CS",
+   "topicName": "Phase Margin Design",
+   "questionType": "NAT",
+   "marks": 2,
+   "statement": "A unity negative feedback system has the open-loop transfer function $G(s)=\\dfrac{K}{s(s+1)(s+5)}$. The value of $K$ for which the phase margin is $45^\\circ$ is ______. (rounded off to two decimal places)",
+   "natAnswer": 4.67,
+   "natRangeMin": 4.64,
+   "natRangeMax": 4.7,
+   "natPrecision": 2,
+   "explanation": "Find the frequency where the phase is $-135^\\circ$, then set the gain to unity there.",
+   "solutionSteps": [
+    "$\\tan^{-1}\\omega+\\tan^{-1}(\\omega/5)=45^\\circ$.",
+    "$\\frac{1.2\\omega}{1-\\omega^2/5}=1\\Rightarrow\\omega^2+6\\omega-5=0\\Rightarrow\\omega=-3+\\sqrt{14}=0.742$ rad/s.",
+    "$K=\\omega\\sqrt{1+\\omega^2}\\sqrt{25+\\omega^2}=4.67$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 64,
+   "sectionName": "Technical Section",
+   "subjectCode": "CM",
+   "topicName": "Optimum Quantization",
+   "questionType": "NAT",
+   "marks": 2,
+   "statement": "A random variable $X$ has the probability density function $f_X(x)=1-|x|$ for $|x|\\le1$ and zero otherwise. It is quantized by a one-bit quantizer whose output is $+a$ for $X\\ge0$ and $-a$ for $X<0$. If $a$ is chosen to minimize the mean square quantization error, the minimum mean square error is ______. (rounded off to three decimal places)",
+   "natAnswer": 0.056,
+   "natRangeMin": 0.055,
+   "natRangeMax": 0.057,
+   "natPrecision": 3,
+   "explanation": "The optimum level is the conditional mean of each region.",
+   "solutionSteps": [
+    "$a=E[X|X\\ge0]=E|X|=2\\int_0^1x(1-x)\\,dx=\\frac13$.",
+    "$E[X^2]=2\\int_0^1x^2(1-x)\\,dx=\\frac16$.",
+    "$\\text{MSE}=\\frac16-\\frac19=\\frac1{18}=0.056$."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  },
+  {
+   "questionNumber": 65,
+   "sectionName": "Technical Section",
+   "subjectCode": "EW",
+   "topicName": "Evanescent Modes",
+   "questionType": "NAT",
+   "marks": 2,
+   "statement": "An air-filled rectangular waveguide with $a=2$ cm and $b=1$ cm is excited at $6$ GHz. Assuming perfectly conducting walls and $c=3\\times10^8$ m/s, the length of guide (in cm) over which the $\\text{TE}_{10}$ field amplitude falls by $20$ dB is ______. (rounded off to two decimal places)",
+   "natAnswer": 2.44,
+   "natRangeMin": 2.42,
+   "natRangeMax": 2.46,
+   "natPrecision": 2,
+   "explanation": "The guide operates below cutoff, so the field decays without propagating.",
+   "solutionSteps": [
+    "$f_c=c/2a=7.5$ GHz $>6$ GHz.",
+    "$\\alpha=\\frac{\\pi}{a}\\sqrt{1-(f/f_c)^2}=157.08\\times0.6=94.25$ Np/m.",
+    "$20$ dB is an amplitude factor of 10: $\\alpha\\ell=\\ln10=2.303$.",
+    "$\\ell=2.303/94.25=2.44$ cm."
+   ],
+   "svgMarkup": null,
+   "difficulty": "HARD"
+  }
+ ]
 }
 ]

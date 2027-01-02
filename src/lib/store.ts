@@ -45,7 +45,7 @@ interface StoreShape {
   results: TestResultDTO[];
 }
 
-const STORE_VERSION = 7; // bumped: added Very Tough EC Mock Tests for Sat 02 Jan 2027 & Sun 03 Jan 2027
+const STORE_VERSION = 8; // bumped: added EC Tough Mock 06 (PYQ Pattern) to custom-papers.json
 const IS_SERVERLESS = Boolean(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME);
 const DATA_DIR = IS_SERVERLESS ? path.join(os.tmpdir(), "gate-cbt-data") : path.join(process.cwd(), ".data");
 const STORE_FILE = path.join(DATA_DIR, "gate-cbt-store.json");
